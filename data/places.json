@@ -9574,6 +9574,25 @@
    "address_ja": "OPC 556 Box 60, FPO AP 96386-9001（基地内）",
    "phone": "636-5202 (DSN as listed)",
    "web": "https://okinawa.uso.org/"
+  },
+  {
+   "id": "natural-factory-sup-chatan",
+   "name": "natural factory (SUP lessons, Sunset Beach)",
+   "name_ja": "natural factory（ナチュラルファクトリー）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Inside Sunset Beach, 2 Mihama, Chatan-cho, Nakagami-gun, Okinawa 904-0115",
+   "about": "Stand-up paddleboard (SUP) lessons for beginners and experienced paddlers, run from Sunset Beach next to American Village in Chatan. Book through the listing; no phone is published.",
+   "about_ja": "北谷町美浜のサンセットビーチで、初心者から経験者までを対象にSUP（スタンドアップパドル）レッスンを行っています。予約は掲載ページから。",
+   "sources": [
+    {
+     "label": "Asoview listing (checked 2026-12-21)",
+     "url": "https://www.asoview.com/base/4179/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜2 サンセットビーチ内",
+   "web": "https://www.asoview.com/base/4179/"
   }
  ]
 }
