@@ -749,11 +749,17 @@
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
      "url": "https://oikka.com/schools/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: East Chocolate Avenue, Spring Creek Manor, Hershey, Derry Township, Dauphin County, Pennsylvania, 17036, United States",
+     "url": "https://www.openstreetmap.org/way/65381937"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Bob Hanula",
-   "phone": "717-469-0881"
+   "phone": "717-469-0881",
+   "lat": 40.2855423,
+   "lon": -76.6502288
   },
   {
    "id": "us-lebanon",
@@ -1971,12 +1977,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 4819, J Street, East Sacramento, Sacramento, Sacramento County, California, 95819, United States",
+     "url": "https://www.openstreetmap.org/way/543287281"
     }
    ],
    "checked": "2026-12-21",
    "phone": "916-678-0565",
    "instructor": "Sensei Mike Oliver",
-   "state": "CA"
+   "state": "CA",
+   "lat": 38.5670372,
+   "lon": -121.4434123
   },
   {
    "id": "de-adcox-isshinryu-karate",
@@ -2050,12 +2062,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 5401, Land O' Lakes Boulevard, Land O' Lakes, Pasco County, Florida, 34639, United States",
+     "url": "https://www.openstreetmap.org/way/783529622"
     }
    ],
    "checked": "2026-12-21",
    "phone": "813-995-0027",
    "instructor": "Sensei Dana and Patricia Zeidler",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.233855,
+   "lon": -82.459217
   },
   {
    "id": "ga-eishinkan",
@@ -2070,12 +2088,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Eishinkan Karate Dojo, 980, Redwine Road, Fayetteville, Fayette County, Georgia, 30215, United States",
+     "url": "https://www.openstreetmap.org/node/14317299594"
     }
    ],
    "checked": "2026-12-21",
    "phone": "770-356-1026",
    "instructor": "Kyoshi Bill Strong",
-   "state": "GA"
+   "state": "GA",
+   "lat": 33.4232145,
+   "lon": -84.4657692
   },
   {
    "id": "ma-townsend-isshinryu-karate-club",
@@ -2090,12 +2114,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Main Street, Townsend, Middlesex County, Massachusetts, 01469, United States",
+     "url": "https://www.openstreetmap.org/way/290262130"
     }
    ],
    "checked": "2026-12-21",
    "phone": "978-597-2339",
    "instructor": "Sensei Timothy C. McNabb",
-   "state": "MA"
+   "state": "MA",
+   "lat": 42.657371,
+   "lon": -71.6879604
   },
   {
    "id": "nh-vertical-fist-martial-arts-academy",
@@ -2110,12 +2140,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 195, Greenleaf Avenue, Portsmouth Plains, Portsmouth, Rockingham County, New Hampshire, 03801, United States",
+     "url": "https://www.openstreetmap.org/way/18867957"
     }
    ],
    "checked": "2026-12-21",
    "phone": "207-752-6946",
    "instructor": "Sensei Justin Mason",
-   "state": "NH"
+   "state": "NH",
+   "lat": 43.0561257,
+   "lon": -70.7731977
   },
   {
    "id": "nj-okinawan-isshinryu-karate-llc",
@@ -2170,12 +2206,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1671, Penfield Road, Panorama, City of Rochester, Monroe County, New York, 14625, United States",
+     "url": "https://www.openstreetmap.org/way/691846710"
     }
    ],
    "checked": "2026-12-21",
    "phone": "585-455-5739",
    "instructor": "Hanshi Chris Chase",
-   "state": "NY"
+   "state": "NY",
+   "lat": 43.1311315,
+   "lon": -77.4897776
   },
   {
    "id": "oh-powers-martial-arts",
@@ -2190,12 +2232,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 28951, Lorain Road, North Olmsted, Cuyahoga County, Ohio, 44070, United States",
+     "url": "https://www.openstreetmap.org/way/1428772374"
     }
    ],
    "checked": "2026-12-21",
    "phone": "440-327-3688",
    "instructor": "Kyoshi Ed Powers",
-   "state": "OH"
+   "state": "OH",
+   "lat": 41.4077327,
+   "lon": -81.9417259
   },
   {
    "id": "va-dahlgren-isshinryu-karate",
@@ -2210,12 +2258,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 13328, Millbank Road, King George, King George County, Virginia, 22485, United States",
+     "url": "https://www.openstreetmap.org/way/546360930"
     }
    ],
    "checked": "2026-12-21",
    "phone": "540-775-5328",
    "instructor": "Sensei George Durling",
-   "state": "VA"
+   "state": "VA",
+   "lat": 38.2287221,
+   "lon": -77.1823849
   },
   {
    "id": "va-isshin-ryu-karate-do-at-king-george-ymca",
@@ -2230,12 +2284,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 10545, Kings Highway, King George, King George County, Virginia, 22485, United States",
+     "url": "https://www.openstreetmap.org/way/749774355"
     }
    ],
    "checked": "2026-12-21",
    "phone": "804-224-2500",
    "instructor": "Sensei Nga Pham",
-   "state": "VA"
+   "state": "VA",
+   "lat": 38.2555787,
+   "lon": -77.1639794
   },
   {
    "id": "va-spencer-s-isshinryu-karate",
@@ -2270,12 +2330,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1400, 41st Street Southeast, Fort Davis Park, Ward 7, Washington, District of Columbia, 20020, United States",
+     "url": "https://www.openstreetmap.org/way/296027094"
     }
    ],
    "checked": "2026-12-21",
    "phone": "240-988-6095",
    "instructor": "Sensei Eanonn Knights",
-   "state": "DC"
+   "state": "DC",
+   "lat": 38.869094,
+   "lon": -76.9446838
   },
   {
    "id": "fl-impact-karate-center",
@@ -2458,13 +2524,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 235, Jungermann Road, Saint Peters, Saint Charles County, Missouri, 63376, United States",
+     "url": "https://www.openstreetmap.org/node/5633604639"
     }
    ],
    "checked": "2026-12-21",
    "phone": "636-279-3730",
    "web": "https://allstarkarate.com",
    "instructor": "Terry Creamer",
-   "state": "MO"
+   "state": "MO",
+   "lat": 38.789292,
+   "lon": -90.575843
   },
   {
    "id": "ny-seibukan-dojo",
@@ -2479,13 +2551,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 103-12, Metropolitan Avenue, Forest Hills, Queens, Queens County, New York, 11375, United States",
+     "url": "https://www.openstreetmap.org/way/247907208"
     }
    ],
    "checked": "2026-12-21",
    "phone": "718-268-9300",
    "web": "https://theseibukandojo.com",
    "instructor": "Bill Williams",
-   "state": "NY"
+   "state": "NY",
+   "lat": 40.710059,
+   "lon": -73.849533
   },
   {
    "id": "nc-cape-fear-isshinryu-karate",
@@ -2520,12 +2598,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 371, Central Avenue, The Heights, Jersey City, Hudson County, New Jersey, 07307, United States",
+     "url": "https://www.openstreetmap.org/way/1093815171"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(201) 945-8922",
    "web": "https://www.donnaglesisshinryujc.com",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.747827,
+   "lon": -74.048194
   },
   {
    "id": "nj-edison-karate",
@@ -2540,12 +2624,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Menlo Park Mall, 55, Parsonage Road, Menlo Park, Edison, Middlesex County, New Jersey, 08837, United States",
+     "url": "https://www.openstreetmap.org/way/155917400"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(908) 507-2285",
    "web": "https://www.edisonkarate.com",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.547576,
+   "lon": -74.33542
   },
   {
    "id": "md-elkton-dojo",
@@ -2560,12 +2650,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 955, Blue Ball Road, Little Elkton, Elkton, Cecil County, Maryland, 21921, United States",
+     "url": "https://www.openstreetmap.org/way/176789725"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(410) 441-0724",
    "web": "https://m.facebook.com/p/Elkton-Dojo-100083044761299/",
-   "state": "MD"
+   "state": "MD",
+   "lat": 39.634477,
+   "lon": -75.862821
   },
   {
    "id": "nj-golden-rule-karate-fitness",
@@ -2580,12 +2676,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 26, Wall Street, Oxford Township, Warren County, New Jersey, 07863, United States",
+     "url": "https://www.openstreetmap.org/way/1374552196"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(908) 453-2129",
    "email": "info@goldenrulekaratefitness.com",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.803992,
+   "lon": -74.994542
   },
   {
    "id": "nj-jersey-judo-karate-academy",
@@ -2620,12 +2722,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 142, Lakeside Boulevard, Landing, Port Morris, Roxbury Township, Morris County, New Jersey, 07850, United States",
+     "url": "https://www.openstreetmap.org/way/235088306"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(973) 770-4555",
    "web": "https://www.njmartialart.com/",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.907911,
+   "lon": -74.666053
   },
   {
    "id": "ny-new-paltz-karate-academy",
@@ -2680,12 +2788,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 41, Pine Street, Rockaway, Morris County, New Jersey, 07866, United States",
+     "url": "https://www.openstreetmap.org/way/11710255"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(973) 784-3777",
    "web": "https://puremixedmartialarts.com/",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.905277,
+   "lon": -74.503815
   },
   {
    "id": "nj-thaxton-martial-arts",
@@ -2700,12 +2814,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1780, West 7th Street, Piscataway Township, Middlesex County, New Jersey, 08854, United States",
+     "url": "https://www.openstreetmap.org/way/1446254468"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(908) 444-0805",
    "web": "https://www.thaxtonmartialarts.com",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.588048,
+   "lon": -74.447926
   },
   {
    "id": "tx-ushi-dojo",
@@ -2738,11 +2858,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 2457, Easley Drive, Andalusia, Covington County, Alabama, 36420, United States",
+     "url": "https://www.openstreetmap.org/way/7449273"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Mark Rudd",
-   "state": "AL"
+   "state": "AL",
+   "lat": 31.280846,
+   "lon": -86.457327
   },
   {
    "id": "tn-crossville-isshin-ryu-karate-academy",
@@ -2757,11 +2883,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1222, Dayton Avenue, Brookhaven, Crossville, Cumberland County, East Tennessee, Tennessee, 38555, United States",
+     "url": "https://www.openstreetmap.org/way/19454670"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Marty Robbins",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.936544,
+   "lon": -85.005116
   },
   {
    "id": "ky-boone-trail-isshin-ryu-karate-school",
@@ -2780,13 +2912,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 129, South 20th Street, Middlesboro, Bell County, Kentucky, 40965, United States",
+     "url": "https://www.openstreetmap.org/way/16092185"
     }
    ],
    "checked": "2026-12-21",
    "phone": "606-248-8855",
    "web": "https://facebook.com/BooneTrailSchoolOfIsshinryuKarate",
    "instructor": "Master Michael Taylor (IIKA); Danny Smith (WUIKA)",
-   "state": "KY"
+   "state": "KY",
+   "lat": 36.606345,
+   "lon": -83.714037
   },
   {
    "id": "tn-bryan-college-martial-arts",
@@ -4913,13 +5051,19 @@
     {
      "label": "Guidoor/GLTJP: Katsuren Castle Ruins",
      "url": "https://www.gltjp.com/ja/directory/item/15497/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 勝連城跡, 勝連城跡ロード, 川田, うるま市, 沖縄県, 904-2292, 日本",
+     "url": "https://www.openstreetmap.org/node/8442325984"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-2311 沖縄県うるま市勝連南風原3807-2",
    "phone": "098-978-2033",
    "web": "https://www.katsuren-jo.jp/",
-   "hours": "9:00-18:00 (last entry 17:30), open year-round"
+   "hours": "9:00-18:00 (last entry 17:30), open year-round",
+   "lat": 26.3308177,
+   "lon": 127.8785979
   },
   {
    "id": "zakimi-castle-ruins",
@@ -4942,13 +5086,19 @@
     {
      "label": "Yomitan Village official facility page",
      "url": "http://www.vill.yomitan.okinawa.jp/facilities/post-13.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 座喜味城跡, 県道12号線, 座喜味, 読谷村, 中頭郡, 沖縄県, 904-0301, 日本",
+     "url": "https://www.openstreetmap.org/node/5274870984"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "ユンタンザミュージアム：〒904-0301 沖縄県中頭郡読谷村字座喜味708-6",
    "phone": "098-958-3141 (museum)",
    "web": "http://www.vill.yomitan.okinawa.jp/facilities/post-13.html",
-   "hours": "Museum 9:00-18:00 (entry until 17:30); closed Wednesdays, Dec 28-Jan 4, and some exhibit-change days"
+   "hours": "Museum 9:00-18:00 (entry until 17:30); closed Wednesdays, Dec 28-Jan 4, and some exhibit-change days",
+   "lat": 26.4065748,
+   "lon": 127.7421308
   },
   {
    "id": "kokusai-dori",
@@ -4967,12 +5117,18 @@
     {
      "label": "Naha Kokusai-dori shopping association: roots",
      "url": "https://naha-kokusaidori.okinawa/about/roots/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 国際通り, 牧志一丁目, 松尾, 那覇市, 沖縄県, 900-8585, 日本 (street segment)",
+     "url": "https://www.openstreetmap.org/way/1005199589"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市 国際通り（牧志周辺）",
    "web": "https://naha-kokusaidori.okinawa/",
-   "hours": "Varies by shop"
+   "hours": "Varies by shop",
+   "lat": 26.2157021,
+   "lon": 127.686419
   },
   {
    "id": "us-jas-indiana",
@@ -4987,13 +5143,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Indianapolis Union Station, 39, West Jackson Place, Indianapolis, Center Township, Marion, Indiana, 46225, United States",
+     "url": "https://www.openstreetmap.org/way/340480894"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(317) 635-0123",
    "email": "jasi@japanindiana.org",
    "web": "https://japanindiana.org",
-   "serves": "Indiana"
+   "serves": "Indiana",
+   "lat": 39.7625846,
+   "lon": -86.1600902
   },
   {
    "id": "us-jas-washington-dc",
@@ -5008,13 +5170,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Ventana Productions, 1819, L Street Northwest, The West End, Ward 2, Washington, District of Columbia, 20036, United States",
+     "url": "https://www.openstreetmap.org/node/9158936176"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(202) 833-2210",
    "email": "info@jaswdc.org",
    "web": "https://www.jaswdc.org/",
-   "serves": "Washington DC area"
+   "serves": "Washington DC area",
+   "lat": 38.9039267,
+   "lon": -77.0424404
   },
   {
    "id": "us-japan-society-boston",
@@ -5029,13 +5197,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 50 Milk Street, 50, Milk Street, Downtown Crossing, Downtown, Boston, Suffolk County, Massachusetts, 02108, United States",
+     "url": "https://www.openstreetmap.org/way/29613210"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(617) 514-7345",
    "email": "info@japansocietyboston.org",
    "web": "https://japansocietyboston.org",
-   "serves": "Greater Boston / Massachusetts"
+   "serves": "Greater Boston / Massachusetts",
+   "lat": 42.357074,
+   "lon": -71.0575972
   },
   {
    "id": "us-japan-society-new-york",
@@ -5050,13 +5224,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Japan Society, 333, East 47th Street, Turtle Bay, Manhattan Community Board 6, Manhattan, New York County, New York, 10017, United States",
+     "url": "https://www.openstreetmap.org/way/265512015"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(212) 832-1155",
    "email": "lbermudez@japansociety.org",
    "web": "https://japansociety.org/",
-   "serves": "New York City and region"
+   "serves": "New York City and region",
+   "lat": 40.7525569,
+   "lon": -73.9682461
   },
   {
    "id": "us-japan-culture-center-wny",
@@ -5091,13 +5271,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Dot The i Creative, 565, Metro Place South, Dublin, Washington Township, Franklin County, Ohio, 43017, United States",
+     "url": "https://www.openstreetmap.org/node/6105116353"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(614) 300-3054",
    "email": "info@jascentralohio.org",
    "web": "https://jascentralohio.org",
-   "serves": "Central Ohio"
+   "serves": "Central Ohio",
+   "lat": 40.0931996,
+   "lon": -83.1340962
   },
   {
    "id": "us-jas-greater-cincinnati",
@@ -5132,13 +5318,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Shadyside Place, 580, South Aiken Avenue, Shadyside, Pittsburgh, Allegheny County, Pennsylvania, 15232, United States",
+     "url": "https://www.openstreetmap.org/way/414265593"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(412) 856-8608",
    "email": "jasp@japansocietypa.org",
    "web": "https://japansocietypa.org",
-   "serves": "Western Pennsylvania / Pittsburgh"
+   "serves": "Western Pennsylvania / Pittsburgh",
+   "lat": 40.4534702,
+   "lon": -79.9375839
   },
   {
    "id": "us-jas-greater-philadelphia",
@@ -5153,13 +5345,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Philadelphia Business & Technology Center, 5070, Parkside Avenue, Parkside, West Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19131, United States",
+     "url": "https://www.openstreetmap.org/way/1161026562"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(267) 237-3550",
    "email": "info@japanphilly.org",
    "web": "https://japanphilly.org",
-   "serves": "Greater Philadelphia"
+   "serves": "Greater Philadelphia",
+   "lat": 39.9796873,
+   "lon": -75.2210853
   },
   {
    "id": "ca-japan-society-toronto",
@@ -5174,13 +5372,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 157, Adelaide Street West, Financial District, Downtown, Spadina—Fort York, Toronto, Ontario, M5H 3M7, Canada",
+     "url": "https://www.openstreetmap.org/node/2378241963"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(416) 366-4196",
    "email": "admin@japansocietycanada.com",
    "web": "https://www.japansocietycanada.com/",
-   "serves": "Canada (Toronto); NAJAS member"
+   "serves": "Canada (Toronto); NAJAS member",
+   "lat": 43.6488189,
+   "lon": -79.385064
   },
   {
    "id": "us-jas-michigan-sw-ontario",
@@ -5195,13 +5399,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: One Kennedy Square, 777, Woodward Avenue, Greektown, Detroit, Wayne County, Michigan, 48226, United States",
+     "url": "https://www.openstreetmap.org/way/69000325"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(313) 596-0484",
    "email": "jas@detroitchamber.com",
    "web": "https://us-japan-canada.org",
-   "serves": "Michigan and Southwestern Ontario"
+   "serves": "Michigan and Southwestern Ontario",
+   "lat": 42.3313086,
+   "lon": -83.0474918
   },
   {
    "id": "us-jas-southern-new-england",
@@ -5216,12 +5426,18 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 95, Chase Road, Portsmouth Park, Portsmouth, Newport County, Rhode Island, 02871, United States",
+     "url": "https://www.openstreetmap.org/way/19355218"
     }
    ],
    "checked": "2026-12-21",
    "email": "info@jasne-janafa.org",
    "web": "https://www.jasne-janafa.org/",
-   "serves": "Southern New England (Rhode Island area)"
+   "serves": "Southern New England (Rhode Island area)",
+   "lat": 41.6222202,
+   "lon": -71.2440028
   },
   {
    "id": "us-jas-alabama",
@@ -5361,13 +5577,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 4141, Parklake Avenue, Glenlake, Crabtree Valley, Raleigh, Wake County, North Carolina, 27612, United States",
+     "url": "https://www.openstreetmap.org/way/47932621"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(919) 278-7857",
    "email": "Info@jasnc.org",
    "web": "https://jasnc.org",
-   "serves": "North Carolina"
+   "serves": "North Carolina",
+   "lat": 35.8356387,
+   "lon": -78.6894292
   },
   {
    "id": "us-jas-miami-south-florida",
@@ -5382,13 +5604,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 2525, Ponce de Leon Boulevard, Coral Gables, Miami-Dade County, Florida, 33134, United States",
+     "url": "https://www.openstreetmap.org/node/6018223768"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(786) 505-0720",
    "email": "info@jasmsfl.org",
    "web": "https://jasmsfl.org/",
-   "serves": "Miami and South Florida"
+   "serves": "Miami and South Florida",
+   "lat": 25.7482134,
+   "lon": -80.2581653
   },
   {
    "id": "us-jas-chicago",
@@ -5403,13 +5631,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Ogilvie Transportation Center, 500, West Madison Street, West Loop Gate, Near West Side, Chicago, West Chicago Township, Cook County, Illinois, 60661, United States",
+     "url": "https://www.openstreetmap.org/relation/20511787"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(312) 263-3049 ext. 25",
    "email": "kono@jaschicago.org",
    "web": "https://jaschicago.org",
-   "serves": "Chicago / Illinois"
+   "serves": "Chicago / Illinois",
+   "lat": 41.8825674,
+   "lon": -87.6404921
   },
   {
    "id": "us-jas-wisconsin",
@@ -5424,13 +5658,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1422, Drake Street, Vilas, Bowens Addition, Madison, Dane County, Wisconsin, 53715, United States",
+     "url": "https://www.openstreetmap.org/way/676067428"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(608) 901-8999",
    "email": "info@jaswi.org",
    "web": "https://jaswi.org/",
-   "serves": "Wisconsin"
+   "serves": "Wisconsin",
+   "lat": 43.062388,
+   "lon": -89.4101661
   },
   {
    "id": "us-japan-society-new-orleans",
@@ -5445,13 +5685,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 2919, Ridgeway Drive, Bucktown, Metairie, Jefferson Parish, Louisiana, 70002, United States",
+     "url": "https://www.openstreetmap.org/way/1064698313"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(504) 408-0963",
    "email": "japansocietynola@gmail.com",
    "web": "https://japansocietyofneworleans.org",
-   "serves": "New Orleans / Louisiana"
+   "serves": "New Orleans / Louisiana",
+   "lat": 30.0042271,
+   "lon": -90.1494328
   },
   {
    "id": "us-jas-minnesota",
@@ -5528,13 +5774,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 2990, Richmond Avenue, Greenway / Upper Kirby, Greenway, Houston, Harris County, Texas, 77098, United States",
+     "url": "https://www.openstreetmap.org/way/422673021"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(713) 963-0121",
    "email": "pybrown@jas-hou.org",
    "web": "https://jas-hou.org",
-   "serves": "Houston / Texas"
+   "serves": "Houston / Texas",
+   "lat": 29.7341151,
+   "lon": -95.4232181
   },
   {
    "id": "us-jas-dallas-fort-worth",
@@ -5612,13 +5864,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: The Mission Church, 4801, Franklin Avenue, Franklin Court Apartments, Des Moines, Polk County, Iowa, 50310, United States",
+     "url": "https://www.openstreetmap.org/relation/1998418"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(515) 360-4345",
    "email": "info@japaniowa.org",
    "web": "https://www.japan-iowa.org/",
-   "serves": "Iowa"
+   "serves": "Iowa",
+   "lat": 41.6122833,
+   "lon": -93.68427
   },
   {
    "id": "us-japanese-culture-club-arizona",
@@ -5633,13 +5891,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 10051, East Dynamite Boulevard, Troon North, Scottsdale, Maricopa County, Arizona, 85262, United States",
+     "url": "https://www.openstreetmap.org/way/535988343"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(480) 768-7570",
    "email": "harumimaejima@mac.com",
    "web": "https://japanesecultureclubofaz.org/",
-   "serves": "Arizona"
+   "serves": "Arizona",
+   "lat": 33.7427364,
+   "lon": -111.8651881
   },
   {
    "id": "us-jas-southern-california",
@@ -5654,13 +5918,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1411, West 190th Street, Harbor Gateway, Los Angeles, Los Angeles County, California, 90248, United States",
+     "url": "https://www.openstreetmap.org/way/404210476"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(310) 965-9050",
    "email": "info@jas-socal.org",
    "web": "https://jas-socal.org",
-   "serves": "Southern California"
+   "serves": "Southern California",
+   "lat": 33.8584365,
+   "lon": -118.3027627
   },
   {
    "id": "us-japan-society-northern-california",
@@ -5675,13 +5945,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Livat Mall, 945, Market Street, South of Market, Tenderloin, San Francisco, California, 94102, United States",
+     "url": "https://www.openstreetmap.org/way/332515949"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(415) 986-4383",
    "email": "jsnc@usajapan.org",
    "web": "https://usajapan.org",
-   "serves": "Northern California"
+   "serves": "Northern California",
+   "lat": 37.782845,
+   "lon": -122.4088485
   },
   {
    "id": "us-jas-oregon",
@@ -5696,13 +5972,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Standard Insurance Center, 900, Southwest 5th Avenue, Downtown, Portland, Multnomah County, Oregon, 97204, United States",
+     "url": "https://www.openstreetmap.org/way/152298049"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(503) 552-8811",
    "email": "info@jaso.org",
    "web": "https://jaso.org",
-   "serves": "Oregon"
+   "serves": "Oregon",
+   "lat": 45.5169822,
+   "lon": -122.6779129
   },
   {
    "id": "us-jas-hawaii",
@@ -5717,13 +5999,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Pan Am Building, 1600, Kapiolani Boulevard, Pawaa, East Honolulu, Honolulu, Honolulu County, Hawaii, 96841, United States",
+     "url": "https://www.openstreetmap.org/way/134170332"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(808) 524-4450 (fax 808-524-4451)",
    "email": "admindir@jashawaii.org",
    "web": "https://www.jashawaii.org",
-   "serves": "Hawaii"
+   "serves": "Hawaii",
+   "lat": 21.2920459,
+   "lon": -157.8391921
   },
   {
    "id": "us-jas-state-of-washington",
@@ -5738,13 +6026,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 3010, 77th Avenue Southeast, Mercer Island, King County, Washington, 98040, United States",
+     "url": "https://www.openstreetmap.org/way/144684991"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(206) 374-0180",
    "email": "jassw@jassw.org",
    "web": "https://jassw.org",
-   "serves": "Washington State"
+   "serves": "Washington State",
+   "lat": 47.5831947,
+   "lon": -122.234761
   },
   {
    "id": "us-jas-colorado",
@@ -5759,13 +6053,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: First Baptist Church of Denver, 1373, Grant Street, Sherman Street Historic District, Capitol Hill, Denver, Colorado, 80203, United States",
+     "url": "https://www.openstreetmap.org/node/358950970"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(303) 592-5364",
    "email": "info@jascolorado.org",
    "web": "https://jascolorado.org",
-   "serves": "Colorado"
+   "serves": "Colorado",
+   "lat": 39.7381611,
+   "lon": -104.9839968
   },
   {
    "id": "us-jas-southern-colorado",
@@ -5821,12 +6121,18 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1819, L Street Northwest, The West End, Ward 2, Washington, District of Columbia, 20526, United States",
+     "url": "https://www.openstreetmap.org/way/66420010"
     }
    ],
    "checked": "2026-12-21",
    "email": "contact@us-japan.org",
    "web": "https://www.us-japan.org/",
-   "serves": "Nationwide umbrella for U.S. Japan-America societies"
+   "serves": "Nationwide umbrella for U.S. Japan-America societies",
+   "lat": 38.9039635,
+   "lon": -77.0424651
   },
   {
    "id": "us-cgj-boston",
@@ -5845,13 +6151,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 100 High Street, 100, High Street, Church Green, Downtown, Boston, Suffolk County, Massachusetts, 02110, United States",
+     "url": "https://www.openstreetmap.org/relation/6778352"
     }
    ],
    "checked": "2026-12-21",
    "phone": "617-973-9772 to 9774",
    "email": "infocul@bz.mofa.go.jp",
    "web": "https://www.boston.us.emb-japan.go.jp/",
-   "serves": "Maine, Massachusetts, New Hampshire, Rhode Island, Vermont, Connecticut (except Fairfield County)"
+   "serves": "Maine, Massachusetts, New Hampshire, Rhode Island, Vermont, Connecticut (except Fairfield County)",
+   "lat": 42.3544401,
+   "lon": -71.0556228
   },
   {
    "id": "us-cgj-new-york",
@@ -5870,13 +6182,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 299 Park Avenue, 299, Park Avenue, Midtown East, Manhattan Community Board 5, Manhattan, New York County, New York, 10171, United States",
+     "url": "https://www.openstreetmap.org/way/144919878"
     }
    ],
    "checked": "2026-12-21",
    "phone": "212-371-8222",
    "email": "inquiry@ny.mofa.go.jp (culture); visainfo@ny.mofa.go.jp (visa)",
    "web": "https://www.ny.us.emb-japan.go.jp/",
-   "serves": "New York, New Jersey, Pennsylvania, Delaware, West Virginia, Connecticut (Fairfield County), Puerto Rico, U.S. Virgin Islands"
+   "serves": "New York, New Jersey, Pennsylvania, Delaware, West Virginia, Connecticut (Fairfield County), Puerto Rico, U.S. Virgin Islands",
+   "lat": 40.7560254,
+   "lon": -73.9741826
   },
   {
    "id": "us-embassy-of-japan",
@@ -5895,12 +6213,18 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Embassy of Japan, 2520, Massachusetts Avenue Northwest, Kalorama Heights, Ward 2, Washington, District of Columbia, 20008, United States",
+     "url": "https://www.openstreetmap.org/relation/1049406"
     }
    ],
    "checked": "2026-12-21",
    "phone": "202-238-6700 (main); 202-238-6800 (visa)",
    "web": "https://www.us.emb-japan.go.jp/",
-   "serves": "District of Columbia, Maryland, Virginia (consular); national"
+   "serves": "District of Columbia, Maryland, Virginia (consular); national",
+   "lat": 38.9155902,
+   "lon": -77.056399
   },
   {
    "id": "us-cgj-nashville",
@@ -5919,13 +6243,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Japanese Consulate in Nashville, 1801, West End Avenue, Nashville, Davidson County, Middle Tennessee, Tennessee, 37203, United States",
+     "url": "https://www.openstreetmap.org/node/13595869018"
     }
    ],
    "checked": "2026-12-21",
    "phone": "615-340-4300",
    "email": "info@nv.mofa.go.jp (culture); con3@nv.mofa.go.jp (visa)",
    "web": "https://www.nashville.us.emb-japan.go.jp/",
-   "serves": "Arkansas, Kentucky, Louisiana, Mississippi, Tennessee"
+   "serves": "Arkansas, Kentucky, Louisiana, Mississippi, Tennessee",
+   "lat": 36.1525199,
+   "lon": -86.7960563
   },
   {
    "id": "us-cgj-atlanta",
@@ -5944,13 +6274,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 3438, Peachtree Road Northeast, Buckhead, Atlanta, Fulton County, Georgia, 30326, United States",
+     "url": "https://www.openstreetmap.org/way/1049544541"
     }
    ],
    "checked": "2026-12-21",
    "phone": "404-240-4300",
    "email": "info@aa.mofa.go.jp (culture); visa-atl@aa.mofa.go.jp (visa)",
    "web": "https://www.atlanta.us.emb-japan.go.jp/",
-   "serves": "Alabama, Georgia, North Carolina, South Carolina"
+   "serves": "Alabama, Georgia, North Carolina, South Carolina",
+   "lat": 33.8524764,
+   "lon": -84.3603558
   },
   {
    "id": "us-cgj-miami",
@@ -5969,13 +6305,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Turkish Consulate, 80, Southwest 8th Street, Brickell, Torch of Friendship, Miami, Miami-Dade County, Florida, 33130, United States",
+     "url": "https://www.openstreetmap.org/node/12087556914"
     }
    ],
    "checked": "2026-12-21",
    "phone": "305-530-9090",
    "email": "culture@mi.mofa.go.jp (culture); consular1@mi.mofa.go.jp (visa)",
    "web": "https://www.miami.us.emb-japan.go.jp/",
-   "serves": "Florida"
+   "serves": "Florida",
+   "lat": 25.7661786,
+   "lon": -80.1943048
   },
   {
    "id": "us-cgj-houston",
@@ -5994,13 +6336,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: USPS TWO HOUSTON CNTR — Post Office™, 909, Fannin Street, Downtown, Houston, Harris County, Texas, 77010, United States",
+     "url": "https://www.openstreetmap.org/node/5907104488"
     }
    ],
    "checked": "2026-12-21",
    "phone": "713-652-2977",
    "email": "info@ho.mofa.go.jp (culture); jvisa@ho.mofa.go.jp (visa)",
    "web": "https://www.houston.us.emb-japan.go.jp/",
-   "serves": "Texas, Oklahoma"
+   "serves": "Texas, Oklahoma",
+   "lat": 29.7562118,
+   "lon": -95.3632783
   },
   {
    "id": "us-cgj-detroit",
@@ -6023,13 +6371,19 @@
     {
      "label": "Consulate-General of Japan in Detroit: relocation notice",
      "url": "https://www.detroit.us.emb-japan.go.jp/itpr_ja/11_000001_00567.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Texas De Brazil, 1000, Woodward Avenue, Detroit, Wayne County, Michigan, 48226, United States",
+     "url": "https://www.openstreetmap.org/node/4661181827"
     }
    ],
    "checked": "2026-12-21",
    "phone": "313-567-0120",
    "email": "pr@dt.mofa.go.jp",
    "web": "https://www.detroit.us.emb-japan.go.jp/",
-   "serves": "Michigan, Ohio"
+   "serves": "Michigan, Ohio",
+   "lat": 42.3324368,
+   "lon": -83.0471077
   },
   {
    "id": "us-cgj-chicago",
@@ -6048,13 +6402,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Consulate General of Japan, 737, North Michigan Avenue, Streeterville, Chicago, Illinois, 60611, United States",
+     "url": "https://www.openstreetmap.org/node/5191940412"
     }
    ],
    "checked": "2026-12-21",
    "phone": "312-280-0400",
    "email": "ryoji1@cg.mofa.go.jp (visa); Japan Information Center: jic@cg.mofa.go.jp, 312-280-0430, Suite 1000",
    "web": "https://www.chicago.us.emb-japan.go.jp/",
-   "serves": "Illinois, Indiana, Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota, South Dakota, Wisconsin"
+   "serves": "Illinois, Indiana, Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota, South Dakota, Wisconsin",
+   "lat": 41.8960347,
+   "lon": -87.6234859
   },
   {
    "id": "us-cgj-denver",
@@ -6073,13 +6433,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 17th Street Plaza, 1225, 17th Street, Lower Downtown, Denver, Colorado, 80202, United States",
+     "url": "https://www.openstreetmap.org/way/35468153"
     }
    ],
    "checked": "2026-12-21",
    "phone": "303-534-1151",
    "email": "cgjd-pr@de.mofa.go.jp (culture); cgjd-consular@de.mofa.go.jp (visa)",
    "web": "https://www.denver.us.emb-japan.go.jp/",
-   "serves": "Colorado, New Mexico, Utah, Wyoming"
+   "serves": "Colorado, New Mexico, Utah, Wyoming",
+   "lat": 39.750283,
+   "lon": -104.9951731
   },
   {
    "id": "us-cgj-seattle",
@@ -6098,13 +6464,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Consulate General of Japan, 701, Pike Street, Central Business District, Seattle, Washington, 98101, United States",
+     "url": "https://www.openstreetmap.org/node/3487800601"
     }
    ],
    "checked": "2026-12-21",
    "phone": "206-682-9107 to 9110",
    "email": "culture@se.mofa.go.jp (culture); visa@se.mofa.go.jp (visa)",
    "web": "https://www.seattle.us.emb-japan.go.jp/",
-   "serves": "Washington, Montana, Northern Idaho"
+   "serves": "Washington, Montana, Northern Idaho",
+   "lat": 47.6101282,
+   "lon": -122.3325428
   },
   {
    "id": "us-cjo-portland",
@@ -6123,13 +6495,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Wells Fargo Center, 1300, Southwest 5th Avenue, Downtown, Portland, Oregon, 97201, United States",
+     "url": "https://www.openstreetmap.org/way/331780190"
     }
    ],
    "checked": "2026-12-21",
    "phone": "503-221-1811",
    "email": "bunkaportland@se.mofa.go.jp (culture); ryojiportland@se.mofa.go.jp (visa)",
    "web": "https://www.portland.us.emb-japan.go.jp/",
-   "serves": "Oregon, Southern Idaho"
+   "serves": "Oregon, Southern Idaho",
+   "lat": 45.5143459,
+   "lon": -122.6793489
   },
   {
    "id": "us-cgj-san-francisco",
@@ -6148,13 +6526,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Consulate-General of Japan, 275, Battery Street, Financial District, San Francisco, California, 94111, United States",
+     "url": "https://www.openstreetmap.org/node/9789013348"
     }
    ],
    "checked": "2026-12-21",
    "phone": "415-780-6000 (JICC 415-780-6085)",
    "email": "sashou@sr.mofa.go.jp (visa); japaninfo@sr.mofa.go.jp (JICC)",
    "web": "https://www.sf.us.emb-japan.go.jp/",
-   "serves": "Northern and Central California, Nevada"
+   "serves": "Northern and Central California, Nevada",
+   "lat": 37.7939753,
+   "lon": -122.40029
   },
   {
    "id": "us-cgj-los-angeles",
@@ -6173,12 +6557,18 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Two California Plaza (350 South Grand Avenue), Bunker Hill, Downtown, Los Angeles, California, 90071, United States",
+     "url": "https://www.openstreetmap.org/way/48847807"
     }
    ],
    "checked": "2026-12-21",
    "phone": "213-617-6700",
    "web": "https://www.la.us.emb-japan.go.jp/",
-   "serves": "Arizona; Southern California (Imperial, Los Angeles, Orange, Riverside, San Bernardino, San Diego, San Luis Obispo, Santa Barbara, Ventura counties)"
+   "serves": "Arizona; Southern California (Imperial, Los Angeles, Orange, Riverside, San Bernardino, San Diego, San Luis Obispo, Santa Barbara, Ventura counties)",
+   "lat": 34.0514466,
+   "lon": -118.2516519
   },
   {
    "id": "us-cjo-anchorage",
@@ -6197,13 +6587,19 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Frontier Building, 3601, C Street, Anchorage, Alaska, 99503, United States",
+     "url": "https://www.openstreetmap.org/way/331842291"
     }
    ],
    "checked": "2026-12-21",
    "phone": "907-562-8424",
    "email": "pubcul-ak@se.mofa.go.jp (culture); ryouji-ak@se.mofa.go.jp (visa)",
    "web": "https://www.anchorage.us.emb-japan.go.jp/",
-   "serves": "Alaska"
+   "serves": "Alaska",
+   "lat": 61.1874913,
+   "lon": -149.8839067
   },
   {
    "id": "us-cgj-honolulu",
@@ -6222,12 +6618,18 @@
     {
      "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
      "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Consulate General of Japan, 1742, Nuuanu Avenue, Liliha, Honolulu, Hawaii, 96818, United States",
+     "url": "https://www.openstreetmap.org/node/7769028383"
     }
    ],
    "checked": "2026-12-21",
    "phone": "808-543-3111",
    "web": "https://www.honolulu.us.emb-japan.go.jp/",
-   "serves": "Hawaii, American Samoa"
+   "serves": "Hawaii, American Samoa",
+   "lat": 21.3192517,
+   "lon": -157.8539499
   },
   {
    "id": "us-cgj-hagatna-guam",
@@ -6242,13 +6644,19 @@
     {
      "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
      "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Consulate General of Japan, 590, South Marine Corps Drive, Tamuning, Guam, 96911, United States",
+     "url": "https://www.openstreetmap.org/node/2789941277"
     }
    ],
    "checked": "2026-12-21",
    "phone": "671-646-1290; 671-646-5220",
    "email": "infocgj@ag.mofa.go.jp",
    "web": "https://www.hagatna.us.emb-japan.go.jp/",
-   "serves": "Guam"
+   "serves": "Guam",
+   "lat": 13.4866586,
+   "lon": 144.7828641
   },
   {
    "id": "us-cjo-saipan",
@@ -6288,13 +6696,19 @@
     {
      "label": "Okinawa Prefecture list of overseas Okinawan associations (Feb 2024)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/009/820/20240222ver.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Hawaii United Okinawa Association, 94-587, Ukee Street, Crestview, Waipahu, Hawaii, 96797, United States",
+     "url": "https://www.openstreetmap.org/way/1305165080"
     }
    ],
    "checked": "2026-12-21",
    "phone": "808-676-5400",
    "email": "info@huoa.org",
    "web": "https://huoa.org/",
-   "serves": "Hawaii; umbrella for Okinawan clubs in Hawaii"
+   "serves": "Hawaii; umbrella for Okinawan clubs in Hawaii",
+   "lat": 21.4204921,
+   "lon": -158.005691
   },
   {
    "id": "us-okinawa-association-of-america",
@@ -6317,11 +6731,17 @@
     {
      "label": "Okinawa Prefecture list of overseas Okinawan associations (Feb 2024)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/009/820/20240222ver.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 16500, South Western Avenue, Gardena, Los Angeles County, California, 90247, United States",
+     "url": "https://www.openstreetmap.org/way/608121475"
     }
    ],
    "checked": "2026-12-21",
    "web": "https://www.oaamensore.org/",
-   "serves": "Southern California / North America"
+   "serves": "Southern California / North America",
+   "lat": 33.880712,
+   "lon": -118.309029
   },
   {
    "id": "okinawa-karate-information-center",
@@ -6340,11 +6760,17 @@
     {
      "label": "Trip To Japan, Karate in Okinawa (hours, request lead time, fees)",
      "url": "https://www.triptojapan.com/blog/karate-in-okinawa"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 沖縄空手会館, 県道7号奥武山米須線, 宜保五丁目, 豊見城市, 沖縄県, 901-0292, 日本",
+     "url": "https://www.openstreetmap.org/way/977512051"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄空手会館内（沖縄県豊見城市字豊見城854番地1）",
-   "web": "http://okic.okinawa/"
+   "web": "http://okic.okinawa/",
+   "lat": 26.1870358,
+   "lon": 127.6829094
   },
   {
    "id": "okinawa-pref-karate-promotion-division",
@@ -6359,12 +6785,18 @@
     {
      "label": "Okinawa Prefecture, Karate Kaikan page (contact block)",
      "url": "https://www.pref.okinawa.jp/site/bunka-sports/karate/kaikan.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 沖縄県庁舎, 2, 泉崎一丁目, 那覇市, 沖縄県, 900-0021, 日本",
+     "url": "https://www.openstreetmap.org/way/53759076"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒900-8570 沖縄県那覇市泉崎1-2-2 行政棟地下1階",
    "phone": "098-866-2232",
-   "web": "https://www.pref.okinawa.jp/site/bunka-sports/karate/index.html"
+   "web": "https://www.pref.okinawa.jp/site/bunka-sports/karate/index.html",
+   "lat": 26.2124302,
+   "lon": 127.6808761
   },
   {
    "id": "isshinryu-agena-historic-dojo",
@@ -6467,10 +6899,16 @@
     {
      "label": "Ryukyu Shimpo / PR TIMES, Okinawa Prefecture Karate Promotion Division announcement",
      "url": "https://ryukyushimpo.jp/prtimes/entry-5362509.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 沖縄コンベンションセンター, 宜野湾バイパス, 真志喜四丁目, 宜野湾市, 沖縄県, 901-2224, 日本",
+     "url": "https://www.openstreetmap.org/relation/5975985"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県宜野湾市"
+   "address_ja": "沖縄県宜野湾市",
+   "lat": 26.2796125,
+   "lon": 127.7330087
   },
   {
    "id": "chatan-sunset-beach",
@@ -6984,6 +7422,470 @@
     }
    ],
    "checked": "2026-12-21"
+  },
+  {
+   "id": "beach-araha",
+   "name": "Araha Beach",
+   "name_ja": "アラハビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2-21 Chatan, Chatan-cho, Nakagami-gun, Okinawa",
+   "about": "Wide city beach in Chatan near American Village, popular with families and the U.S. military community. Netted swimming area with lifeguards in season.",
+   "about_ja": "北谷町の街なかにある広々としたビーチ。アメリカンビレッジにも近く、家族連れや米軍関係者に人気です。シーズン中はクラゲ防止ネットとライフガードがあります。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Araha Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/araha-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町北谷2-21",
+   "web": "http://ccdc.jp/"
+  },
+  {
+   "id": "beach-chatan-sunset",
+   "name": "Chatan Park Sunset Beach",
+   "name_ja": "北谷公園サンセットビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2 Mihama, Chatan-cho, Nakagami-gun, Okinawa",
+   "about": "Man-made beach right behind Mihama American Village, known for sunsets over the East China Sea. Walk to shops and restaurants.",
+   "about_ja": "美浜アメリカンビレッジのすぐ裏にある人工ビーチ。東シナ海に沈む夕日で有名で、買い物や食事にも歩いて行けます。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Chatan Park Sunset Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/chatan-park-sunset-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町美浜2",
+   "web": "https://dormy-hotels.com/resort/hotels/okinawa/sunsetbeach/"
+  },
+  {
+   "id": "beach-zanpa",
+   "name": "Zanpa Beach (village-run)",
+   "name_ja": "村営残波ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1933 Uza, Yomitan-son, Okinawa",
+   "about": "Village-run beach in Yomitan near Cape Zanpa and its lighthouse cliffs. Free entry and free parking.",
+   "about_ja": "読谷村が運営する残波岬近くのビーチ。入場無料・駐車場無料で、残波岬の灯台や断崖とあわせて楽しめます。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Zanpa Beach (village-run)",
+     "url": "https://visitokinawajapan.com/discover/beach-information/zanpa-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡読谷村宇座1933",
+   "web": "https://grand-mercure-okinawacapezanpa-resort.jp/en/"
+  },
+  {
+   "id": "beach-ginowan-tropical",
+   "name": "Ginowan Tropical Beach",
+   "name_ja": "宜野湾トロピカルビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "4-2-1 Mashiki, Ginowan-shi, Okinawa",
+   "about": "City beach in Ginowan's seaside park, close to Naha and Camp Foster. Popular for evening BBQ.",
+   "about_ja": "宜野湾海浜公園内の市営ビーチ。那覇からも近く、夕方のバーベキューが人気です。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Ginowan Tropical Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/ginowan-tropical-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宜野湾市真志喜4-2-1",
+   "web": "https://ginowantropicalbeach.jp/"
+  },
+  {
+   "id": "beach-ikei",
+   "name": "Ikei Beach",
+   "name_ja": "伊計ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "405 Ikei, Yonashiro, Uruma-shi, Okinawa",
+   "about": "Clear-water beach on Ikei Island at the end of the Kaichu-doro sea road in Uruma. Paid entry; camping and BBQ cost extra and you cannot bring your own tent.",
+   "about_ja": "うるま市・海中道路の先にある伊計島のビーチ。透明度の高い海が魅力です。入場は有料で、キャンプやBBQは別料金、テントの持ち込みはできません。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Ikei Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/ikei-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市与那城伊計405",
+   "web": "http://www.ikei-beach.com"
+  },
+  {
+   "id": "beach-kin-sunrise",
+   "name": "Kin Sunrise Beach",
+   "name_ja": "KINサンライズビーチ海浜公園",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "10819-4 Kin, Kin-cho, Kunigami-gun, Okinawa",
+   "about": "East-coast seaside park in Kin town, near Camp Hansen, facing the sunrise.",
+   "about_ja": "金武町の東海岸にある海浜公園ビーチ。朝日が昇る方角を向いています。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Kin Sunrise Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/kin-sunrise-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡金武町金武10819-4",
+   "web": "https://kinsunrisebeach.com/"
+  },
+  {
+   "id": "beach-nirai",
+   "name": "Nirai Beach (village-run)",
+   "name_ja": "村営ニライビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "833 Aza-Gima, Yomitan Village",
+   "about": "Village-run beach in Yomitan, on the registered-beach list. Season, fees and parking still need checking with Yomitan Village.",
+   "about_ja": "読谷村が運営するビーチ。遊泳期間・料金・駐車場は読谷村への確認が必要です。",
+   "sources": [
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡読谷村儀間833"
+  },
+  {
+   "id": "beach-naminoue",
+   "name": "Naminoue Beach",
+   "name_ja": "波の上ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1-25 Wakasa, Naha-shi, Okinawa",
+   "about": "The only beach in central Naha, below Naminoue Shrine on its cliff. Easy to reach from Kokusai-dori and the monorail.",
+   "about_ja": "那覇市街唯一のビーチで、崖の上の波上宮のふもとにあります。国際通りやゆいレールからも気軽に行けます。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Naminoue Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/naminoue-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市若狭1-25",
+   "web": "https://www.naminouebeach.jp/"
+  },
+  {
+   "id": "beach-toyosaki-churasun",
+   "name": "Toyosaki Chura Sun Beach",
+   "name_ja": "豊崎美らSUNビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "5-1 Toyosaki, Tomigusuku-shi, Okinawa",
+   "about": "Large man-made beach in Tomigusuku, about 20 minutes from Naha Airport; good last stop before a flight.",
+   "about_ja": "那覇空港から車で約20分の豊見城市にある大きな人工ビーチ。BBQは事前予約制です。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Toyosaki Chura Sun Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/toyosaki-chura-sun-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県豊見城市豊崎5-1",
+   "web": "https://churasun-beach.com/"
+  },
+  {
+   "id": "beach-azama-sunsun",
+   "name": "Azama Sunsun Beach",
+   "name_ja": "あざまサンサンビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1141-3 Azama, Chinen, Nanjo-shi, Okinawa",
+   "about": "South-east coast beach in Nanjo next to Azama Port, where ferries leave for Kudaka Island.",
+   "about_ja": "南城市・安座真港のとなりにあるビーチ。久高島行きフェリーの港のすぐそばです。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Azama Sunsun Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/azama-sunsun-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念安座真1141-3",
+   "web": "https://azamasunsunbeach.com/"
+  },
+  {
+   "id": "beach-okuma",
+   "name": "Okuma Beach",
+   "name_ja": "オクマビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "913 Okuma, Kunigami-son, Kunigami-gun, Okinawa",
+   "about": "White-sand resort beach in Kunigami in the Yanbaru north. Also home of the U.S. military's Okuma recreation area.",
+   "about_ja": "やんばる・国頭村にある白い砂浜のリゾートビーチ。ホテル宿泊者は入場無料です。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Okuma Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/okuma-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡国頭村奥間913",
+   "web": "http://okuma-resort.com/"
+  },
+  {
+   "id": "beach-emerald",
+   "name": "Emerald Beach (Ocean Expo Park)",
+   "name_ja": "エメラルドビーチ（海洋博公園）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa",
+   "about": "Free beach inside Ocean Expo Park, a short walk from Churaumi Aquarium. Pair it with the aquarium day.",
+   "about_ja": "美ら海水族館のある海洋博公園内の無料ビーチ。水族館と一緒に一日楽しめます。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Emerald Beach (Ocean Expo Park)",
+     "url": "https://visitokinawajapan.com/discover/beach-information/emerald-beach-ocean-expo-park/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Visit Okinawa Japan: northern Okinawa beaches (July 2021 data)",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町石川424",
+   "web": "https://oki-park.jp/kaiyohaku/en/inst/75"
+  },
+  {
+   "id": "beach-sesoko",
+   "name": "Sesoko Beach",
+   "name_ja": "瀬底ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "5583-1 Sesoko, Motobu-cho, Kunigami-gun, Okinawa",
+   "about": "Long natural beach on Sesoko Island, reached by bridge from Motobu; known for very clear water and sunsets.",
+   "about_ja": "本部町から橋で渡れる瀬底島の天然ビーチ。透明度の高い海と夕日で知られています。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Sesoko Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/sesoko-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町瀬底5583-1",
+   "web": "https://www.sesokobeach.jp/"
+  },
+  {
+   "id": "beach-manza",
+   "name": "Manza Beach",
+   "name_ja": "万座ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2260 Seragaki, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Resort beach at ANA InterContinental Manza in Onna, across the bay from Cape Manzamo.",
+   "about_ja": "恩納村のANAインターコンチネンタル万座ビーチリゾートのビーチ。万座毛の対岸にあります。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Manza Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/manza-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村瀬良垣2260",
+   "web": "https://www.anaintercontinental-manza.jp/en/"
+  },
+  {
+   "id": "beach-busena",
+   "name": "Busena Beach",
+   "name_ja": "ブセナビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1808 Kise, Nago-shi, Okinawa",
+   "about": "Beach at The Busena Terrace resort in Nago, next to the Busena Marine Park underwater observatory.",
+   "about_ja": "名護市のザ・ブセナテラスのビーチ。ブセナ海中公園のすぐそばです。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Busena Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/busena-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Visit Okinawa Japan: northern Okinawa beaches (July 2021 data)",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県名護市喜瀬1808",
+   "web": "https://www.terrace.co.jp/en/busena/"
+  },
+  {
+   "id": "beach-moon",
+   "name": "Moon Beach",
+   "name_ja": "ムーンビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1203 Maeganeku, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Crescent-shaped resort beach in Onna at The Moon Beach Museum Resort, one of Okinawa's oldest resort beaches.",
+   "about_ja": "恩納村ザ・ムーンビーチミュージアムリゾートの三日月形のビーチ。沖縄でも歴史のあるリゾートビーチです。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Moon Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/moon-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村前兼久1203",
+   "web": "https://www.moonbeach.co.jp/en/"
+  },
+  {
+   "id": "beach-tiger",
+   "name": "Tiger Beach",
+   "name_ja": "タイガービーチ海水浴場",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1550-1 Fuchaku, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Free-entry beach in Onna, between Kin and Moon Beach.",
+   "about_ja": "恩納村富着にある入場無料のビーチです。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Tiger Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/tiger-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村富着1550-1"
+  },
+  {
+   "id": "beach-nabee",
+   "name": "Onna Seaside Park Nabee Beach",
+   "name_ja": "恩納海浜公園ナビービーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "419-4 Onna, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Village seaside park beach in Onna with free entry, free parking, camping and BBQ.",
+   "about_ja": "恩納村の海浜公園ビーチ。入場・駐車場無料で、キャンプやBBQもできます。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Onna Seaside Park Nabee Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/onna-seaside-civil-park-nabee-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村恩納419-4",
+   "web": "https://www.nabee.info/"
+  },
+  {
+   "id": "beach-kouri",
+   "name": "Kouri Beach",
+   "name_ja": "古宇利ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Kouri, Nakijin-son, Kunigami-gun, Okinawa",
+   "about": "Beach at the island end of the Kouri Bridge in Nakijin, with shallow turquoise water.",
+   "about_ja": "今帰仁村・古宇利大橋を渡ったたもとにあるビーチ。浅瀬のエメラルドグリーンの海が広がります。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Kouri Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/kouri-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡今帰仁村古宇利"
+  },
+  {
+   "id": "churaumi-aquarium",
+   "name": "Okinawa Churaumi Aquarium",
+   "name_ja": "沖縄美ら海水族館",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa 905-0206",
+   "about": "World-famous aquarium in Ocean Expo Park with whale sharks and manta rays in the giant Kuroshio Sea tank. Pairs well with a day of snorkeling at Sesoko or Minna Island nearby.",
+   "about_ja": "海洋博公園内の水族館。巨大水槽「黒潮の海」でジンベエザメやマンタを見られます。近くの瀬底島・水納島と組み合わせるのもおすすめ。",
+   "sources": [
+    {
+     "label": "Okinawa Churaumi Aquarium - Access",
+     "url": "https://churaumi.okinawa/en/guide/access/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 沖縄美ら海水族館, 石川, 本部町, 国頭郡, 沖縄県, 905-0206, 日本",
+     "url": "https://www.openstreetmap.org/way/378128429"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0206 沖縄県国頭郡本部町石川424",
+   "phone": "0980-48-3748",
+   "web": "https://churaumi.okinawa/en/",
+   "lat": 26.6943689,
+   "lon": 127.878038
   }
  ]
 }
