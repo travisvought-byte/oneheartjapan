@@ -9638,9 +9638,15 @@
     {
      "label": "MapQuest listing",
      "url": "https://startpage.mapquest.com/us/ohio/ohio-budokan-martial-arts-japanese-culture-ctr-553395352"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 2119 KEENAN AVE, DAYTON, OH, 45414",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2119+Keenan+Ave%2C+Dayton%2C+OH+45414&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.806269842486,
+   "lon": -84.194614102665
   },
   {
    "id": "naha-bus-terminal",
@@ -9659,11 +9665,17 @@
     {
      "label": "Okinawa Public Transport Guide (kotsu-okinawa.org)",
      "url": "https://kotsu-okinawa.org/en/index_info1.html"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市泉崎一丁目２０番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E6%B3%89%E5%B4%8E1%E4%B8%81%E7%9B%AE20"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒900-0021 沖縄県那覇市泉崎1丁目20",
-   "web": "https://kotsu-okinawa.org/en/index_info1.html"
+   "web": "https://kotsu-okinawa.org/en/index_info1.html",
+   "lat": 26.211163,
+   "lon": 127.676865
   },
   {
    "id": "naha-airport",
@@ -9678,10 +9690,16 @@
     {
      "label": "Okinawa Prefecture: Naha Airport Building Co. overview (PDF)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/018/962/nahakuukoubiru.pdf"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市鏡水１５０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%AD%97%E9%8F%A1%E6%B0%B4150%E7%95%AA%E5%9C%B0"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県那覇市字鏡水150番地"
+   "address_ja": "沖縄県那覇市字鏡水150番地",
+   "lat": 26.210526,
+   "lon": 127.649277
   },
   {
    "id": "tomarin-tomari-port",
@@ -9696,11 +9714,17 @@
     {
      "label": "Tabi-mag: Tomarin",
      "url": "https://tabi-mag.jp/on0305/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市前島三丁目２５番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%89%8D%E5%B3%B63-25-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市前島3-25-1",
-   "phone": "098-861-3341"
+   "phone": "098-861-3341",
+   "lat": 26.225233,
+   "lon": 127.684937
   },
   {
    "id": "vfw-post-9723-okinawa",
@@ -9875,11 +9899,17 @@
     {
      "label": "Asoview listing (checked 2026-12-21)",
      "url": "https://www.asoview.com/base/4179/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: サンセットビーチ, 美浜, 北谷町, 中頭郡, 沖縄県, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E3%82%B5%E3%83%B3%E3%82%BB%E3%83%83%E3%83%88%E3%83%93%E3%83%BC%E3%83%81+%E5%8C%97%E8%B0%B7&format=jsonv2&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜2 サンセットビーチ内",
-   "web": "https://www.asoview.com/base/4179/"
+   "web": "https://www.asoview.com/base/4179/",
+   "lat": 26.3131692,
+   "lon": 127.7550968
   },
   {
    "id": "reef-encounters-chatan",
@@ -9915,12 +9945,18 @@
     {
      "label": "taucher.net: Piranha Divers Okinawa",
      "url": "https://taucher.net/tauchbasis-piranha_divers_okinawa-faz10809"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Piranha Divers Okinawa, 2288-165, 名嘉真, 恩納村, 国頭郡, 沖縄県, 904-0401, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=Piranha+Divers+Okinawa&format=jsonv2&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0401 沖縄県国頭郡恩納村字仲間2288-532",
    "phone": "080-4277-1155",
-   "web": "http://www.piranha-divers.jp"
+   "web": "http://www.piranha-divers.jp",
+   "lat": 26.5229884,
+   "lon": 127.9267319
   },
   {
    "id": "nuchi-masu-salt-factory",
@@ -9935,13 +9971,19 @@
     {
      "label": "Okinawa Convention & Visitors Bureau (MICE)",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-140"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県うるま市与那城宮城２７６８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E4%B8%8E%E9%82%A3%E5%9F%8E%E5%AE%AE%E5%9F%8E2768"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-2423 沖縄県うるま市与那城宮城2768",
    "phone": "098-983-1140",
    "web": "http://www.nutima-su.jp",
-   "hours": "9:00-17:30"
+   "hours": "9:00-17:30",
+   "lat": 26.372847,
+   "lon": 127.989555
   },
   {
    "id": "gifu-castle",
@@ -9956,11 +9998,17 @@
     {
      "label": "Gifu Prefecture Tourism (kankou-gifu.jp)",
      "url": "https://www.kankou-gifu.jp/spot/912/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 岐阜城, 国道256号, 大宮町一丁目, 湊町, 岐阜市, 岐阜県, 500-8009, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=Gifu+Castle&format=jsonv2&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "岐阜県岐阜市天守閣18",
-   "phone": "058-263-4853"
+   "phone": "058-263-4853",
+   "lat": 35.4339171,
+   "lon": 136.782051
   },
   {
    "id": "suzuka-circuit",
@@ -9997,11 +10045,17 @@
     {
      "label": "Rurubu &more.",
      "url": "https://rurubu.jp/andmore/spot/80027614"
+    },
+    {
+     "label": "Coordinates: GSI: 京都府八幡市八幡高坊３０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%85%AB%E5%B9%A1%E5%B8%82%E5%85%AB%E5%B9%A1%E9%AB%98%E5%9D%8A30"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "京都府八幡市八幡高坊30",
-   "phone": "075-981-3001"
+   "phone": "075-981-3001",
+   "lat": 34.879768,
+   "lon": 135.699585
   },
   {
    "id": "bitchu-matsuyama-castle",
@@ -10016,11 +10070,17 @@
     {
      "label": "Rurubu &more.",
      "url": "https://rurubu.jp/andmore/spot/80033940"
+    },
+    {
+     "label": "Coordinates: GSI: 岡山県高梁市内山下１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E9%AB%98%E6%A2%81%E5%B8%82%E5%86%85%E5%B1%B1%E4%B8%8B1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "岡山県高梁市内山下1",
-   "phone": "0866-21-0461"
+   "phone": "0866-21-0461",
+   "lat": 34.808804,
+   "lon": 133.624893
   },
   {
    "id": "ryukyu-onsen-ryujin-no-yu",
@@ -10035,12 +10095,18 @@
     {
      "label": "Ryukyu Onsen Senagajima Hotel, hot spring page (checked 2026-12-21)",
      "url": "https://resorts.co.jp/senaga/en/ryujinhotspring"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 琉球温泉 瀬長島ホテル, 174-5, 瀬長, 豊見城市, 沖縄県, 901-0233, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E7%90%89%E7%90%83%E6%B8%A9%E6%B3%89+%E7%80%AC%E9%95%B7%E5%B3%B6%E3%83%9B%E3%83%86%E3%83%AB&format=jsonv2&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0233 沖縄県豊見城市瀬長174-5",
    "phone": "098-851-7167",
-   "web": "https://resorts.co.jp/senaga/en/ryujinhotspring"
+   "web": "https://resorts.co.jp/senaga/en/ryujinhotspring",
+   "lat": 26.1763046,
+   "lon": 127.6414336
   },
   {
    "id": "terme-villa-chula-u",
@@ -10059,11 +10125,17 @@
     {
      "label": "Rurubu spot page",
      "url": "https://rurubu.jp/andmore/spot/80043308"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Terme VILLA ちゅらーゆ, 国道58号, 美浜二丁目, 美浜, 北谷町, 中頭郡, 沖縄県, 904-0115, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=Terme+VILLA+Chula-u&format=jsonv2&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡北谷町美浜2",
-   "phone": "098-926-2611"
+   "phone": "098-926-2611",
+   "lat": 26.3130599,
+   "lon": 127.7559098
   },
   {
    "id": "hyatt-regency-seragaki",
@@ -12606,6 +12678,85 @@
    ],
    "checked": "2026-12-21",
    "web": "https://isshoniramen.com"
+  },
+  {
+   "id": "oh-hokkaido-revolving-sushi",
+   "name": "Hokkaido Revolving Sushi Bar",
+   "name_ja": "北海道回転寿司バー",
+   "category": "food",
+   "region": "ohio",
+   "address": "1466 Bethel Rd, Columbus, OH",
+   "about": "Conveyor-belt sushi on Bethel Road; ramen, hibachi and poke bowls come to the table by cart. All-you-can-eat dinner with a two-hour seating; lunch costs less. Open daily for lunch and dinner.",
+   "about_ja": "ベセル・ロードにある回転寿司店。ラーメン、鉄板焼き、ポケ丼はワゴンで席まで運ばれます。夕食は2時間制の食べ放題で、昼食はより手頃な価格です。毎日昼・夜営業。",
+   "sources": [
+    {
+     "label": "Columbus Monthly / Columbus Dispatch (via AOL), Linda Lee Baird",
+     "url": "https://www.aol.com/articles/hokkaido-revolving-sushi-bar-now-110456140.html"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-mi-ramen-bellbrook",
+   "name": "Mi Ramen",
+   "name_ja": "ミ・ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "4457 W. Franklin St., Bellbrook, OH",
+   "about": "Ramen shop in Bellbrook, near Dayton, serving Japanese dishes; opened June 2025.",
+   "about_ja": "デイトン近郊ベルブルックのラーメン店。2025年6月オープン、日本の料理を提供しています。",
+   "sources": [
+    {
+     "label": "Dayton Daily News, June 2, 2025",
+     "url": "https://www.daytondailynews.com/local/mi-ramen-with-authentic-japanese-cuisine-opening-in-bellbrook/HTDPVYRCJRFWDLNZLJS5SXQ5HM"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "937-709-9005",
+   "web": "https://www.facebook.com/profile.php?id=61575014554705"
+  },
+  {
+   "id": "oh-dozo-dayton",
+   "name": "DŌZO (at Tender Mercy)",
+   "name_ja": "どうぞ（テンダー・マーシー内）",
+   "category": "food",
+   "region": "ohio",
+   "address": "607 E. Third St., Dayton, OH",
+   "about": "Reservation-only sushi room in the back of Tender Mercy, downtown Dayton: small plates, two-piece nigiri and rolls.",
+   "about_ja": "デイトン中心部のバー「テンダー・マーシー」奥にある予約制の寿司ルーム。小皿料理、握り（2貫）、巻き寿司を楽しめます。",
+   "sources": [
+    {
+     "label": "Dayton Daily News",
+     "url": "https://www.daytondailynews.com/local/daytons-underground-sushi-experience-updates-menu-to-be-more-approachable/4YII2Z36IJFBZJGJ2W5DTHHFHM/"
+    },
+    {
+     "label": "DŌZO official site (bookings via Tock)",
+     "url": "https://dozo-sushi.com"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://dozo-sushi.com"
+  },
+  {
+   "id": "senagajima-umikaji-terrace",
+   "name": "Senagajima Umikaji Terrace",
+   "name_ja": "瀬長島ウミカジテラス",
+   "category": "food",
+   "region": "okinawa",
+   "address": "174-6 Senaga, Tomigusuku, Okinawa 901-0233",
+   "about": "White hillside terrace of cafes, local-food restaurants and craft shops on Senaga Island, near Naha Airport, with ocean and sunset views.",
+   "about_ja": "那覇空港近くの瀬長島にある白いテラス状の観光・ショッピングスポット。沖縄の食材を使ったグルメや雑貨店が並び、海と夕日を眺められます。",
+   "sources": [
+    {
+     "label": "Senagajima Umikaji Terrace (official)",
+     "url": "https://www.umikajiterrace.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-0233 沖縄県豊見城市瀬長174番地6",
+   "phone": "098-851-7446",
+   "web": "https://www.umikajiterrace.com/",
+   "hours": "10:00-21:00, open every day; shops/services/experiences 10:00-20:00; food from 11:00 (per official site; hours vary by shop)"
   }
  ]
 }
