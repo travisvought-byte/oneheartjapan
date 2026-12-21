@@ -787,6 +787,65 @@
    "phone": "585-429-6340",
    "email": "info@iikf.org",
    "web": "https://www.iikf.org"
+  },
+  {
+   "id": "tamaudun",
+   "name": "Tamaudun (Royal Mausoleum)",
+   "name_ja": "玉陵（たまうどぅん）",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "1-3 Shurikinjo-cho, Naha, Okinawa, Japan",
+   "address_ja": "沖縄県那覇市首里金城町1-3",
+   "about": "Royal tomb of the Ryukyu kings, part of the Shuri UNESCO sites next to Shurijo Castle Park. 15-minute walk from Shuri Station, or buses 7 and 8.",
+   "about_ja": "琉球国王の陵墓。首里城公園の隣。首里駅から徒歩15分。",
+   "sources": [
+    {
+     "label": "Yui Rail: History & Culture area",
+     "url": "https://yui-rail.co.jp/navi/en/?p=1470"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "sonohyan",
+   "name": "Sonohyan-Utaki Stone Gate",
+   "name_ja": "園比屋武御嶽石門",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "1-2 Shurikinjo-cho, Naha, Okinawa, Japan",
+   "address_ja": "沖縄県那覇市首里金城町1-2",
+   "phone": "098-886-2020",
+   "about": "Stone gate between Shurijo Castle's Kankai and Shurei gates where the Ryukyu king prayed for safe travel when leaving and returning to the castle. Phone is the Shurijo Castle Park Management Center.",
+   "about_ja": "首里城の歓会門と守礼門の間にある石門。国王が城を出入りする際に安全を祈った場所。",
+   "sources": [
+    {
+     "label": "Yui Rail: History & Culture area",
+     "url": "https://yui-rail.co.jp/navi/en/?p=1470"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "iwka-hq",
+   "name": "Isshinryu World Karate Association (IWKA) headquarters",
+   "name_ja": "一心流世界空手協会 本部",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "2-1-13 Kinaka, Uruma City, Okinawa, Japan",
+   "address_ja": "沖縄県うるま市喜仲2-1-13",
+   "about": "Headquarters address of the IWKA as listed on its dojo page, under Master Kichiro Shimabuku, 10th dan, son of the founder. Kinaka, then Chan village, is where Shimabuku Tatsuo was born and taught. Contact before visiting.",
+   "about_ja": "一心流世界空手協会の本部（島袋吉郎範士十段）。喜仲（旧喜屋武）は創始者・島袋龍夫の生地。訪問前に連絡を。",
+   "sources": [
+    {
+     "label": "ISJA / IWKA dojo list",
+     "url": "http://www.isja.com/iwka-2012/IWKA_Web_Page/Dojo.html"
+    },
+    {
+     "label": "Tatsuo Shimabuko 1908–1975",
+     "url": "https://sites.google.com/tsuzukete.com/home/isshin-ryu/history"
+    }
+   ],
+   "checked": "2026-12-21"
   }
  ]
 }
