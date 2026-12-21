@@ -12757,6 +12757,489 @@
    "phone": "098-851-7446",
    "web": "https://www.umikajiterrace.com/",
    "hours": "10:00-21:00, open every day; shops/services/experiences 10:00-20:00; food from 11:00 (per official site; hours vary by shop)"
+  },
+  {
+   "id": "oh-momohana-canton",
+   "name": "Momohana Ramen & Boba Tea (Canton)",
+   "name_ja": "モモハナ・ラーメン＆ボバティー（カントン店）",
+   "category": "food",
+   "region": "ohio",
+   "address": "4370 Belden Village Street NW, Canton, OH 44718",
+   "about": "Japanese ramen shop in the Belden Village area with boba tea and mochi doughnuts. Opened in October 2023. A second location is in Brunswick.",
+   "about_ja": "ベルデン・ビレッジ地区にある日本式ラーメン店。ボバティーやもちドーナツもあります。2023年10月開店。ブランズウィックにも店舗があります。",
+   "sources": [
+    {
+     "label": "Momohana official site",
+     "url": "https://momohanaoh.com"
+    },
+    {
+     "label": "City Lifestyle, Sept 2023",
+     "url": "https://citylifestyle.com/articles/new-cuisine-comes-to-canton"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "234-999-1500",
+   "web": "https://momohanaoh.com",
+   "hours": "Mon-Thu 11:00-21:30; Fri-Sat 11:00-22:00; Sun 11:00-21:00"
+  },
+  {
+   "id": "oh-edamame-ramen-niles",
+   "name": "Edamame Ramen (Niles)",
+   "name_ja": "エダマメ・ラーメン（ナイルズ店）",
+   "category": "food",
+   "region": "ohio",
+   "address": "760 Youngstown-Warren Road, Niles, OH",
+   "about": "Ramen, sushi and donburi rice bowls in Niles, just outside Youngstown. Opened in January 2023.",
+   "about_ja": "ヤングスタウン近郊のナイルズにある店で、ラーメン、寿司、丼ものを出しています。2023年1月開店。",
+   "sources": [
+    {
+     "label": "Business Journal Daily, Jan 24, 2023",
+     "url": "https://businessjournaldaily.com/?p=181950"
+    },
+    {
+     "label": "Business Journal Daily, Jan 24, 2023 (ribbon cutting)",
+     "url": "https://businessjournaldaily.com/?p=181927"
+    }
+   ],
+   "checked": "2026-12-21",
+   "hours": "Daily 11:00-21:30 (as reported Jan 2023)"
+  },
+  {
+   "id": "ginowan-tourism-association",
+   "name": "Ginowan City Tourism Association",
+   "name_ja": "宜野湾市観光振興協会",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "Ginowan Marine Support Center 1F, 7-10-27 Oyama, Ginowan, Okinawa 901-2223",
+   "about": "Ginowan's visitor office by Tropical Beach and the marina: maps, the city guidebook and local event information.",
+   "about_ja": "トロピカルビーチやマリーナ近くにある宜野湾市の観光窓口。地図やガイドブック、地域のイベント情報が手に入ります。",
+   "sources": [
+    {
+     "label": "Ginowan City tourism guidebook (PDF)",
+     "url": "https://www.city.ginowan.lg.jp/material/files/group/17/guidebok.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2223 沖縄県宜野湾市大山7-10-27 宜野湾マリン支援センター1階",
+   "phone": "098-897-2764",
+   "web": "https://ginowan.info"
+  },
+  {
+   "id": "tedako-hall",
+   "name": "Urasoe City Tedako Hall",
+   "name_ja": "浦添市てだこホール",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1-9-3 Nakama, Urasoe, Okinawa 901-2103",
+   "about": "One of Okinawa's largest concert halls, known for its acoustics; local, national and international performers.",
+   "about_ja": "音響の良さで知られる沖縄県内有数の大ホール。地元から国内外のアーティストまで公演が行われます。",
+   "sources": [
+    {
+     "label": "Urasoe City English living guide 2019 (PDF)",
+     "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2103 沖縄県浦添市仲間1-9-3",
+   "phone": "098-942-4360",
+   "hours": "9:00-22:00 (reception to 17:00); closed 2nd and 4th Mondays (per 2019 city guide)"
+  },
+  {
+   "id": "yui-no-machi",
+   "name": "Yui no Machi (Urasoe City Industrial Promotion Center)",
+   "name_ja": "浦添市産業振興センター 結の街",
+   "category": "history",
+   "region": "okinawa",
+   "address": "4-13-1 Jitchaku, Urasoe, Okinawa 901-2122",
+   "about": "Across from the National Theatre; the first floor has an exhibit on Urasoe's economic history and its ties with Americans.",
+   "about_ja": "国立劇場おきなわの向かい。1階では浦添の経済の歩みとアメリカとのつながりを紹介する展示があります。",
+   "sources": [
+    {
+     "label": "Urasoe City English living guide 2019 (PDF)",
+     "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2122 沖縄県浦添市勢理客4-13-1",
+   "web": "http://yuinomachi.jp/",
+   "hours": "9:00-22:00 (per 2019 city guide)"
+  },
+  {
+   "id": "jica-okinawa-center",
+   "name": "JICA Okinawa Center",
+   "name_ja": "JICA沖縄センター",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1143-1 Maeda, Urasoe, Okinawa 901-2552",
+   "about": "Japan International Cooperation Agency training center; hosts lectures, Friendship Seminars and an annual JICA Festival open to the public.",
+   "about_ja": "国際協力機構（JICA）の研修施設。講演会や交流セミナー、毎年のJICAフェスティバルなど一般向けの催しもあります。",
+   "sources": [
+    {
+     "label": "Urasoe City English living guide 2019 (PDF)",
+     "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2552 沖縄県浦添市前田1143-1",
+   "phone": "098-876-6000"
+  },
+  {
+   "id": "ana-sports-park-urasoe",
+   "name": "ANA SPORTS PARK Urasoe",
+   "name_ja": "ANA SPORTS PARK 浦添",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1-13-1 Nakama, Urasoe, Okinawa 901-2103",
+   "about": "Sports complex with track, indoor arena, a baseball park used for pro spring training, sumo ring and pool and sauna; tennis courts at 1-37-1 Makiminato.",
+   "about_ja": "陸上競技場、屋内アリーナ、プロ野球春季キャンプに使われる球場、相撲場、プール・サウナを備えた総合運動公園。テニスコートは牧港1-37-1。",
+   "sources": [
+    {
+     "label": "Urasoe City English living guide 2019 (PDF)",
+     "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2103 沖縄県浦添市仲間1-13-1"
+  },
+  {
+   "id": "urasoe-city-library",
+   "name": "Urasoe City Library",
+   "name_ja": "浦添市立図書館",
+   "category": "family",
+   "region": "okinawa",
+   "address": "2-2-1 Ahacha, Urasoe, Okinawa 901-2114",
+   "about": "Public library with a large children's section; anyone can read on site, borrowing for people who live or work in Urasoe.",
+   "about_ja": "児童書コーナーが充実した市立図書館。館内閲覧は誰でも可能、貸出は市内在住・在勤者が対象です。",
+   "sources": [
+    {
+     "label": "Urasoe City English living guide 2019 (PDF)",
+     "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2114 沖縄県浦添市安波茶2-2-1",
+   "phone": "098-876-4946",
+   "hours": "Tue-Sun 10:00-19:00; closed Mondays and holidays (per 2019 city guide)"
+  },
+  {
+   "id": "urasoe-harmony-center-uira",
+   "name": "Urasoe Harmony Center and Urasoe International Relations Association (UIRA)",
+   "name_ja": "浦添市ハーモニーセンター／浦添市国際交流協会",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "2-3-5 Ahacha, Urasoe, Okinawa 901-2114",
+   "about": "Community center home to local clubs, with a tea house; UIRA runs cooking and cultural exchange events for residents and newcomers.",
+   "about_ja": "地域の団体が集う交流施設で茶室もあります。浦添市国際交流協会が料理や異文化交流のイベントを開いています。",
+   "sources": [
+    {
+     "label": "Urasoe City English living guide 2019 (PDF)",
+     "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2114 沖縄県浦添市安波茶2-3-5",
+   "phone": "098-874-5711 (Harmony Center); 098-879-3010 (UIRA)",
+   "web": "https://okinawauira.wixsite.com/uira"
+  },
+  {
+   "id": "ryukyu-no-jii",
+   "name": "Kyodo Ryori Ryukyu no Jii (local cuisine)",
+   "name_ja": "郷土料理　琉球の爺",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-1-7 Hamasaki-cho, Ishigaki 907-0013, Japan",
+   "about": "Restaurant serving Yaeyama and Okinawan local cuisine.",
+   "about_ja": "八重山・沖縄の郷土料理が味わえるお店です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e9%83%b7%e5%9c%9f%e6%96%99%e7%90%86%e3%80%80%e7%90%89%e7%90%83%e3%81%ae%e7%88%ba/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0013 石垣市浜崎町2-1-7",
+   "phone": "0980-82-0070",
+   "hours": "17:00-24:00"
+  },
+  {
+   "id": "shima-ryori-minami-no-shima",
+   "name": "Shima Ryori Minami no Shima",
+   "name_ja": "島料理　南の島",
+   "category": "food",
+   "region": "okinawa",
+   "address": "224 Okawa, Ishigaki 907-0022, Japan",
+   "about": "Island-cuisine restaurant with folk song, sanshin and performing arts; reservation required, call ahead.",
+   "about_ja": "島料理のお店。民謡・三線・芸能も楽しめます。予約制なので電話でお問い合わせを。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e5%b3%b6%e6%96%99%e7%90%86%e3%80%80%e5%8d%97%e3%81%ae%e5%b3%b6/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0022 石垣市大川224",
+   "phone": "0980-82-8016",
+   "hours": "11:00-23:00"
+  },
+  {
+   "id": "funakura-no-sato",
+   "name": "Funakura no Sato",
+   "name_ja": "舟蔵の里",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2468-1 Arakawa, Ishigaki, Okinawa 907-0024, Japan",
+   "about": "Local-cuisine restaurant in Arakawa, open for lunch and dinner.",
+   "about_ja": "新川にある郷土料理のお店。昼と夜に営業しています。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e9%83%b7%e5%9c%9f%e6%96%99%e7%90%86-%e8%88%9f%e8%94%b5%e3%81%ae%e9%87%8c/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0024 沖縄県石垣市新川2468-1",
+   "phone": "0980-82-8108",
+   "hours": "11:00-14:00 / 17:00-22:00"
+  },
+  {
+   "id": "ajisai-ishigakijima",
+   "name": "Ajisai Ishigakijima",
+   "name_ja": "あじ彩石垣島",
+   "category": "food",
+   "region": "okinawa",
+   "address": "554-1 Okawa, Ishigaki, Okinawa 907-0022, Japan",
+   "about": "Evening restaurant serving local dishes in central Ishigaki.",
+   "about_ja": "石垣市中心部で地元料理を楽しめる夜営業のお店です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e3%81%82%e3%81%98%e5%bd%a9%e7%9f%b3%e5%9e%a3%e5%b3%b6-2/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0022 沖縄県石垣市大川554-1",
+   "phone": "0980-82-2700",
+   "hours": "17:30-22:00"
+  },
+  {
+   "id": "yorudo-ya",
+   "name": "Min'yo Izakaya Yorudo-ya (folk-song pub)",
+   "name_ja": "民謡居酒屋 よるど～屋",
+   "category": "food",
+   "region": "okinawa",
+   "address": "10-2 Misaki-cho, Ishigaki, Okinawa 907-0012, Japan",
+   "about": "Izakaya with live Yaeyama folk songs (min'yo) in the Misaki-cho nightlife area.",
+   "about_ja": "美崎町にある、八重山民謡のライブが楽しめる居酒屋です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e6%b0%91%e8%ac%a1%e5%b1%85%e9%85%92%e5%b1%8b-%e3%82%88%e3%82%8b%e3%81%a9%ef%bd%9e%e5%b1%8b/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0012 沖縄県石垣市美崎町10-2",
+   "phone": "0980-88-6010",
+   "hours": "18:00-23:00"
+  },
+  {
+   "id": "ishigaki-yaki-kamamoto",
+   "name": "Ishigaki-yaki Kamamoto (pottery kiln)",
+   "name_ja": "石垣焼窯元",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1356-71 Nagura, Ishigaki, Okinawa 907-0021, Japan",
+   "about": "Kiln making Ishigaki-yaki, the island's glazed pottery; works for sale.",
+   "about_ja": "石垣島の焼き物「石垣焼」の窯元。作品を購入できます。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e7%84%bc%e7%aa%af%e5%85%83/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0021 沖縄県石垣市名蔵1356-71",
+   "phone": "0980-88-8722",
+   "hours": "9:00-17:00"
+  },
+  {
+   "id": "yachimun-kan",
+   "name": "Yachimun-kan (pottery shop)",
+   "name_ja": "やちむん館",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1960-15 Shiraho, Ishigaki, Okinawa 907-0242, Japan",
+   "about": "Pottery (yachimun) and crafts shop in Shiraho village.",
+   "about_ja": "白保集落にある、やちむん（焼き物）と工芸品のお店です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e3%82%84%e3%81%a1%e3%82%80%e3%82%93%e9%a4%a8-2/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0242 沖縄県石垣市白保1960-15",
+   "phone": "0980-86-8960",
+   "hours": "10:00-17:00"
+  },
+  {
+   "id": "ishigakijima-glass-kan",
+   "name": "Ishigakijima no Glass-kan (glass shop)",
+   "name_ja": "石垣島のガラス館",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "2F, 3 Misaki-cho, Ishigaki, Okinawa 907-0012, Japan",
+   "about": "Glass crafts shop downtown, on the second floor.",
+   "about_ja": "市街地の2階にあるガラス工芸品のお店です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e5%b3%b6%e3%81%ae%e3%82%ac%e3%83%a9%e3%82%b9%e9%a4%a8/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0012 沖縄県石垣市美崎町3番地2階",
+   "phone": "0980-87-0966",
+   "hours": "10:00-19:00"
+  },
+  {
+   "id": "takamine-shuzo",
+   "name": "Takamine Shuzosho (awamori distillery)",
+   "name_ja": "有限会社 高嶺酒造所",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "930-2 Kabira, Ishigaki 907-0453, Japan",
+   "about": "Awamori distillery in Kabira; buy island spirits at the source.",
+   "about_ja": "川平にある泡盛の酒造所。島の泡盛を蔵元で購入できます。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e6%9c%89%e9%99%90%e4%bc%9a%e7%a4%be-%e9%ab%98%e5%b6%ba%e9%85%92%e9%80%a0%e6%89%80/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0453 石垣市川平930-2",
+   "phone": "0980-88-2201",
+   "hours": "9:00-17:00"
+  },
+  {
+   "id": "tamanaha-shuzo",
+   "name": "Tamanaha Shuzosho (awamori distillery)",
+   "name_ja": "玉那覇酒造所",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "47 Aza Ishigaki, Ishigaki, Okinawa 907-0023, Japan",
+   "about": "Awamori distillery in the Ishigaki district.",
+   "about_ja": "石垣地区にある泡盛の酒造所です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%8e%89%e9%82%a3%e8%a6%87%e9%85%92%e9%80%a0%e6%89%80/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0023 沖縄県石垣市字石垣47番地",
+   "phone": "0980-82-3165",
+   "hours": "8:30-17:00"
+  },
+  {
+   "id": "yaesen-shuzo",
+   "name": "Yaesen Shuzo factory shop (awamori)",
+   "name_ja": "有限会社 八重泉酒造工場内店舗",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1834 Ishigaki, Ishigaki, Okinawa 907-0023, Japan",
+   "about": "Shop inside the Yaesen awamori distillery.",
+   "about_ja": "泡盛「八重泉」の工場内にある売店です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e6%9c%89%e9%99%90%e4%bc%9a%e7%a4%be%e5%85%ab%e9%87%8d%e6%b3%89%e9%85%92%e9%80%a0/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0023 沖縄県石垣市石垣1834",
+   "phone": "0980-83-8000",
+   "hours": "9:00-16:00"
+  },
+  {
+   "id": "seifuku-shuzo",
+   "name": "Seifuku Shuzo (awamori distillery)",
+   "name_ja": "請福酒造有限会社",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "959 Aza Miyara, Ishigaki, Okinawa 907-0243, Japan",
+   "about": "Awamori distillery in Miyara.",
+   "about_ja": "宮良にある泡盛の酒造所です。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e8%ab%8b%e7%a6%8f%e9%85%92%e9%80%a0%e6%9c%89%e9%99%90%e4%bc%9a%e7%a4%be/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0243 沖縄県石垣市字宮良959番地",
+   "phone": "0980-84-4118",
+   "hours": "10:00-17:00"
+  },
+  {
+   "id": "ogimi-shokudo",
+   "name": "Ogimi Shokudo",
+   "name_ja": "おおぎみ食堂",
+   "category": "food",
+   "region": "okinawa",
+   "address": "195 Ogimi, Ogimi-son, Kunigami-gun, Okinawa 905-1306",
+   "about": "Local-cuisine diner in Ogimi, the Yanbaru village known for long-lived residents.",
+   "about_ja": "長寿の村として知られる大宜味村の郷土料理の食堂です。",
+   "sources": [
+    {
+     "label": "JAPAN 47 GO (JNTO) listing",
+     "url": "https://www.japan47go.travel/en/detail/db2e1f5a-3748-42ae-bf15-ed21a6ba7070"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-1306 沖縄県国頭郡大宜味村大宜味195",
+   "phone": "0980-44-3964",
+   "hours": "11:00-18:00; closed Saturdays"
+  },
+  {
+   "id": "ogimi-village-tourism-association",
+   "name": "Ogimi Village Tourism Association",
+   "name_ja": "一般社団法人大宜味村観光協会",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "95 Tsuha, Ogimi-son, Kunigami-gun, Okinawa 905-1318",
+   "about": "Visitor information for Ogimi Village in Yanbaru.",
+   "about_ja": "やんばる・大宜味村の観光案内窓口です。",
+   "sources": [
+    {
+     "label": "JAPAN 47 GO (JNTO) listing",
+     "url": "https://www.japan47go.travel/en/detail/b5b269c3-c0e5-40a2-972f-8522e2a7bf8b"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-1318 沖縄県国頭郡大宜味村津波95",
+   "phone": "0980-50-5707",
+   "hours": "09:00-17:00, open all year"
+  },
+  {
+   "id": "yomitan-tourism-association",
+   "name": "Yomitan Village Tourism Association",
+   "name_ja": "読谷村観光協会",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "Yomitan Village Community Promotion Center 1F, 2346-11 Kina, Yomitan Village, Nakagami District, Okinawa 904-0302",
+   "about": "The village's official tourism office: maps, event info and help planning a visit to Zakimi Castle, Cape Zanpa, Toya fishing port and the pottery village.",
+   "about_ja": "読谷村の公式観光案内所。座喜味城跡、残波岬、都屋漁港、やちむんの里などの情報や地図を案内しています。",
+   "sources": [
+    {
+     "label": "Yomitan Village Tourism Association (official)",
+     "url": "https://www.yomitan-kankou.jp/eng/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0302 沖縄県中頭郡読谷村喜名2346-11（読谷村地域振興センター1階）",
+   "phone": "098-958-6494",
+   "web": "https://www.yomitan-kankou.jp/eng/"
   }
  ]
 }
