@@ -12908,10 +12908,16 @@
     {
      "label": "Urasoe City English living guide 2019 (PDF)",
      "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県浦添市仲間一丁目１３番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E4%BB%B2%E9%96%931-13-1"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "〒901-2103 沖縄県浦添市仲間1-13-1"
+   "address_ja": "〒901-2103 沖縄県浦添市仲間1-13-1",
+   "lat": 26.250666,
+   "lon": 127.722839
   },
   {
    "id": "urasoe-city-library",
@@ -12926,12 +12932,18 @@
     {
      "label": "Urasoe City English living guide 2019 (PDF)",
      "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県浦添市安波茶二丁目２番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%AE%89%E6%B3%A2%E8%8C%B62-2-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2114 沖縄県浦添市安波茶2-2-1",
    "phone": "098-876-4946",
-   "hours": "Tue-Sun 10:00-19:00; closed Mondays and holidays (per 2019 city guide)"
+   "hours": "Tue-Sun 10:00-19:00; closed Mondays and holidays (per 2019 city guide)",
+   "lat": 26.247932,
+   "lon": 127.720863
   },
   {
    "id": "urasoe-harmony-center-uira",
@@ -12946,12 +12958,18 @@
     {
      "label": "Urasoe City English living guide 2019 (PDF)",
      "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県浦添市安波茶二丁目３番５号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%AE%89%E6%B3%A2%E8%8C%B62-3-5"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2114 沖縄県浦添市安波茶2-3-5",
    "phone": "098-874-5711 (Harmony Center); 098-879-3010 (UIRA)",
-   "web": "https://okinawauira.wixsite.com/uira"
+   "web": "https://okinawauira.wixsite.com/uira",
+   "lat": 26.248331,
+   "lon": 127.721962
   },
   {
    "id": "ryukyu-no-jii",
@@ -12966,12 +12984,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e9%83%b7%e5%9c%9f%e6%96%99%e7%90%86%e3%80%80%e7%90%89%e7%90%83%e3%81%ae%e7%88%ba/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市浜崎町二丁目１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E6%B5%9C%E5%B4%8E%E7%94%BA2-1-7"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0013 石垣市浜崎町2-1-7",
    "phone": "0980-82-0070",
-   "hours": "17:00-24:00"
+   "hours": "17:00-24:00",
+   "lat": 24.341394,
+   "lon": 124.151215
   },
   {
    "id": "shima-ryori-minami-no-shima",
@@ -12986,12 +13010,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e5%b3%b6%e6%96%99%e7%90%86%e3%80%80%e5%8d%97%e3%81%ae%e5%b3%b6/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市大川２２４番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%A4%A7%E5%B7%9D224"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0022 石垣市大川224",
    "phone": "0980-82-8016",
-   "hours": "11:00-23:00"
+   "hours": "11:00-23:00",
+   "lat": 24.339016,
+   "lon": 124.157768
   },
   {
    "id": "funakura-no-sato",
@@ -13006,12 +13036,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e9%83%b7%e5%9c%9f%e6%96%99%e7%90%86-%e8%88%9f%e8%94%b5%e3%81%ae%e9%87%8c/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市新川２４６８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E6%96%B0%E5%B7%9D2468-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0024 沖縄県石垣市新川2468-1",
    "phone": "0980-82-8108",
-   "hours": "11:00-14:00 / 17:00-22:00"
+   "hours": "11:00-14:00 / 17:00-22:00",
+   "lat": 24.356192,
+   "lon": 124.130783
   },
   {
    "id": "ajisai-ishigakijima",
@@ -13026,12 +13062,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e3%81%82%e3%81%98%e5%bd%a9%e7%9f%b3%e5%9e%a3%e5%b3%b6-2/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市大川５５４番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%A4%A7%E5%B7%9D554-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0022 沖縄県石垣市大川554-1",
    "phone": "0980-82-2700",
-   "hours": "17:30-22:00"
+   "hours": "17:30-22:00",
+   "lat": 24.34833,
+   "lon": 124.161179
   },
   {
    "id": "yorudo-ya",
@@ -13046,12 +13088,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e6%b0%91%e8%ac%a1%e5%b1%85%e9%85%92%e5%b1%8b-%e3%82%88%e3%82%8b%e3%81%a9%ef%bd%9e%e5%b1%8b/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市美崎町１０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E7%BE%8E%E5%B4%8E%E7%94%BA10-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0012 沖縄県石垣市美崎町10-2",
    "phone": "0980-88-6010",
-   "hours": "18:00-23:00"
+   "hours": "18:00-23:00",
+   "lat": 24.339407,
+   "lon": 124.155418
   },
   {
    "id": "ishigaki-yaki-kamamoto",
@@ -13066,12 +13114,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e7%84%bc%e7%aa%af%e5%85%83/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市名蔵１３５６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%90%8D%E8%94%B51356-71"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0021 沖縄県石垣市名蔵1356-71",
    "phone": "0980-88-8722",
-   "hours": "9:00-17:00"
+   "hours": "9:00-17:00",
+   "lat": 24.416758,
+   "lon": 124.13546
   },
   {
    "id": "yachimun-kan",
@@ -13086,12 +13140,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e3%82%84%e3%81%a1%e3%82%80%e3%82%93%e9%a4%a8-2/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市白保１９６０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E7%99%BD%E4%BF%9D1960-15"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0242 沖縄県石垣市白保1960-15",
    "phone": "0980-86-8960",
-   "hours": "10:00-17:00"
+   "hours": "10:00-17:00",
+   "lat": 24.392313,
+   "lon": 124.242783
   },
   {
    "id": "ishigakijima-glass-kan",
@@ -13106,12 +13166,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e5%b3%b6%e3%81%ae%e3%82%ac%e3%83%a9%e3%82%b9%e9%a4%a8/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市美崎町３番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E7%BE%8E%E5%B4%8E%E7%94%BA3%E7%95%AA%E5%9C%B0"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0012 沖縄県石垣市美崎町3番地2階",
    "phone": "0980-87-0966",
-   "hours": "10:00-19:00"
+   "hours": "10:00-19:00",
+   "lat": 24.338465,
+   "lon": 124.15683
   },
   {
    "id": "takamine-shuzo",
@@ -13126,12 +13192,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e6%9c%89%e9%99%90%e4%bc%9a%e7%a4%be-%e9%ab%98%e5%b6%ba%e9%85%92%e9%80%a0%e6%89%80/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市川平９３０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%B7%9D%E5%B9%B3930-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0453 石垣市川平930-2",
    "phone": "0980-88-2201",
-   "hours": "9:00-17:00"
+   "hours": "9:00-17:00",
+   "lat": 24.459913,
+   "lon": 124.140633
   },
   {
    "id": "tamanaha-shuzo",
@@ -13146,12 +13218,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e7%8e%89%e9%82%a3%e8%a6%87%e9%85%92%e9%80%a0%e6%89%80/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県石垣市石垣４７番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%AD%97%E7%9F%B3%E5%9E%A347%E7%95%AA%E5%9C%B0"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0023 沖縄県石垣市字石垣47番地",
    "phone": "0980-82-3165",
-   "hours": "8:30-17:00"
+   "hours": "8:30-17:00",
+   "lat": 24.342596,
+   "lon": 124.157417
   },
   {
    "id": "yaesen-shuzo",
@@ -13458,12 +13536,18 @@
     {
      "label": "Motobu Tourism Association: Yaedake",
      "url": "https://www.motobu-ka.com/tourist_info/tourist_info-post-679/"
+    },
+    {
+     "label": "Coordinates: OSM Nominatim: 八重岳桜の森公園, 並里, 本部町 (park feature itself)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&q=%E5%85%AB%E9%87%8D%E5%B2%B3%E6%A1%9C%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡本部町字並里921番地",
    "phone": "0980-47-2700",
-   "web": "https://www.motobu-ka.com/tourist_info/tourist_info-post-679/"
+   "web": "https://www.motobu-ka.com/tourist_info/tourist_info-post-679/",
+   "lat": 26.65157,
+   "lon": 127.9164069
   },
   {
    "id": "yamazato-cone-karst",
@@ -13516,6 +13600,10 @@
     {
      "label": "Motobu Tourism Association official site",
      "url": "https://www.motobu-ka.com/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県本部町大浜８８１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%9C%AC%E9%83%A8%E7%94%BA%E5%A4%A7%E6%B5%9C881"
     }
    ],
    "checked": "2026-12-21",
@@ -13523,7 +13611,9 @@
    "phone": "0980-47-3641",
    "web": "https://www.motobu-ka.com/",
    "hours": "Phone 9:00-17:00; may not answer on weekends and holidays (staff at events)",
-   "fax": "0980-47-3412"
+   "fax": "0980-47-3412",
+   "lat": 26.658037,
+   "lon": 127.885056
   },
   {
    "id": "valley-of-gangala",
@@ -13542,13 +13632,19 @@
     {
      "label": "Valley of Gangala access page",
      "url": "https://www.gangala.com/access/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市玉城前川２０２番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E5%89%8D%E5%B7%9D202"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0616 沖縄県南城市玉城字前川202番地",
    "phone": "098-948-4192",
    "web": "https://www.gangala.com/en/",
-   "hours": "Reservations 9:00-17:30, open every day. Entry by reserved guided tour only."
+   "hours": "Reservations 9:00-17:30, open every day. Entry by reserved guided tour only.",
+   "lat": 26.143373,
+   "lon": 127.744911
   },
   {
    "id": "nanjo-local-products-center",
@@ -13625,13 +13721,19 @@
     {
      "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
      "url": "https://www.kankou-nanjo.okinawa/buy/127/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市玉城玉城９０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E7%8E%89%E5%9F%8E90-4"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "南城市玉城玉城90-4",
    "phone": "098-949-7696",
    "web": "https://www.tamagusukuyaki.com/",
-   "hours": "9:00-18:00, irregular closing days"
+   "hours": "9:00-18:00, irregular closing days",
+   "lat": 26.136372,
+   "lon": 127.782082
   },
   {
    "id": "itanma-prawn-farm",
@@ -13646,13 +13748,19 @@
     {
      "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
      "url": "https://www.kankou-nanjo.okinawa/buy/124/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市知念知名１１９８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%9F%A5%E5%BF%B5%E5%AD%97%E7%9F%A5%E5%90%8D1198"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市知念字知名1198",
    "phone": "098-947-0605",
    "web": "https://itanma.jp/",
-   "hours": "Reception weekdays 9:00-17:00, weekends 10:00-16:00"
+   "hours": "Reception weekdays 9:00-17:00, weekends 10:00-16:00",
+   "lat": 26.189026,
+   "lon": 127.817055
   },
   {
    "id": "kanekobo-swordsmith",
@@ -13688,13 +13796,19 @@
     {
      "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
      "url": "https://www.kankou-nanjo.okinawa/buy/253/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市玉城屋嘉部２３４番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E5%AD%97%E5%B1%8B%E5%98%89%E9%83%A8234-4"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城字屋嘉部234-4",
    "phone": "098-988-3588",
    "web": "https://www.shimazakeya.com/",
-   "hours": "9:00-12:00 and 13:00-17:30; closed Saturday and Sunday, plus about two weekdays a month"
+   "hours": "9:00-12:00 and 13:00-17:30; closed Saturday and Sunday, plus about two weekdays a month",
+   "lat": 26.14587,
+   "lon": 127.764153
   },
   {
    "id": "okinawa-soba-kintaro",
@@ -13709,13 +13823,19 @@
     {
      "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
      "url": "https://www.kankou-nanjo.okinawa/eat/106/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市玉城船越１１９７番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E5%AD%97%E8%88%B9%E8%B6%8A1197"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城字船越1197",
    "phone": "098-988-3430",
    "web": "https://okinawasoba-kintarou.jp/",
-   "hours": "11:00-17:00 (last order 16:30); closed Wednesday unless a holiday"
+   "hours": "11:00-17:00 (last order 16:30); closed Wednesday unless a holiday",
+   "lat": 26.149006,
+   "lon": 127.753113
   },
   {
    "id": "ryushin-soba",
@@ -13730,13 +13850,19 @@
     {
      "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
      "url": "https://www.kankou-nanjo.okinawa/eat/107/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市大里仲間７３１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E5%A4%A7%E9%87%8C%E5%AD%97%E4%BB%B2%E9%96%93731-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市大里字仲間731-1",
    "phone": "098-946-7543",
    "web": "https://ryushinsoba.ti-da.net/",
-   "hours": "11:00-15:00; closed Tuesday, Wednesday and New Year"
+   "hours": "11:00-15:00; closed Tuesday, Wednesday and New Year",
+   "lat": 26.179272,
+   "lon": 127.741928
   },
   {
    "id": "cheese-guy-okinawa",
@@ -14156,13 +14282,19 @@
     {
      "label": "Official site",
      "url": "https://okinawa.shopdutyfree.com/en/226/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市おもろまち四丁目1番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E3%81%8A%E3%82%82%E3%82%8D%E3%81%BE%E3%81%A14-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市おもろまち4-1",
    "phone": "0120-782-460",
    "web": "https://okinawa.shopdutyfree.com/en/226/",
-   "hours": "10:00-20:00, open year-round; directly connected to Yui Rail Omoromachi Station; credit cards accepted"
+   "hours": "10:00-20:00, open year-round; directly connected to Yui Rail Omoromachi Station; credit cards accepted",
+   "lat": 26.223186,
+   "lon": 127.697266
   },
   {
    "id": "naha-main-place",
@@ -14181,13 +14313,19 @@
     {
      "label": "SAN-A official site",
      "url": "https://www.san-a.co.jp/en/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市おもろまち四丁目4番9号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E3%81%8A%E3%82%82%E3%82%8D%E3%81%BE%E3%81%A14-4-9"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市おもろまち4-4-9",
    "phone": "098-951-3300",
    "web": "https://www.san-a.co.jp/en/",
-   "hours": "9:00-22:00 daily (Food Hall until 23:00); about 5 min walk from Yui Rail Omoromachi Station; credit cards accepted"
+   "hours": "9:00-22:00 daily (Food Hall until 23:00); about 5 min walk from Yui Rail Omoromachi Station; credit cards accepted",
+   "lat": 26.225033,
+   "lon": 127.694359
   },
   {
    "id": "naha-traditional-crafts-center",
@@ -14206,13 +14344,19 @@
     {
      "label": "Official site",
      "url": "https://tenbusukan.jp/craftexperience.html"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市牧志三丁目2番10号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E7%89%A7%E5%BF%973-2-10"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市牧志3-2-10 てんぶす那覇2階",
    "phone": "098-868-7866",
    "web": "https://tenbusukan.jp/craftexperience.html",
-   "hours": "Exhibits 9:00-18:00, shop 10:00-20:00; closed Wednesdays and Dec 29-Jan 3; craft experience fees vary; about 5 min walk from Yui Rail Makishi Station"
+   "hours": "Exhibits 9:00-18:00, shop 10:00-20:00; closed Wednesdays and Dec 29-Jan 3; craft experience fees vary; about 5 min walk from Yui Rail Makishi Station",
+   "lat": 26.216415,
+   "lon": 127.689552
   },
   {
    "id": "jimmys-naha",
@@ -14231,13 +14375,19 @@
     {
      "label": "Official site",
      "url": "http://jimmys.co.jp/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市銘苅三丁目8番5号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E9%8A%98%E8%8B%853-8-5"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市銘苅3-8-5",
    "phone": "098-861-1110",
    "web": "http://jimmys.co.jp/",
-   "hours": "9:00-21:00 daily; 12 min walk from Yui Rail Furujima Station; credit cards accepted"
+   "hours": "9:00-21:00 daily; 12 min walk from Yui Rail Furujima Station; credit cards accepted",
+   "lat": 26.238008,
+   "lon": 127.695496
   },
   {
    "id": "nahart",
@@ -14256,13 +14406,19 @@
     {
      "label": "Official site",
      "url": "https://www.nahart.jp/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市久茂地三丁目26番27号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E8%8C%82%E5%9C%B03-26-27"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市久茂地3-26-27",
    "phone": "098-861-7810",
    "web": "https://www.nahart.jp/",
-   "hours": "9:00-22:00 (reception until 19:00); closed 1st and 3rd Mondays (see official site for holiday rules) and Dec 29-Jan 3; admission varies by event; about 6 min walk from Yui Rail Kencho-mae Station"
+   "hours": "9:00-22:00 (reception until 19:00); closed 1st and 3rd Mondays (see official site for holiday rules) and Dec 29-Jan 3; admission varies by event; about 6 min walk from Yui Rail Kencho-mae Station",
+   "lat": 26.216801,
+   "lon": 127.682915
   },
   {
    "id": "palette-kumoji",
@@ -14281,12 +14437,18 @@
     {
      "label": "Official site",
      "url": "https://www.palette-kumoji.co.jp/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市久茂地一丁目1番1号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E8%8C%82%E5%9C%B01-1-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市久茂地1-1-1",
    "web": "https://www.palette-kumoji.co.jp/",
-   "hours": "Varies by store; RYUBO Department Store 10:00-20:00, closed Jan 1; 1 min walk from Yui Rail Kencho-mae Station"
+   "hours": "Varies by store; RYUBO Department Store 10:00-20:00, closed Jan 1; 1 min walk from Yui Rail Kencho-mae Station",
+   "lat": 26.213209,
+   "lon": 127.678604
   },
   {
    "id": "naha-bus-sightseeing-tour",
@@ -14305,13 +14467,19 @@
     {
      "label": "Official site",
      "url": "https://daiichibus.co.jp/sightseeing-bus/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市泉崎一丁目20番1号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E6%B3%89%E5%B4%8E1-20-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市泉崎1-20-1",
    "phone": "098-868-3750 (Naha Bus Regular Sightseeing Office)",
    "web": "https://daiichibus.co.jp/sightseeing-bus/",
-   "hours": "Daily. Course A 9:00-16:00 (adult 6,500 yen, child 3,300 yen); Course B 8:30-18:00 (adult 7,800 yen, child 3,800 yen); lunch included; card online only; 5 min walk from Yui Rail Asahibashi Station"
+   "hours": "Daily. Course A 9:00-16:00 (adult 6,500 yen, child 3,300 yen); Course B 8:30-18:00 (adult 7,800 yen, child 3,800 yen); lunch included; card online only; 5 min walk from Yui Rail Asahibashi Station",
+   "lat": 26.211456,
+   "lon": 127.675957
   },
   {
    "id": "kyan-shoten",
@@ -14330,13 +14498,19 @@
     {
      "label": "Official site",
      "url": "https://www.e-awamori.co.jp/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市前島三丁目4番16号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%89%8D%E5%B3%B63-4-16"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市前島3-4-16",
    "phone": "098-868-5270",
    "web": "https://www.e-awamori.co.jp/",
-   "hours": "10:00-18:00, irregular holidays; 8 min walk from Yui Rail Miebashi Station; credit cards accepted"
+   "hours": "10:00-18:00, irregular holidays; 8 min walk from Yui Rail Miebashi Station; credit cards accepted",
+   "lat": 26.223114,
+   "lon": 127.68309
   }
  ]
 }
