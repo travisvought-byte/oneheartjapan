@@ -9949,6 +9949,167 @@
    "address_ja": "キャンプ・フォスター(キャンプ瑞慶覧)基地内",
    "phone": "098-970-2455 (commercial); DSN 315-645-2455",
    "web": "https://okinawa.usmc-mccs.org/about/camp-foster/inns-of-the-corps-camp-foster"
+  },
+  {
+   "id": "ishigaki-public-market",
+   "name": "Ishigaki City Public Market",
+   "name_ja": "石垣市公設市場",
+   "category": "food",
+   "region": "okinawa",
+   "address": "208 Okawa, Ishigaki, Okinawa 907-0022",
+   "about": "Three-floor public market in the Euglena Mall arcade in central Ishigaki: local fish, meat, island produce and souvenirs, with a market diner on the 3rd floor. Free entry; the market dates to 1899.",
+   "about_ja": "石垣島中心部のユーグレナモール内にある3階建ての公設市場。鮮魚や精肉、島の特産品、お土産がそろい、3階には食堂もあります。入場無料で、1899年創業の歴史ある市場です。",
+   "sources": [
+    {
+     "label": "Japan Guide Directory (GLTjp)",
+     "url": "https://www.gltjp.com/en/directory/item/13820/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0022 沖縄県石垣市大川208",
+   "phone": "0980-88-8634",
+   "web": "http://ishigaki-kousetsu-ichiba.com/",
+   "hours": "9:00-20:00 (varies by shop); closed 2nd and 4th Sundays",
+   "lat": 24.339768,
+   "lon": 124.158004
+  },
+  {
+   "id": "yakiniku-kinjou-ishigaki",
+   "name": "Yakiniku Kinjou (Ishigaki)",
+   "name_ja": "焼肉 金城",
+   "category": "food",
+   "region": "okinawa",
+   "address": "278 Okawa, Ishigaki, Okinawa",
+   "about": "Ishigaki beef yakiniku from the restaurant's own island ranch; about 60 seats with tatami and sunken-table seating, private rooms and courses. Reservations taken.",
+   "about_ja": "自社牧場の石垣牛を味わえる焼肉店。座敷や掘りごたつ、個室を含む約60席で、コース料理もあります。予約可。",
+   "sources": [
+    {
+     "label": "Tabelog",
+     "url": "https://ssl.tabelog.com/en/okinawa/A4705/A470501/47022914/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県石垣市字大川278",
+   "phone": "0980-87-9808"
+  },
+  {
+   "id": "koja-soba-miyako",
+   "name": "Koja Soba",
+   "name_ja": "古謝そば屋",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1517-1 Shimozato, Hirara, Miyakojima, Okinawa 906-0013",
+   "about": "Long-running Miyako soba shop with noodles from its own noodle factory and a light pork-bone and bonito broth. The house KOJA SOBA mixes Miyako soba and soki soba toppings with local mozuku seaweed.",
+   "about_ja": "直営製麺所の麺と、豚骨とカツオのあっさりスープが自慢の宮古そば店。宮古そばとソーキそばの具に宮古島産もずくをのせた「KOJASOBA」がおすすめです。",
+   "sources": [
+    {
+     "label": "Rurubu",
+     "url": "https://rurubu.jp/andmore/spot/80042987"
+    },
+    {
+     "label": "Trip.com (English address)",
+     "url": "https://uk.trip.com/restaurant/japan/miyakojima/detail/koja-soba-17095590"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒906-0013 沖縄県宮古島市平良下里1517-1",
+   "phone": "0980-72-8304",
+   "hours": "11:00-16:00 last order; closed Wednesdays"
+  },
+  {
+   "id": "oh-columbus-bonsai-society",
+   "name": "Columbus Bonsai Society",
+   "name_ja": "コロンバス盆栽協会",
+   "category": "community",
+   "region": "ohio",
+   "address": "The Wells Barn, Franklin Park Conservatory and Botanical Gardens, 1777 E. Broad Street, Columbus, OH 43203",
+   "about": "Bonsai club that meets on the third Sunday of each month at 2pm in the Wells Barn at Franklin Park Conservatory. Holds an annual show at Chadwick Arboretum.",
+   "about_ja": "毎月第3日曜日の午後2時から、フランクリン・パーク温室植物園内のウェルズ・バーンで集まる盆栽クラブです。チャドウィック植物園で毎年盆栽展も開いています。",
+   "sources": [
+    {
+     "label": "Columbus Bonsai Society home page (meeting place and schedule), checked 2026-12-21",
+     "url": "https://www.columbusbonsai.org/"
+    },
+    {
+     "label": "Franklin Park Conservatory plant societies page (conservatory address), checked 2026-12-21",
+     "url": "https://www.fpconservatory.org/education-programs/outreach-programs/plant-societies/"
+    },
+    {
+     "label": "Chadwick Arboretum: 53rd annual bonsai show",
+     "url": "https://chadwickarboretum.osu.edu/events/columbus-bonsai-society-53rd-annual-bonsai-show"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://www.columbusbonsai.org/"
+  },
+  {
+   "id": "okinawa-arena",
+   "name": "Okinawa Arena (Ryukyu Golden Kings)",
+   "name_ja": "沖縄アリーナ（琉球ゴールデンキングス）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1-16-1 Yamauchi, Okinawa City, Okinawa 904-0034",
+   "about": "Okinawa's largest multipurpose arena, about 10,000 seats, and home court of B.League basketball club the Ryukyu Golden Kings. Also hosts concerts and events.",
+   "about_ja": "約1万人を収容する沖縄最大級の多目的アリーナ。Bリーグ・琉球ゴールデンキングスのホームで、コンサートやイベントも開催されます。",
+   "sources": [
+    {
+     "label": "Koza Web: Okinawa Arena",
+     "url": "https://en.kozaweb.jp/plays/show/768"
+    },
+    {
+     "label": "Wikipedia: Okinawa Arena",
+     "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0034 沖縄県沖縄市山内1-16-1",
+   "phone": "050-5444-1478"
+  },
+  {
+   "id": "tapic-kenso-hiyagon-stadium",
+   "name": "Tapic Kenso Hiyagon Stadium (FC Ryukyu)",
+   "name_ja": "タピック県総ひやごんスタジアム（FC琉球）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "5-3-1 Hiyagon, Okinawa City, Okinawa",
+   "about": "Stadium in Okinawa Prefectural Comprehensive Athletic Park; home ground of J.League football club FC Ryukyu since 2014.",
+   "about_ja": "沖縄県総合運動公園内の陸上競技場。2014年からJリーグ・FC琉球のホームスタジアムです。",
+   "sources": [
+    {
+     "label": "National Stadium Tours: Tapic Kenso Hiyagon Stadium",
+     "url": "https://nationalstadium-tours.com/?p=4416"
+    },
+    {
+     "label": "FC Ryukyu ticket guide (PDF)",
+     "url": "https://fcryukyu.com/media/2023/en/ticket2023_en.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県沖縄市比屋根5-3-1",
+   "web": "https://fcryukyu.com/"
+  },
+  {
+   "id": "kanucha-golf-course",
+   "name": "Kanucha Resort Kanucha Golf Course",
+   "name_ja": "カヌチャリゾート カヌチャゴルフコース",
+   "category": "family",
+   "region": "okinawa",
+   "address": "156-2 Abu, Nago, Okinawa 905-2263",
+   "about": "Resort golf course at Kanucha Resort on Okinawa's northeast coast, open to the public with tee times bookable online.",
+   "about_ja": "沖縄本島北東部のカヌチャリゾート内にあるリゾートゴルフコース。一般利用可能で、オンライン予約ができます。",
+   "sources": [
+    {
+     "label": "GDO/Golf Digest reservation: access",
+     "url": "https://reserve.golfdigest.co.jp/golf-course/980505/access/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Kanucha Resort",
+     "url": "https://visitokinawajapan.com/?p=11931"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-2263 沖縄県名護市字安部156-2",
+   "phone": "0980-55-8880"
   }
  ]
 }
