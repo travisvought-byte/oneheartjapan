@@ -4602,10 +4602,16 @@
     {
      "label": "Ministry of the Environment – Yambaru NP access",
      "url": "https://www.env.go.jp/en/nature/nps/park/yambaru/access/index.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: クイナの森（ヤンバルクイナ生態展示学習施設）, 県道70号国頭東線, 国頭村, 国頭郡, 沖縄県, 905-1504",
+     "url": "https://www.openstreetmap.org/node/9740747076"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡国頭村安田1477-35"
+   "address_ja": "沖縄県国頭郡国頭村安田1477-35",
+   "lat": 26.7416321,
+   "lon": 128.2954676
   },
   {
    "id": "ufugi-nature-museum",
@@ -4668,11 +4674,17 @@
     {
      "label": "JNTO – Gesashi Mangroves",
      "url": "https://www.japan.travel/en/spot/527/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 慶佐次湾のヒルギ林, 国道331号, 慶佐次, 東村, 国頭郡, 沖縄県, 905-1206",
+     "url": "https://www.openstreetmap.org/node/4424483193"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡東村慶佐次53",
-   "web": "https://www.japan.travel/en/spot/527/"
+   "web": "https://www.japan.travel/en/spot/527/",
+   "lat": 26.6058938,
+   "lon": 128.1417912
   },
   {
    "id": "okukubi-river-mangroves",
@@ -4687,10 +4699,16 @@
     {
      "label": "Activity Japan – Okukubi River kayak",
      "url": "https://en.activityjapan.com/feature/okukubigawa_kayak"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 億首川 (Okukubi River), 金武町, 国頭郡, 沖縄県",
+     "url": "https://www.openstreetmap.org/relation/13322432"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡金武町"
+   "address_ja": "沖縄県国頭郡金武町",
+   "lat": 26.4715181,
+   "lon": 127.9256125
   },
   {
    "id": "nakijin-castle",
@@ -4705,10 +4723,16 @@
     {
      "label": "japan-guide.com – Nakijin Castle Ruins",
      "url": "https://www.japan-guide.com/e/e7110.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 今帰仁城跡, 県道115号線, 今泊, 今帰仁村, 国頭郡, 沖縄県, 905-0428",
+     "url": "https://www.openstreetmap.org/node/9749062280"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡今帰仁村今泊"
+   "address_ja": "沖縄県国頭郡今帰仁村今泊",
+   "lat": 26.6914906,
+   "lon": 127.9291076
   },
   {
    "id": "bise-fukugi",
@@ -4741,10 +4765,16 @@
     {
      "label": "Okinawa mytabi – Zanpa Misaki Lighthouse",
      "url": "https://okinawa-en.mytabi.net/zanpa-misaki-lighthouse.php"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 残波岬灯台, 読谷村, 中頭郡, 沖縄県, 904-0394",
+     "url": "https://www.openstreetmap.org/relation/13488024"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県中頭郡読谷村宇座"
+   "address_ja": "沖縄県中頭郡読谷村宇座",
+   "lat": 26.4410632,
+   "lon": 127.713673
   },
   {
    "id": "cape-chinen-park",
@@ -4759,10 +4789,16 @@
     {
      "label": "Feel Japan Okinawa – Cape Chinen Park",
      "url": "https://feeljapan.net/okinawa-en/spot/cape-chinen-park"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 知念岬公園, 知念久手堅, 南城市, 沖縄県",
+     "url": "https://www.openstreetmap.org/way/483769552"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "〒901-1511 沖縄県南城市知念久手堅523"
+   "address_ja": "〒901-1511 沖縄県南城市知念久手堅523",
+   "lat": 26.166661,
+   "lon": 127.8299222
   },
   {
    "id": "sefa-utaki",
@@ -4777,12 +4813,18 @@
     {
      "label": "Nanjo City – Sefa-utaki official (English)",
      "url": "https://okinawa-nanjo.jp/sefa/en/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 斎場御嶽, 国道331号, 知念久手堅, 南城市, 沖縄県, 901-1511",
+     "url": "https://www.openstreetmap.org/node/649372291"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-1511 沖縄県南城市知念久手堅（チケット：南城市地域物産館 知念久手堅539）",
    "phone": "098-949-1899",
-   "web": "https://okinawa-nanjo.jp/sefa/en/"
+   "web": "https://okinawa-nanjo.jp/sefa/en/",
+   "lat": 26.1733584,
+   "lon": 127.827408
   },
   {
    "id": "nakagusuku-hanta-michi",
@@ -4867,10 +4909,16 @@
     {
      "label": "Rurubu&more spot data: Kabira Bay (address, parking)",
      "url": "https://rurubu.jp/andmore/spot/80042703"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Kabira Bay, 県道207号川平高屋線, 川平, 石垣市, 沖縄県, 907-8501",
+     "url": "https://www.openstreetmap.org/node/4341361600"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県石垣市川平"
+   "address_ja": "沖縄県石垣市川平",
+   "lat": 24.4528003,
+   "lon": 124.143836
   },
   {
    "id": "sukuji-beach",
@@ -4949,10 +4997,16 @@
     {
      "label": "Walkerplus spot data: Yonaha Maehama Beach",
      "url": "https://www.walkerplus.com/spot/ar1047s52965/data.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 与那覇前浜, 宮古島市, 沖縄県",
+     "url": "https://www.openstreetmap.org/way/1007334733"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県宮古島市下地字与那覇"
+   "address_ja": "沖縄県宮古島市下地字与那覇",
+   "lat": 24.7360451,
+   "lon": 125.2611947
   },
   {
    "id": "higashi-hennazaki",
@@ -4971,10 +5025,16 @@
     {
      "label": "Walkerplus spot data: Higashi-Hennazaki",
      "url": "https://summer.walkerplus.com/odekake/detail/ar1047s45138/data.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 東平安名岬, 宮古島市, 沖縄県",
+     "url": "https://www.openstreetmap.org/node/1441709260"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県宮古島市城辺町保良平安名"
+   "address_ja": "沖縄県宮古島市城辺町保良平安名",
+   "lat": 24.7188134,
+   "lon": 125.4691408
   },
   {
    "id": "kondoi-beach",
@@ -4993,10 +5053,16 @@
     {
      "label": "Walkerplus spot data: Kondoi Beach",
      "url": "https://summer.walkerplus.com/odekake/detail/ar1047s576306/data.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: コンドイビーチ, 竹富, 竹富町, 八重山郡, 沖縄県, 907-8503",
+     "url": "https://www.openstreetmap.org/way/737451274"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県八重山郡竹富町竹富"
+   "address_ja": "沖縄県八重山郡竹富町竹富",
+   "lat": 24.3253767,
+   "lon": 124.0772031
   },
   {
    "id": "cape-irizaki",
@@ -5015,10 +5081,16 @@
     {
      "label": "Rurubu&more spot data: Cape Irizaki monument (address)",
      "url": "https://rurubu.jp/andmore/spot/80043602"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 西崎 (Irizaki), 与那国町, 八重山郡, 沖縄県",
+     "url": "https://www.openstreetmap.org/node/2950236384"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県八重山郡与那国町久部良"
+   "address_ja": "沖縄県八重山郡与那国町久部良",
+   "lat": 24.4501678,
+   "lon": 122.9343048
   },
   {
    "id": "furuzamami-beach",
@@ -5125,10 +5197,16 @@
     {
      "label": "Rurubu&more spot data: Hatenohama (address, access)",
      "url": "https://rurubu.jp/andmore/spot/80043435"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: はての浜, 奥武, 久米島町, 島尻郡, 沖縄県, 901-3106",
+     "url": "https://www.openstreetmap.org/node/4832279529"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県島尻郡久米島町（泊フィッシャリーナから船で約20分）"
+   "address_ja": "沖縄県島尻郡久米島町（泊フィッシャリーナから船で約20分）",
+   "lat": 26.3456965,
+   "lon": 126.8853904
   },
   {
    "id": "ie-gusukuyama",
@@ -5143,10 +5221,16 @@
     {
      "label": "Rurubu&more spot data: Gusukuyama (address, access)",
      "url": "https://rurubu.jp/andmore/spot/80043255"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 城山 (Gusukuyama), 伊江村, 国頭郡, 沖縄県, 905-0503",
+     "url": "https://www.openstreetmap.org/node/8301496732"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡伊江村東江上"
+   "address_ja": "沖縄県国頭郡伊江村東江上",
+   "lat": 26.7197867,
+   "lon": 127.8071201
   },
   {
    "id": "ie-beach",
@@ -5185,13 +5269,19 @@
     {
      "label": "Okinawa Convention & Visitors Bureau (MICE): Ryukyu Glass Village",
      "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-163"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 琉球ガラスクラフト, 沖縄県糸満市福地169, 国道331号旧道, 糸洲, 糸満市, 沖縄県, 901-0345",
+     "url": "https://www.openstreetmap.org/node/1997920514"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0345 沖縄県糸満市字福地169番地",
    "phone": "098-997-4784",
    "web": "https://www.ryukyu-glass.co.jp/",
-   "hours": "9:30-17:30, open year-round (official site; OCVB lists 9:00-18:00)"
+   "hours": "9:30-17:30, open year-round (official site; OCVB lists 9:00-18:00)",
+   "lat": 26.0975433,
+   "lon": 127.6777668
   },
   {
    "id": "tsuboya-pottery-museum",
@@ -5210,13 +5300,19 @@
     {
      "label": "japan-guide.com: Tsuboya Pottery District",
      "url": "https://www.japan-guide.com/e/e7115.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 壺屋焼物博物館, 壺屋やちむん通り, 壺屋一丁目, 那覇市, 沖縄県, 900-8585",
+     "url": "https://www.openstreetmap.org/way/405576602"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市壺屋1-9-32",
    "phone": "098-862-3761",
    "web": "http://www.edu.city.naha.okinawa.jp/tsuboya/",
-   "hours": "10:00-18:00 (last entry 17:30). Closed Mondays (open if a national holiday) and Dec 28-Jan 4."
+   "hours": "10:00-18:00 (last entry 17:30). Closed Mondays (open if a national holiday) and Dec 28-Jan 4.",
+   "lat": 26.2138334,
+   "lon": 127.6907879
   },
   {
    "id": "tsuboya-yachimun-street",
@@ -5231,11 +5327,17 @@
     {
      "label": "japan-guide.com: Tsuboya Pottery District",
      "url": "https://www.japan-guide.com/e/e7115.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 壺屋やちむん通り, 壺屋一丁目, 牧志, 那覇市, 沖縄県, 900-8585",
+     "url": "https://www.openstreetmap.org/way/104798533"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市壺屋",
-   "hours": "Varies by shop"
+   "hours": "Varies by shop",
+   "lat": 26.2129114,
+   "lon": 127.6918066
   },
   {
    "id": "yachimun-no-sato-yomitan",
@@ -5250,12 +5352,18 @@
     {
      "label": "Rurubu: Yachimun no Sato",
      "url": "https://rurubu.jp/andmore/spot/80043286"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: やちむんの里, 読谷道路, 座喜味, 読谷村, 中頭郡, 沖縄県, 904-0301",
+     "url": "https://www.openstreetmap.org/way/189820919"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡読谷村座喜味2653",
    "phone": "098-982-9216 (Yomitan Village Commerce & Tourism Division)",
-   "hours": "Free to stroll; workshop hours and closed days vary"
+   "hours": "Free to stroll; workshop hours and closed days vary",
+   "lat": 26.4069025,
+   "lon": 127.7542655
   },
   {
    "id": "bashofu-hall-kijoka",
@@ -5270,12 +5378,18 @@
     {
      "label": "Rurubu: Ogimi Village Bashofu Hall",
      "url": "https://rurubu.jp/andmore/spot/80043102"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 大宜味村立芭蕉布会館, 喜如嘉, 大宜味村, 国頭郡, 沖縄県, 905-1303",
+     "url": "https://www.openstreetmap.org/way/941655902"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡大宜味村喜如嘉454",
    "phone": "0980-44-3033",
-   "hours": "10:00-17:00; closed Sundays and occasional days"
+   "hours": "10:00-17:00; closed Sundays and occasional days",
+   "lat": 26.7056514,
+   "lon": 128.1440794
   },
   {
    "id": "national-theatre-okinawa",
@@ -5294,13 +5408,19 @@
     {
      "label": "Mapple: National Theatre Okinawa",
      "url": "https://www.mapple.net/spot/47010969/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 国立劇場おきなわ, 臨港道路港湾1号線, 西洲一丁目, 浦添市, 沖縄県, 901-2501",
+     "url": "https://www.openstreetmap.org/way/190679343"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県浦添市勢理客4丁目14-1",
    "phone": "098-871-3350 (reception 10:00-17:30)",
    "web": "https://www.nt-okinawa.or.jp/",
-   "hours": "Performance days vary; closed Dec 29-Jan 3 and maintenance periods"
+   "hours": "Performance days vary; closed Dec 29-Jan 3 and maintenance periods",
+   "lat": 26.2463637,
+   "lon": 127.6886889
   },
   {
    "id": "shikinaen-royal-garden",
@@ -5319,13 +5439,19 @@
     {
      "label": "UNESCO World Heritage Centre: Gusuku Sites (972)",
      "url": "https://whc.unesco.org/en/list/972/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 識名園, 那覇市, 沖縄県, 900-8585",
+     "url": "https://www.openstreetmap.org/way/124875236"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市字真地421-7",
    "phone": "098-855-5936",
    "web": "http://www.city.naha.okinawa.jp/kakuka/kyouikubunkazai",
-   "hours": "9:00-17:30 (Apr-Sep), 9:00-17:00 (Oct-Mar); last entry 30 min before close. Closed Wednesdays (next day if Wednesday is a holiday)."
+   "hours": "9:00-17:30 (Apr-Sep), 9:00-17:00 (Oct-Mar); last entry 30 min before close. Closed Wednesdays (next day if Wednesday is a holiday).",
+   "lat": 26.2040713,
+   "lon": 127.7157326
   },
   {
    "id": "nakagusuku-castle-ruins",
@@ -5344,13 +5470,19 @@
     {
      "label": "OCVB (MICE): Nakagusuku Castle Ruins",
      "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-295"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 中城城跡, 県道146号線, 泊, 中城村, 中頭郡, 沖縄県, 901-2403",
+     "url": "https://www.openstreetmap.org/way/218650220"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡中城村字泊1258番地（管理事務所：〒901-2314 沖縄県中頭郡北中城村字大城503番地）",
    "phone": "098-935-5719",
    "web": "http://www.nakagusuku-jo.jp/",
-   "hours": "8:30-17:00; until 18:00 May-Sep"
+   "hours": "8:30-17:00; until 18:00 May-Sep",
+   "lat": 26.2839342,
+   "lon": 127.8011595
   },
   {
    "id": "katsuren-castle-ruins",
