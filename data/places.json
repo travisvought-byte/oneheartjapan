@@ -3139,6 +3139,637 @@
    "checked": "2026-12-21",
    "instructor": "Master Gary Varnell",
    "state": "TN"
+  },
+  {
+   "id": "king-tacos-kin",
+   "name": "King Tacos Kin Main Store (birthplace of taco rice)",
+   "name_ja": "キングタコス 金武本店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4244-4 Kin, Kin Town, Kunigami District, Okinawa 904-1201",
+   "about": "The original taco rice shop, where Matsuzo Gibo created the dish in 1984. Order the Taco Rice Cheese Vegetable. Big portions, about 1,000 yen budget, cash only, often a line. About 2 minutes' walk from the Kin Iriguchi bus stop.",
+   "about_ja": "1984年に儀保松三さんがタコライスを生み出した元祖の店。定番は「タコライスチーズ野菜」。ボリュームたっぷりで予算は1,000円ほど、カード不可。金武入口バス停から徒歩約2分。",
+   "sources": [
+    {
+     "label": "Japan Travel by GLTJP: King Tacos Kin Main Store",
+     "url": "https://www.gltjp.com/en/directory/item/16769/"
+    },
+    {
+     "label": "GLTJP (日本語): キングタコス 金武本店",
+     "url": "https://www.gltjp.com/ja/directory/item/16769/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡金武町金武4244-4",
+   "phone": "090-1947-1684",
+   "web": "https://www.facebook.com/kingtacos",
+   "hours": "Daily 10:30-21:00",
+   "lat": 26.4532829,
+   "lon": 127.9172771
+  },
+  {
+   "id": "blue-seal-makiminato",
+   "name": "Blue Seal Makiminato Main Store / Ice Park",
+   "name_ja": "ブルーシール 牧港本店(ブルーシールアイスパーク)",
+   "category": "food",
+   "region": "okinawa",
+   "address": "5-5-6 Makiminato, Urasoe City, Okinawa",
+   "about": "Blue Seal's first and main store (opened 1963), a retro American diner serving burgers, ice cream and parfaits. The Ice Park next door runs a decorate-your-own ice cream bar activity several times a day.",
+   "about_ja": "1963年オープンのブルーシール1号店・本店。レトロなアメリカンダイナー風で、ハンバーガーやアイス、パフェが楽しめます。隣のアイスパークではアイスバーのデコ体験(1日数回)ができます。",
+   "sources": [
+    {
+     "label": "Okinawa Island Guide: Blue Seal Makiminato main branch",
+     "url": "https://www.oki-islandguide.com/food_and_drink/blue-seal-makiminato-main-branch"
+    },
+    {
+     "label": "Wikipedia: Blue Seal",
+     "url": "https://en.wikipedia.org/wiki/Blue_Seal"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県浦添市牧港5-5-6",
+   "phone": "098-877-8258",
+   "hours": "Daily 9:00-24:00; Fri-Sat until 1:00"
+  },
+  {
+   "id": "blue-seal-kokusai-dori",
+   "name": "Blue Seal Café Kokusai Street Store",
+   "name_ja": "ブルーシール 国際通り店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-2-32 Makishi, Naha City, Okinawa 900-0013",
+   "about": "Blue Seal on Kokusai-dori with 20+ flavors including beni-imo, shikuwasa and salt chinsuko, plus soft serve and crepes. About 9 minutes' walk from Miebashi Station (Yui Rail).",
+   "about_ja": "国際通りのブルーシール。紅いも・シークヮーサー・塩ちんすこうなど20種類以上のフレーバーに、ソフトクリームやクレープも。ゆいレール美栄橋駅から徒歩約9分。",
+   "sources": [
+    {
+     "label": "GLTJP: Blue Seal Café Kokusai Street Store",
+     "url": "https://www.gltjp.com/en/directory/item/13420/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市牧志1-2-32",
+   "phone": "098-867-1450",
+   "hours": "Daily 10:00-22:30 (about Jul-Sep until 23:00)"
+  },
+  {
+   "id": "aw-makiminato",
+   "name": "A&W Makiminato",
+   "name_ja": "A&W 牧港店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4-9-1 Makiminato, Urasoe City, Okinawa",
+   "about": "A classic A&W with a real drive-in: order by speaker from your parking space and food is brought to your car. Try the root beer.",
+   "about_ja": "本格的なドライブイン付きのA&W。駐車スペースからマイクで注文すると、車まで料理を届けてくれます。名物のルートビアをどうぞ。",
+   "sources": [
+    {
+     "label": "るるぶ&more: A&W 牧港店",
+     "url": "https://rurubu.jp/andmore/spot/80042842"
+    },
+    {
+     "label": "DiGJAPAN: A&W Makiminato",
+     "url": "https://digjapan.travel/en/blog/id=12706"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県浦添市牧港4-9-1",
+   "phone": "098-876-6081",
+   "hours": "Daily 6:00-2:00 (next day)",
+   "lat": 26.2666503,
+   "lon": 127.728384
+  },
+  {
+   "id": "orion-happy-park",
+   "name": "Orion Happy Park (Orion Nago Brewery)",
+   "name_ja": "オリオンハッピーパーク(オリオンビール名護工場)",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-2-1 Agarie, Nago City, Okinawa 905-0021",
+   "about": "Orion's brewery in Nago. A guided tour of about 60 minutes covers brewing to packaging, then up to two glasses of Orion (non-alcoholic beer or jasmine tea for drivers and kids). Adults 1,000 yen. Indoors, good for rainy days; the line itself doesn't run on weekends and holidays.",
+   "about_ja": "名護にあるオリオンビールの工場。約60分のガイドツアーで醸造から充填までを見学し、最後に2杯まで試飲できます(ノンアルコールやさんぴん茶も)。大人1,000円。屋内なので雨の日にもおすすめ。",
+   "sources": [
+    {
+     "label": "GLTJP: Orion Happy Park",
+     "url": "https://www.gltjp.com/en/directory/item/13768"
+    },
+    {
+     "label": "Orion Breweries: Company Overview",
+     "url": "https://www.orionbeer.co.jp/en/about/aboutus.html"
+    },
+    {
+     "label": "Orion Happy Park official (Japanese)",
+     "url": "https://www.orionbeer.co.jp/happypark/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県名護市東江2-2-1",
+   "phone": "0570-00-4103",
+   "web": "https://www.orionbeer.co.jp/happypark/",
+   "hours": "9:30-17:00; closed Mondays, New Year period and designated days. Book by 16:00 the day before."
+  },
+  {
+   "id": "shuri-soba",
+   "name": "Shuri Soba",
+   "name_ja": "首里そば",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-7 Shuri Akata-cho, Naha City, Okinawa 903-0813",
+   "about": "Much-loved Okinawa soba shop in a renovated old house a short walk from Shuri Castle. Handmade flat noodles in a clear pork-and-bonito broth; also juushii (seasoned rice). Lines form before opening.",
+   "about_ja": "首里城から歩いてすぐ、古民家を改装した人気の沖縄そば店。手打ちの平麺と、豚とかつおの澄んだスープ。じゅーしーもあります。開店前から行列ができます。",
+   "sources": [
+    {
+     "label": "GLTJP: Shuri Soba",
+     "url": "https://www.gltjp.com/en/directory/item/13454/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市首里赤田町1-7",
+   "phone": "098-884-0556",
+   "hours": "11:30-14:00 or until sold out; closed Thursdays and Sundays"
+  },
+  {
+   "id": "kishimoto-shokudo",
+   "name": "Kishimoto Shokudo (Motobu main store)",
+   "name_ja": "きしもと食堂(本店)",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Near Toguchi Port, Motobu Town, Okinawa (street number not given in source)",
+   "about": "Century-old Okinawa soba shop on Motobu's 'soba road', on the way to Churaumi Aquarium, still making soba the traditional way. There is also a separate Yaedake branch.",
+   "about_ja": "美ら海水族館方面、本部の「そば街道」にある100年以上続く老舗。昔ながらの製法で沖縄そばを作り続けています。八重岳店もあります。",
+   "sources": [
+    {
+     "label": "Okinawa Island Guide: Kishimoto Shokudo",
+     "url": "https://oki-islandguide.com/food_and_drink/kishimoto-shokudo"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町 渡久地港近く(番地は出典に記載なし)",
+   "phone": "0980-47-2887",
+   "hours": "11:00-17:30; closed Wednesdays",
+   "lat": 26.657204,
+   "lon": 127.911039
+  },
+  {
+   "id": "makishi-public-market",
+   "name": "Naha City First Makishi Public Market",
+   "name_ja": "那覇市第一牧志公設市場",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-10-1 Matsuo, Naha City, Okinawa 900-0014",
+   "about": "Naha's 'kitchen', just off Kokusai-dori. City market since December 1950, rebuilt and reopened in March 2023: about 75 stalls of fish, pork, island vegetables and souvenirs downstairs, restaurants upstairs. Use the mochiage service (since 1990): buy fish below and have a 2nd-floor restaurant cook it for a separate fee.",
+   "about_ja": "国際通りからすぐの「那覇の台所」。1950年12月に市営市場となり、2023年3月に元の場所で新しく再開。1階に鮮魚・豚肉・島野菜など約75店、2階に食堂。1階で買った魚を2階の食堂で調理してもらえる「持ち上げ」(1990年開始、調理代は別)が名物です。",
+   "sources": [
+    {
+     "label": "GLTJP: Naha City First Makishi Public Market",
+     "url": "https://gltjp.com/en/directory/item/13361"
+    },
+    {
+     "label": "Highlighting Japan (Government of Japan), Nov 2025: Makishi Public Market",
+     "url": "https://www.gov-online.go.jp/hlj/en/november_2025/november_2025-07.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市松尾2-10-1",
+   "phone": "098-867-6560",
+   "hours": "8:00-21:00; closed 4th Sunday (except December), New Year's Day, Lunar New Year, Lunar Obon and other days"
+  },
+  {
+   "id": "oh-tensuke-market",
+   "name": "Tensuke Market",
+   "name_ja": "天輔マーケット",
+   "category": "food",
+   "region": "ohio",
+   "address": "1167 Old Henderson Rd, Columbus, OH 43220",
+   "about": "Ohio's best-known all-Japanese supermarket (fish, produce, rice, snacks, a big sake selection), the anchor of Japan Marketplace in northwest Columbus.",
+   "about_ja": "コロンバス北西部「ジャパン・マーケットプレイス」の中心となる本格的な日本食スーパー。鮮魚、米、菓子、日本酒が豊富。",
+   "sources": [
+    {
+     "label": "MapQuest listing",
+     "url": "https://www.mapquest.com/us/ohio/tensuke-market-372296043"
+    },
+    {
+     "label": "Japanese groceries in Cleveland area blog (phone)",
+     "url": "https://usacoco.blogspot.com/2009/10/japanese-groceries-in-cleveland-area.html"
+    },
+    {
+     "label": "DadCooksDinner visit (website, sake)",
+     "url": "https://www.dadcooksdinner.com/winter-break-road-trip-tensuke-market-columbus-oh/"
+    },
+    {
+     "label": "NPR: A surprising Japanese presence in central Ohio",
+     "url": "https://www.npr.org/sections/thesalt/2016/05/11/476198119/a-surprising-japanese-presence-in-central-ohio"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(614) 451-6002",
+   "web": "https://tensukemarket.com"
+  },
+  {
+   "id": "oh-tensuke-ramen",
+   "name": "Tensuke Ramen (Tensuke Express)",
+   "name_ja": "天輔ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "1155 Old Henderson Rd, Columbus, OH 43220",
+   "about": "Long-running ramen shop attached to Tensuke Market: paitan, tonkotsu, miso and shoyu bowls.",
+   "about_ja": "天輔マーケット併設の老舗ラーメン店。白湯・豚骨・味噌・醤油。",
+   "sources": [
+    {
+     "label": "Breakfast With Nick: best ramen in Columbus (2023)",
+     "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    },
+    {
+     "label": "MapQuest listing",
+     "url": "https://startpage.mapquest.com/us/ohio/tensuke-express-372296044"
+    },
+    {
+     "label": "Experience Columbus (website)",
+     "url": "https://www.experiencecolumbus.com/blog/post/10-japanese-restaurants-to-explore/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://tensukeexpress.com"
+  },
+  {
+   "id": "oh-belles-bread",
+   "name": "Belle's Bread",
+   "name_ja": "ベルズ・ブレッド",
+   "category": "food",
+   "region": "ohio",
+   "address": "Japan Marketplace, Kenny Centre, off Henderson Rd (Old Henderson Rd), Columbus, OH 43220 (street number not confirmed)",
+   "about": "French-inspired Japanese bakery (opened 2011): curry donuts, red bean rolls, strawberry cake, crepes; named one of America's best Japanese bakeries by Food & Wine (2018).",
+   "about_ja": "フランス風の日本のパン屋（2011年開店）。カレーパン、あんパン、苺ケーキなど。",
+   "sources": [
+    {
+     "label": "NBC4: Belle's Bread at Japan Marketplace (2024)",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/belles-bread-one-of-six-family-owned-businesses-at-japan-marketplace/amp/"
+    },
+    {
+     "label": "Belle's Bread site",
+     "url": "https://bellesbread.japanmarketplace.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://bellesbread.japanmarketplace.com/"
+  },
+  {
+   "id": "oh-akai-hana",
+   "name": "Akai Hana",
+   "name_ja": "赤い花",
+   "category": "food",
+   "region": "ohio",
+   "address": "Japan Marketplace, Old Henderson Rd, Columbus, OH 43220 (street number not confirmed)",
+   "about": "Sit-down Japanese and sushi restaurant inside Japan Marketplace.",
+   "about_ja": "ジャパン・マーケットプレイス内の和食・寿司レストラン。",
+   "sources": [
+    {
+     "label": "NBC4 (Japan Marketplace businesses)",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/belles-bread-one-of-six-family-owned-businesses-at-japan-marketplace/amp/"
+    },
+    {
+     "label": "Experience Columbus",
+     "url": "https://www.experiencecolumbus.com/blog/post/10-japanese-restaurants-to-explore/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-japan-marketplace",
+   "name": "Japan Marketplace (J Avenue, Sushi Ten and more)",
+   "name_ja": "ジャパン・マーケットプレイス",
+   "category": "shopping",
+   "region": "ohio",
+   "address": "Kenny Centre, Old Henderson Rd, Columbus, OH 43220 (Tensuke Market is 1167)",
+   "about": "Family-owned cluster of six Japanese businesses (grocery, J Avenue gift/department store, bakery, Akai Hana, Sushi Ten, Tensuke Ramen) started by Takashi Takenaka, plus a cultural center; exists largely because of the Honda community around Marysville.",
+   "about_ja": "竹中隆氏が始めた6店舗の日本の商業施設（スーパー、雑貨、パン、寿司、ラーメン）と文化センター。",
+   "sources": [
+    {
+     "label": "NBC4 (2024)",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/belles-bread-one-of-six-family-owned-businesses-at-japan-marketplace/amp/"
+    },
+    {
+     "label": "NPR (2016)",
+     "url": "https://www.npr.org/sections/thesalt/2016/05/11/476198119/a-surprising-japanese-presence-in-central-ohio"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://japanmarketplace.com/"
+  },
+  {
+   "id": "oh-kihachi",
+   "name": "Kihachi Japanese Restaurant",
+   "name_ja": "喜八",
+   "category": "food",
+   "region": "ohio",
+   "address": "2667 Federated Blvd, Columbus, OH 43235 (Sawmill Shopping Center)",
+   "about": "Small (about 40 seats) traditional Japanese restaurant with a Japanese-language menu translated by servers; chef-owner Ryuji 'Mike' Kimura. Reservations suggested.",
+   "about_ja": "木村龍二シェフの約40席の本格和食店。日本語メニュー。予約推奨。",
+   "sources": [
+    {
+     "label": "GAYOT",
+     "url": "https://www.gayot.com/restaurants/menu/kihachi-japanese-restaurant-columbus-oh-43235_73co090101.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(614) 764-9040",
+   "hours": "Dinner Mon-Sat (per GAYOT)"
+  },
+  {
+   "id": "oh-meshikou",
+   "name": "Meshikou Ramen",
+   "name_ja": "めし好",
+   "category": "food",
+   "region": "ohio",
+   "address": "1506 Bethel Rd, Columbus, OH 43220",
+   "about": "Ramen in about a dozen styles, including brothless mazemen, with a full bar, in the Bethel Center.",
+   "about_ja": "約12種類のラーメン（まぜそば含む）とバーがあるベセル・ロードの店。",
+   "sources": [
+    {
+     "label": "AAA",
+     "url": "https://www.aaa.com/tripcanvas/restaurant/meshikou-ramen-AA46324"
+    },
+    {
+     "label": "Breakfast With Nick (2023)",
+     "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(614) 457-1689"
+  },
+  {
+   "id": "oh-fukuryu-lane",
+   "name": "Fukuryu Ramen - The Lane",
+   "name_ja": "福龍ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "1600 W Lane Ave, Upper Arlington, OH 43221",
+   "about": "Central Ohio ramen chain with traditional, vegetarian, vegan and brothless bowls plus buns and small plates.",
+   "about_ja": "コロンバス発のラーメンチェーン。ベジタリアン・ヴィーガンもあり。",
+   "sources": [
+    {
+     "label": "Fukuryu Ramen official site",
+     "url": "https://fukuryuramen.com"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(614) 929-5910",
+   "web": "https://fukuryuramen.com",
+   "hours": "Sun, Tue-Wed 11am-8:30pm; Thu-Sat 11am-9:30pm; Mon closed"
+  },
+  {
+   "id": "oh-fukuryu-bridgepark",
+   "name": "Fukuryu Ramen - Bridge Park",
+   "name_ja": "福龍ラーメン ダブリン",
+   "category": "food",
+   "region": "ohio",
+   "address": "4540 Bridge Park Ave, Dublin, OH 43017",
+   "about": "Dublin location of the Fukuryu ramen chain.",
+   "about_ja": "福龍ラーメンのダブリン店。",
+   "sources": [
+    {
+     "label": "Fukuryu Ramen official site",
+     "url": "https://fukuryuramen.com"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(614) 553-7392",
+   "web": "https://fukuryuramen.com",
+   "hours": "Sun-Tue 11:30am-8pm; Thu-Sat 11:30am-9:30pm; Wed closed"
+  },
+  {
+   "id": "oh-kyushu-ramen",
+   "name": "Kyushu Ramen Noodle Bar",
+   "name_ja": "九州ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "1280 W Fifth Ave, Columbus (Grandview); 6418 Pullman Dr, Lewis Center; 784 Bethel Rd, Columbus",
+   "about": "Tonkotsu-focused ramen with spicy and black-garlic versions, three central Ohio locations.",
+   "about_ja": "豚骨中心のラーメン店。中央オハイオに3店舗。",
+   "sources": [
+    {
+     "label": "Breakfast With Nick (2023)",
+     "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    },
+    {
+     "label": "Breakfast With Nick: third location on Bethel (Nov 2025)",
+     "url": "https://breakfastwithnick.com/2025/11/19/kyushu-ramen-bar-opens-third-location-on-bethel-road/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-kirin-noodle",
+   "name": "Kirin Noodle Bar",
+   "name_ja": "キリン・ヌードルバー",
+   "category": "food",
+   "region": "ohio",
+   "address": "4227 N High St, Columbus, OH (Clintonville)",
+   "about": "Clintonville ramen bar: shoyu, miso and tantanmen, plus sushi.",
+   "about_ja": "醤油・味噌・担々麺と寿司のクリントンビルの店。",
+   "sources": [
+    {
+     "label": "Breakfast With Nick (2023)",
+     "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-satori-ramen",
+   "name": "Satori Ramen Bar",
+   "name_ja": "悟りラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "North Market, 59 Spruce St, Columbus, OH",
+   "about": "Counter-service ramen stall in North Market run by a Tokyo-trained chef; has a kids' portion.",
+   "about_ja": "ノースマーケット内、東京で修業したシェフのラーメン屋台。子供用サイズあり。",
+   "sources": [
+    {
+     "label": "Breakfast With Nick (2023)",
+     "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-mizu-no-kaori",
+   "name": "Mizu No Kaori",
+   "name_ja": "水の香り",
+   "category": "food",
+   "region": "ohio",
+   "address": "495 S Fourth St, Columbus, OH (German Village)",
+   "about": "German Village ramen shop known for rich bowls and tender chashu.",
+   "about_ja": "ジャーマン・ビレッジの濃厚ラーメン店。チャーシューが評判。",
+   "sources": [
+    {
+     "label": "Breakfast With Nick (2023)",
+     "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-hiro-ramen",
+   "name": "Hiro Ramen & Tea",
+   "name_ja": "ヒロ・ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "4800 Sawmill Rd, Dublin, OH",
+   "about": "Nearly a dozen ramen flavors plus udon, rice bowls and tea; robot food delivery to tables.",
+   "about_ja": "約12種のラーメン、うどん、丼、お茶。配膳ロボットあり。",
+   "sources": [
+    {
+     "label": "Breakfast With Nick (2023)",
+     "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-daruma-cincy",
+   "name": "Daruma",
+   "name_ja": "だるま",
+   "category": "food",
+   "region": "ohio",
+   "address": "31 E Court St, Cincinnati, OH 45202 (Court Street Plaza, Downtown)",
+   "about": "Downtown Cincinnati konbini (Japanese convenience store): onigiri, sushi, bento, pantry staples, snacks, sake and beer, hot water for cup noodles. From chef Hideki Harada (Kiki, Sen).",
+   "about_ja": "シンシナティ中心部のコンビニ。おにぎり、弁当、調味料、菓子、日本酒。原田英樹シェフの店。",
+   "sources": [
+    {
+     "label": "CityBeat (May 2024)",
+     "url": "https://www.citybeat.com/food-drink/daruma-provides-niche-japanese-market-experience-in-downtown-cincinnati-17434540/"
+    },
+    {
+     "label": "CityBeat opening (Feb 2024)",
+     "url": "https://www.citybeat.com/food-drink/japanese-convenience-store-daruma-to-open-in-downtown-cincinnati-friday-16886830"
+    },
+    {
+     "label": "WCPO (lists 32 E Court St)",
+     "url": "https://www.wcpo.com/money/local-business-news/man-behind-kaze-embers-sen-and-kiki-brings-unique-japanese-convenience-store-to-court-street-plaza"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://instagram.com/darumacincy",
+   "hours": "Tue-Fri 11am-6pm (CityBeat, May 2024)"
+  },
+  {
+   "id": "oh-coco-sakula",
+   "name": "Coco Sakula Japanese Grocery (also listed as Tokyo Oriental Food Shop)",
+   "name_ja": "ココさくら 日本食料品店",
+   "category": "food",
+   "region": "ohio",
+   "address": "10738 Reading Rd, Cincinnati (Evendale), OH 45241 (Evendale Plaza)",
+   "about": "Small Japanese grocery in Evendale run by Albert and Masumi Kudo, where many customers speak Japanese.",
+   "about_ja": "工藤アルバート・真澄夫妻が営むエベンデールの日本食料品店。",
+   "sources": [
+    {
+     "label": "Cincinnati Magazine: Albert Kudo",
+     "url": "https://www.cincinnatimagazine.com/article/albert-kudo/"
+    },
+    {
+     "label": "Atly listing (address)",
+     "url": "https://www.atly.com/location/CocoSakulaJapaneseGroceryStore"
+    },
+    {
+     "label": "MapQuest: Tokyo Oriental Food Shop (same address)",
+     "url": "https://startpage.mapquest.com/us/ohio/tokyo-oriental-food-shop-5931469"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-kiki-clifton",
+   "name": "Kiki",
+   "name_ja": "キキ",
+   "category": "food",
+   "region": "ohio",
+   "address": "358 Ludlow Ave, Cincinnati, OH (Clifton)",
+   "about": "Hideki Harada's Japanese gastropub, moved from College Hill to Clifton: ramen (shio, kimchi), sushi bar, karaage, bao.",
+   "about_ja": "原田シェフの居酒屋風レストラン。ラーメン、寿司、唐揚げ。クリフトンに移転。",
+   "sources": [
+    {
+     "label": "Cincinnati Magazine: Kiki in Clifton",
+     "url": "https://www.cincinnatimagazine.com/article/kiki-is-still-serving-up-top-notch-japanese-dishes-in-new-clifton-location/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(513) 706-8902"
+  },
+  {
+   "id": "oh-cam-cleveland",
+   "name": "CAM Cleveland Asia Market",
+   "name_ja": "CAMクリーブランド・アジアマーケット",
+   "category": "food",
+   "region": "ohio",
+   "address": "21200 Miles Rd, North Randall (Cleveland), OH 44128",
+   "about": "Large pan-Asian supermarket; the Cleveland area's best stock of Japanese products (no all-Japanese grocery in Cleveland per source).",
+   "about_ja": "クリーブランド最大級のアジア系スーパー。日本食品の品揃えが地域で最も多い。",
+   "sources": [
+    {
+     "label": "Japanese groceries in Cleveland area blog",
+     "url": "https://usacoco.blogspot.com/2009/10/japanese-groceries-in-cleveland-area.html"
+    },
+    {
+     "label": "DadCooksDinner Akron markets",
+     "url": "https://www.dadcooksdinner.com/ethnic-and-gourmet-markets-in-akron/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-park-to-shop",
+   "name": "Park to Shop",
+   "name_ja": "パーク・トゥ・ショップ",
+   "category": "food",
+   "region": "ohio",
+   "address": "1580 E 30th St, Cleveland, OH 44114",
+   "about": "AsiaTown Cleveland supermarket with Chinese, Vietnamese and some Japanese goods.",
+   "about_ja": "クリーブランドのアジアタウンにあるスーパー。日本食品も一部あり。",
+   "sources": [
+    {
+     "label": "Japanese groceries in Cleveland area blog",
+     "url": "https://usacoco.blogspot.com/2009/10/japanese-groceries-in-cleveland-area.html"
+    },
+    {
+     "label": "Cleveland LocalWiki",
+     "url": "https://localwiki.org/cleveland/Park_To_Shop"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(216) 781-3388"
+  },
+  {
+   "id": "oh-asian-food-market-cf",
+   "name": "Asian Food Market",
+   "name_ja": "アジアン・フード・マーケット",
+   "category": "food",
+   "region": "ohio",
+   "address": "2419 State Rd, Cuyahoga Falls, OH 44223",
+   "about": "Akron-area Asian grocery specializing in Korean and Japanese foods.",
+   "about_ja": "アクロン近郊の韓国・日本食品中心のアジア食料品店。",
+   "sources": [
+    {
+     "label": "DadCooksDinner Akron markets",
+     "url": "https://www.dadcooksdinner.com/ethnic-and-gourmet-markets-in-akron/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-ninja-ramen",
+   "name": "Ninja Ramen",
+   "name_ja": "忍者ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "375 W National Rd, Englewood, OH 45322",
+   "about": "Ramen shop on the north side of the Dayton area.",
+   "about_ja": "デイトン北部のラーメン店。",
+   "sources": [
+    {
+     "label": "MapQuest listing",
+     "url": "https://www.mapquest.com/us/ohio/ninja-ramen-646185109"
+    }
+   ],
+   "checked": "2026-12-21"
   }
  ]
 }
