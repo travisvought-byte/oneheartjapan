@@ -6322,6 +6322,175 @@
    "checked": "2026-12-21",
    "web": "https://www.oaamensore.org/",
    "serves": "Southern California / North America"
+  },
+  {
+   "id": "churaumi-aquarium",
+   "name": "Okinawa Churaumi Aquarium",
+   "name_ja": "沖縄美ら海水族館",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa 905-0206",
+   "about": "World-famous aquarium in Ocean Expo Park with whale sharks and manta rays in the giant Kuroshio Sea tank. Pairs well with a day of snorkeling at Sesoko or Minna Island nearby.",
+   "about_ja": "海洋博公園内の水族館。巨大水槽「黒潮の海」でジンベエザメやマンタを見られます。近くの瀬底島・水納島と組み合わせるのもおすすめ。",
+   "sources": [
+    {
+     "label": "Okinawa Churaumi Aquarium - Access",
+     "url": "https://churaumi.okinawa/en/guide/access/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0206 沖縄県国頭郡本部町石川424",
+   "phone": "0980-48-3748",
+   "web": "https://churaumi.okinawa/en/"
+  },
+  {
+   "id": "okinawa-karate-information-center",
+   "name": "Okinawa Karate Information Center (OKIC)",
+   "name_ja": "沖縄空手案内センター",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "Inside Okinawa Karate Kaikan, 854-1 Tomigusuku, Tomigusuku City, Okinawa 901-0241",
+   "about": "The main front door for visitors who want to train. Set up by the Okinawa Traditional Karatedo Promotion Association on commission from Okinawa Prefecture, it answers inquiries by phone, email or website and arranges training at local dojos across the prefecture. Website in Japanese and English. A travel guide reports it is open 9:00-17:00 (closed Wednesdays and Dec 30-Jan 3), that the training request form must be submitted at least two weeks ahead, and that walk-ins and same-day requests are not accepted. Phone not confirmed in this research; get it from okic.okinawa.",
+   "about_ja": "沖縄伝統空手道振興会が県の委託で設置。国内外からの問い合わせに対応し、県内道場での稽古をあっせん。稽古希望は2週間前までにフォームで申込み（当日・飛び込み不可との案内あり）。",
+   "sources": [
+    {
+     "label": "Ryukyu Shimpo (English), Okinawa Karate Information Center operating website in multiple languages, Aug 23, 2017",
+     "url": "https://english.ryukyushimpo.jp/2017/08/23/27568/"
+    },
+    {
+     "label": "Trip To Japan, Karate in Okinawa (hours, request lead time, fees)",
+     "url": "https://www.triptojapan.com/blog/karate-in-okinawa"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄空手会館内（沖縄県豊見城市字豊見城854番地1）",
+   "web": "http://okic.okinawa/"
+  },
+  {
+   "id": "okinawa-pref-karate-promotion-division",
+   "name": "Okinawa Prefecture Karate Promotion Division",
+   "name_ja": "沖縄県文化観光スポーツ部空手振興課",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "Prefectural Government Administration Building, Basement 1, 1-2-2 Izumizaki, Naha, Okinawa 900-8570",
+   "about": "The prefectural office that runs karate promotion, including the Okinawa Karate World Tournament and Karate Week. Fax 098-866-2208.",
+   "about_ja": "沖縄県の空手振興担当課。沖縄空手世界大会などを主催。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture, Karate Kaikan page (contact block)",
+     "url": "https://www.pref.okinawa.jp/site/bunka-sports/karate/kaikan.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒900-8570 沖縄県那覇市泉崎1-2-2 行政棟地下1階",
+   "phone": "098-866-2232",
+   "web": "https://www.pref.okinawa.jp/site/bunka-sports/karate/index.html"
+  },
+  {
+   "id": "isshinryu-agena-historic-dojo",
+   "name": "Isshin-ryu historic dojo sites: Kyan (Chan) village and Agena",
+   "name_ja": "一心流ゆかりの地：喜屋武（チャン）・安慶名",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "Kyan village (present-day Uruma City) and Agena (Uruma City), Okinawa; no street addresses published",
+   "about": "Where Isshin-ryu began. Tatsuo Shimabuku (1908-1975), born in Gushikawa, taught U.S. Marines in his front yard in Chan (Kyan) village from 1955, later under a $250-a-month Marine Corps Special Services contract. He announced the name Isshin-ryu (One-Heart Way) at his home dojo on January 15, 1956, and in early 1957 moved the dojo to Agena to be closer to the bases. These are history stops for the brand story, not visitable dojos with set hours.",
+   "about_ja": "一心流発祥の地。島袋龍夫は1955年から喜屋武村の自宅で米海兵隊員に指導し、1956年1月15日に「一心流」を発表。1957年に基地に近い安慶名へ道場を移した。",
+   "sources": [
+    {
+     "label": "Isshinkai, Isshin-ryu history: One-Heart Way",
+     "url": "https://isshinkai.net/history06-oneheartway.html"
+    },
+    {
+     "label": "Wikipedia, Isshin-ryu",
+     "url": "https://en.wikipedia.org/wiki/Isshin-ry%C5%AB"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市（旧具志川・安慶名周辺）※番地は未公開"
+  },
+  {
+   "id": "jundokan-goju-ryu-sohonbu",
+   "name": "Jundokan So-Honbu (Goju-ryu)",
+   "name_ja": "順道館 総本部（剛柔流）",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "2-6-13 Asato, Naha, Okinawa",
+   "about": "Goju-ryu headquarters founded in 1957 by Ei'ichi Miyazato, a senior student of Chojun Miyagi; building rebuilt in concrete in 1970. Open Monday-Saturday 5pm-10pm. Few formal classes: members come in and train on their own (junbi-undo, hojo-undo, kata, bunkai), with guidance from a sensei or senpai possible but not guaranteed. Senior teachers listed by Ageshio Japan include Tsuneo Kinjo and Tetsu Gima. Japanese address is a direct rendering of the English source.",
+   "about_ja": "1957年、宮城長順の高弟・宮里栄一が那覇市安里に開いた剛柔流の総本部。月〜土 17時〜22時。",
+   "sources": [
+    {
+     "label": "Jundokan NZ, The Jundokan So-Honbu Dojo",
+     "url": "https://jundokannz.squarespace.com/the-jundokan"
+    },
+    {
+     "label": "Ageshio Japan, dojo list",
+     "url": "https://ageshiojapan.com/jp/?p=3309"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市安里2-6-13",
+   "web": "https://jundokannz.squarespace.com/the-jundokan"
+  },
+  {
+   "id": "meibukan-yagi-honbu",
+   "name": "International Meibukan Goju-ryu Honbu (Yagi dojo)",
+   "name_ja": "国際明武舘 剛柔流 本部道場（八木道場）",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "Naha, Okinawa (street address not published on the dojo's training page)",
+   "about": "Goju-ryu Meibukan headquarters led by Meitatsu Yagi. The dojo says it gladly opens its doors to overseas students but asks to be told of visits before arrival.",
+   "about_ja": "八木明達師範の明武舘剛柔流本部。海外からの稽古者を歓迎、事前連絡を推奨。",
+   "sources": [
+    {
+     "label": "Meibukan Yagi Dojo, Training at Honbu",
+     "url": "https://www.meibukanyagidojo.com/training-at-honbu/"
+    },
+    {
+     "label": "Ageshio Japan, dojo list",
+     "url": "https://ageshiojapan.com/jp/?p=3309"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市（番地未確認）",
+   "web": "https://www.meibukanyagidojo.com/training-at-honbu/"
+  },
+  {
+   "id": "asato-dojo-international",
+   "name": "Asato Dojo (International Budo Exchange Hall)",
+   "name_ja": "安里道場 国際武道交流館",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "Naha, Okinawa (street address not given in source)",
+   "about": "International, mostly bilingual dojo in Naha for foreigners. Shorin-ryu (Matsubayashi) karate and kobudo under James Pankiewicz, plus weekly Goju-ryu (Andrea Klementisova). Schedule from source: Shorin-ryu Mon and Fri 19:00, Sat 14:00; Goju-ryu Tue 19:00; Kobudo Wed 19:00; juniors Mon/Wed/Fri 16:45 and Sat 16:00. Email kancho@asatodojo.com. A practical English-language entry point.",
+   "about_ja": "那覇の国際道場。英語対応の指導者が多く、少林流（松林流）・剛柔流・古武道を指導。",
+   "sources": [
+    {
+     "label": "Budo Japan, Asato Dojo",
+     "url": "https://budojapan.com/?p=32757"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市",
+   "phone": "080-3908-1712",
+   "web": "https://www.asatodojo.com"
+  },
+  {
+   "id": "okinawa-convention-center-karate-world",
+   "name": "Okinawa Convention Center (Okinawa Karate World Tournament venue)",
+   "name_ja": "沖縄コンベンションセンター",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "Ginowan City, Okinawa",
+   "about": "Venue of the 3rd Okinawa Karate World Tournament (World Festival), July 30-Aug 2, 2026, free admission. Street address not collected here; get it from the venue's official site before pinning.",
+   "about_ja": "第3回沖縄空手世界大会（2026年7月30日〜8月2日、入場無料）の会場。",
+   "sources": [
+    {
+     "label": "Ryukyu Shimpo / PR TIMES, Okinawa Prefecture Karate Promotion Division announcement",
+     "url": "https://ryukyushimpo.jp/prtimes/entry-5362509.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宜野湾市"
   }
  ]
 }
