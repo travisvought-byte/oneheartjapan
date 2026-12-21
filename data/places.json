@@ -167,11 +167,16 @@
     {
      "label": "Coordinates: OpenStreetMap (Nominatim) address match: Honda Heritage Center, 24025, Honda Parkway, Pottersburg, Marysville, Allen Township, Union County, Ohio, 43040, United ",
      "url": "https://www.openstreetmap.org/way/1057033366"
+    },
+    {
+     "label": "Honda: Heritage Center",
+     "url": "https://corporate.honda.com/heritage-center"
     }
    ],
    "checked": "2026-12-21",
    "lat": 40.2717267,
-   "lon": -83.5040497
+   "lon": -83.5040497,
+   "hours": "Mon-Fri 10:00-15:00 (Wed to 17:00); 4th Saturday of the month 9:00-12:00 (not December)"
   },
   {
    "id": "cgj-detroit",
@@ -11244,6 +11249,308 @@
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市字安慶名（安慶名中央公園内）",
    "phone": "098-923-7612 (Uruma City Tourism Promotion Division)"
+  },
+  {
+   "id": "oh-honda-marysville-auto",
+   "name": "Honda Marysville Auto Plant",
+   "name_ja": "ホンダ メアリーズビル四輪車工場",
+   "category": "visit",
+   "region": "ohio",
+   "address": "Marysville, OH (street address not published by Honda)",
+   "about": "Honda's first U.S. car plant, building cars since November 1982; about 4,600 associates. Builds the Accord, Accord Hybrid and Acura Integra. No public tours.",
+   "about_ja": "1982年11月に生産を開始したホンダ初の米国四輪車工場。従業員約4,600人。アコード、アコードハイブリッド、アキュラ・インテグラを生産。一般見学は不可。",
+   "sources": [
+    {
+     "label": "Honda Manufacturing: Marysville Auto Plant",
+     "url": "https://manufacturing.honda.com/ohio/marysville-ohio/marysville-auto-plant/"
+    },
+    {
+     "label": "Honda: Heritage Center (other facility tours not available)",
+     "url": "https://corporate.honda.com/heritage-center"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://manufacturing.honda.com/ohio/marysville-ohio/marysville-auto-plant/"
+  },
+  {
+   "id": "oh-honda-east-liberty",
+   "name": "Honda East Liberty Auto Plant",
+   "name_ja": "ホンダ イーストリバティ四輪車工場",
+   "category": "visit",
+   "region": "ohio",
+   "address": "East Liberty, OH (street address not published by Honda)",
+   "about": "Honda car plant opened December 1989, about 2.1 million sq ft; builds the Honda CR-V and Acura RDX. No public tours.",
+   "about_ja": "1989年12月に稼働したホンダの四輪車工場(約2.1百万平方フィート)。ホンダCR-Vとアキュラ RDXを生産。一般見学は不可。",
+   "sources": [
+    {
+     "label": "Honda Ohio: Our operations",
+     "url": "https://ohio.honda.com/our-operations"
+    },
+    {
+     "label": "Wikipedia: List of Honda facilities",
+     "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://ohio.honda.com/our-operations"
+  },
+  {
+   "id": "oh-honda-anna-engine",
+   "name": "Honda Anna Engine Plant",
+   "name_ja": "ホンダ アンナ・エンジン工場",
+   "category": "visit",
+   "region": "ohio",
+   "address": "Anna, OH (street address not published by Honda)",
+   "about": "Engine plant that started production July 22, 1985 with 94 workers; now 2,800+ associates making four-cylinder, turbo and V-6 engines and parts. No public tours.",
+   "about_ja": "1985年7月22日に94人で生産を始めたエンジン工場。現在は2,800人以上が4気筒・ターボ・V6エンジンと部品を生産。一般見学は不可。",
+   "sources": [
+    {
+     "label": "Honda Manufacturing: Anna Engine Plant",
+     "url": "https://manufacturing.honda.com/ohio/anna-engine-plant/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://manufacturing.honda.com/ohio/anna-engine-plant/"
+  },
+  {
+   "id": "oh-honda-russells-point",
+   "name": "Honda Transmission Plant (Russells Point)",
+   "name_ja": "ホンダ トランスミッション工場(ラッセルズポイント)",
+   "category": "visit",
+   "region": "ohio",
+   "address": "Russells Point, OH (street address not published by Honda)",
+   "about": "Makes automatic transmissions, gears and four-wheel-drive parts; two on-site wind turbines supply about 10% of its power. No public tours.",
+   "about_ja": "オートマチックトランスミッション、ギア、四輪駆動部品を生産。敷地内の風力発電機2基で電力の約1割をまかなう。一般見学は不可。",
+   "sources": [
+    {
+     "label": "Wikipedia: List of Honda facilities",
+     "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    },
+    {
+     "label": "Honda Manufacturing (lists Transmission Plant, Ohio)",
+     "url": "https://manufacturing.honda.com/ohio/anna-engine-plant/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://manufacturing.honda.com/ohio/anna-engine-plant/"
+  },
+  {
+   "id": "oh-honda-pmc",
+   "name": "Honda Performance Manufacturing Center",
+   "name_ja": "ホンダ パフォーマンス・マニュファクチャリング・センター",
+   "category": "visit",
+   "region": "ohio",
+   "address": "Marysville, OH (street address not published by Honda)",
+   "about": "Small hand-build plant that made the Acura NSX supercar (2016-2022) and PMC Edition Acuras. No public tours.",
+   "about_ja": "アキュラNSX(2016〜2022年)やPMCエディションを少量手作業で生産した工場。一般見学は不可。",
+   "sources": [
+    {
+     "label": "Honda Ohio: Our operations",
+     "url": "https://ohio.honda.com/our-operations"
+    },
+    {
+     "label": "Wikipedia: List of Honda facilities",
+     "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://ohio.honda.com/our-operations"
+  },
+  {
+   "id": "oh-honda-rd-raymond",
+   "name": "Honda R&D (Raymond)",
+   "name_ja": "ホンダ研究開発拠点(レイモンド)",
+   "category": "visit",
+   "region": "ohio",
+   "address": "Raymond, OH (street address not published in sources checked)",
+   "about": "Honda's vehicle research and development center in Union County. No public tours.",
+   "about_ja": "ユニオン郡にあるホンダの四輪車研究開発拠点。一般見学は不可。",
+   "sources": [
+    {
+     "label": "Wikipedia: List of Honda facilities",
+     "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    },
+    {
+     "label": "JobsOhio deck via JETRO",
+     "url": "https://www.jetro.go.jp/ext_images/world/n_america/us/grassroots-seminar/pdf/JETRO-OHIO.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://ohio.honda.com/our-operations"
+  },
+  {
+   "id": "oh-honda-jeffersonville-battery",
+   "name": "Honda EV battery plant (Jeffersonville)",
+   "name_ja": "ホンダ EVバッテリー工場(ジェファーソンビル)",
+   "category": "visit",
+   "region": "ohio",
+   "address": "Jeffersonville, OH (street address not published in sources checked)",
+   "about": "Battery factory built as L-H Battery Company, a Honda and LG Energy Solution joint venture; Honda became sole owner after LG sold its stake in late 2025.",
+   "about_ja": "ホンダとLGエナジーソリューションの合弁L-H Battery Companyとして建設されたバッテリー工場。2025年末にLGが持ち分を売却し、ホンダの単独所有に。",
+   "sources": [
+    {
+     "label": "Wikipedia: List of Honda facilities",
+     "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-yaskawa-motoman",
+   "name": "Yaskawa America, Motoman Robotics Division",
+   "name_ja": "安川電機 米国法人(モートマン・ロボティクス事業部)",
+   "category": "visit",
+   "region": "ohio",
+   "address": "100 Automation Way, Miamisburg, OH 45342",
+   "about": "U.S. headquarters and robot factory of Japan's Yaskawa Electric, near Dayton. Not a visitor site.",
+   "about_ja": "日本の安川電機の米国本社・ロボット工場(デイトン近郊)。一般向け施設ではありません。",
+   "sources": [
+    {
+     "label": "Motoman: Contact us",
+     "url": "https://www.motoman.com/en-us/about/company/contact-us"
+    },
+    {
+     "label": "Motoman: May 2023 HQ expansion",
+     "url": "https://www.motoman.com/en-us/about/media-center/news/may-2023/yaskawa-to-expand-robot-manufacturing-hq"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "937-847-6200",
+   "web": "https://www.motoman.com/"
+  },
+  {
+   "id": "oh-fujitec-america",
+   "name": "Fujitec America",
+   "name_ja": "フジテック・アメリカ",
+   "category": "visit",
+   "region": "ohio",
+   "address": "7258 Innovation Way, Mason, OH 45040",
+   "about": "U.S. arm of Japanese elevator and escalator maker Fujitec, based north of Cincinnati. Not a visitor site.",
+   "about_ja": "日本のエレベーター・エスカレーターメーカー、フジテックの米国法人(シンシナティ北部)。一般向け施設ではありません。",
+   "sources": [
+    {
+     "label": "ARCAT: Fujitec America",
+     "url": "https://www.arcat.com/company/fujitec-america-inc-32644"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "513-932-8000",
+   "web": "https://www.fujitecamerica.com/"
+  },
+  {
+   "id": "tsushima-maru-memorial-museum",
+   "name": "Tsushima Maru Memorial Museum",
+   "name_ja": "対馬丸記念館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1-25-37 Wakasa, Naha, Okinawa 900-0031",
+   "about": "Remembers the 1944 sinking of the Tsushima Maru, an evacuation ship carrying Okinawan schoolchildren and civilians to the mainland, with permanent exhibits on the children lost and a space for remembrance.",
+   "about_ja": "1944年、疎開する学童や一般の人々を乗せて撃沈された対馬丸の記憶を伝える記念館。犠牲になった子どもたちの展示と祈りの場があります。",
+   "sources": [
+    {
+     "label": "Tsushima Maru Memorial Museum (official, English)",
+     "url": "https://tsushimamaru.or.jp/english"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒900-0031 沖縄県那覇市若狭1丁目25番37号",
+   "phone": "098-941-3515",
+   "web": "https://tsushimamaru.or.jp/english",
+   "hours": "9:00-17:00 (last entry 16:30); closed Thursdays and Dec 31-Jan 3",
+   "fax": "098-863-3683"
+  },
+  {
+   "id": "sakima-art-museum",
+   "name": "Sakima Art Museum",
+   "name_ja": "佐喜眞美術館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "358 Uehara, Ginowan, Okinawa 901-2204",
+   "about": "Private art museum opened in 1994 on land reclaimed from the edge of MCAS Futenma. Home of Iri and Toshi Maruki's huge 'Battle of Okinawa' panel, plus works by Kathe Kollwitz, Georges Rouault and others. The rooftop looks over the base.",
+   "about_ja": "普天間飛行場に接する土地に1994年に開館した私立美術館。丸木位里・丸木俊の大作「沖縄戦の図」のほか、ケーテ・コルヴィッツやルオーの作品を所蔵。屋上から基地を一望できます。",
+   "sources": [
+    {
+     "label": "Sakima Art Museum (official, Japanese)",
+     "url": "https://sakima.jp/"
+    },
+    {
+     "label": "Wikipedia: Sakima Art Museum (coordinates, collection)",
+     "url": "https://en.wikipedia.org/wiki/Sakima_Art_Museum"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2204 沖縄県宜野湾市上原358",
+   "phone": "098-893-5737",
+   "web": "https://sakima.jp/",
+   "hours": "9:30-17:00; closed Tuesdays, Obon (lunar calendar) and New Year holidays",
+   "lat": 26.278023,
+   "lon": 127.774866
+  },
+  {
+   "id": "naha-city-museum-of-history",
+   "name": "Naha City Museum of History",
+   "name_ja": "那覇市歴史博物館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "4F Palette Kumoji, 1-1-1 Kumoji, Naha, Okinawa 900-0015",
+   "about": "City history museum by Kencho-mae station holding the Sho family (Ryukyu royal) treasures, including National Treasures, and records of Naha from the kingdom through the war and postwar years.",
+   "about_ja": "県庁前駅すぐの市立博物館。国宝を含む琉球国王尚家の資料や、王国時代から戦後までの那覇の歴史資料を展示しています。",
+   "sources": [
+    {
+     "label": "Naha City Museum of History: access",
+     "url": "https://www.rekishi-archive.city.naha.okinawa.jp/en/info/access"
+    },
+    {
+     "label": "Naha City Museum of History: hours and fees",
+     "url": "https://www.rekishi-archive.city.naha.okinawa.jp/en/info/open"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒900-0015 沖縄県那覇市久茂地1-1-1 パレットくもじ4階",
+   "phone": "098-869-5266",
+   "web": "https://www.rekishi-archive.city.naha.okinawa.jp/en/",
+   "hours": "10:00-19:00; closed Thursdays, year-end/New Year and announced temporary closures"
+  },
+  {
+   "id": "urasoe-art-museum",
+   "name": "Urasoe Art Museum",
+   "name_ja": "浦添市美術館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1-9-2 Nakama, Urasoe, Okinawa 901-2103",
+   "about": "Japan's first public museum devoted to lacquerware, with Ryukyu lacquer from the kingdom era, near Urasoe Castle ruins (the early Ryukyu royal seat).",
+   "about_ja": "琉球漆器を中心とした漆芸専門の公立美術館。琉球王国時代の漆器を所蔵し、浦添城跡の近くにあります。",
+   "sources": [
+    {
+     "label": "Internet Museum (museum.or.jp): Urasoe Art Museum",
+     "url": "https://www.museum.or.jp/museum/7695"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2103 沖縄県浦添市仲間1-9-2",
+   "phone": "098-879-3219",
+   "web": "https://urasoe-artmuseum.jp/",
+   "hours": "9:30-17:00, Fridays to 19:00 (last entry 30 min before close); closed Mondays (open if holiday), Dec 29-Jan 3 and exhibition changes"
+  },
+  {
+   "id": "haebaru-army-hospital-shelter-20",
+   "name": "Okinawa Army Hospital Haebaru Shelter No. 20",
+   "name_ja": "沖縄陸軍病院南風原壕群20号",
+   "category": "history",
+   "region": "okinawa",
+   "address": "Haebaru Town, Okinawa (reservations and check-in via Haebaru Town Culture Center); street address to verify",
+   "about": "Hillside tunnel dug for the Okinawa Army Hospital in 1945; it served as a medical and then surgical ward where Himeyuri student nurses worked. Opened to the public on 18 June 2007; 70 m long, lit, with guided tours in Japanese.",
+   "about_ja": "1945年の沖縄戦で沖縄陸軍病院として使われた壕。ひめゆり学徒が看護に動員され、外科病棟として手術も行われました。2007年6月18日に公開、全長約70m、日本語ガイド付きで見学できます（要予約）。",
+   "sources": [
+    {
+     "label": "Showcaves.com: Shelter No. 20",
+     "url": "https://showcaves.com/english/jp/subterranea/Shelter20.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡南風原町（受付：南風原文化センター）※番地要確認",
+   "phone": "098-889-7399",
+   "hours": "Guided visits by reservation (source information dated 2007; confirm current schedule)"
   }
  ]
 }
