@@ -15345,6 +15345,66 @@
    "address_ja": "沖縄県南城市大里仲間932　2階",
    "phone": "098-987-6212",
    "hours": "17:00〜23:00 / 定休日: 日曜・祝日 (closed: Sun, holidays)"
+  },
+  {
+   "id": "onna-no-eki-nakayukui-market",
+   "name": "Onna no Eki Nakayukui Market",
+   "name_ja": "おんなの駅なかゆくい市場",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1656-9 Nakadomari, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Roadside market on Route 58 in Onna with local produce, snacks and shaved ice; a popular stop on the west-coast drive.",
+   "about_ja": "恩納村の国道58号沿いにある道の駅風の市場。地元の野菜や軽食、かき氷が人気で、西海岸ドライブの定番の立ち寄り先です。",
+   "sources": [
+    {
+     "label": "Rurubu &more spot page",
+     "url": "https://rurubu.jp/andmore/spot/80043233"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村仲泊1656-9",
+   "phone": "098-964-1188",
+   "hours": "10:00-19:00; open every day; free entry"
+  },
+  {
+   "id": "onna-village-museum",
+   "name": "Onna Village Museum",
+   "name_ja": "恩納村博物館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1656-8 Nakadomari, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Village museum next to Nakayukui Market covering Onna's history, folk life and nature.",
+   "about_ja": "なかゆくい市場の隣にある村立博物館。恩納村の歴史や民俗、自然を紹介しています。",
+   "sources": [
+    {
+     "label": "Rurubu &more spot page",
+     "url": "https://rurubu.jp/andmore/spot/80097639"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村仲泊1656-8",
+   "phone": "098-982-5112",
+   "hours": "9:00-17:00 (last entry 16:30); closed Mondays (next weekday if a holiday) and June 24"
+  },
+  {
+   "id": "yomitan-fisheries-coop-direct-store",
+   "name": "Yomitan Fisheries Cooperative Direct Store (Toya Fishing Port)",
+   "name_ja": "読谷村漁協 直売店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "33 Toya, Yomitan-son, Nakagami-gun, Okinawa",
+   "about": "Fishing co-op shop at Toya Port selling fresh local fish, with a simple seafood lunch counter and fish tempura.",
+   "about_ja": "都屋漁港にある漁協の直売店。新鮮な地魚のほか、海鮮ランチや魚の天ぷらが味わえます。",
+   "sources": [
+    {
+     "label": "Rurubu &more spot page",
+     "url": "https://rurubu.jp/andmore/spot/80043290"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡読谷村都屋33",
+   "phone": "098-957-0225",
+   "hours": "9:00-17:30 (meals 11:00-15:00, last order 14:00; tempura until 17:00); closed irregularly"
   }
  ]
 }
