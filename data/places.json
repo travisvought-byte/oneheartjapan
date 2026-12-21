@@ -1,61 +1,332 @@
 {
  "note": "Every place cites the source it came from and the date checked. Keep every field the source gives. Never add a place without a source.",
  "places": [
-  {"id":"jasco","name":"Japan-America Society of Central Ohio (JASCO)","name_ja":"セントラル・オハイオ日米協会","category":"community","region":"ohio",
-   "address":"565 Metro Place South, Suite 300, Dublin, OH 43017-5382","phone":"614-300-3054","email":"jasco@us-japan.org","web":"https://jascentralohio.org","founded":"1997",
-   "about":"Nonprofit membership society bringing Ohio's Japanese and American communities together: Japanese language classes, business seminars, the Summer Festival, the Japanese Speech Contest and the Ohio Japan Bowl.",
-   "about_ja":"オハイオの日本人とアメリカ人のコミュニティをつなぐ非営利会員団体。日本語講座、ビジネスセミナー、夏祭り、日本語弁論大会、オハイオ・ジャパンボウルなど。",
-   "sources":[{"label":"Consulate-General of Japan in Detroit: Japan-related organizations","url":"https://www.detroit.us.emb-japan.go.jp/itpr_en/links.html"},{"label":"National Association of Japan-America Societies","url":"https://us-japan.org/MEMBER-SOCIETIES"},{"label":"Columbus Makes Art","url":"https://www.columbusmakesart.com/organization/519-japan-america-society-of-central-ohio"}],"checked":"2026-12-21"},
-  {"id":"cjls","name":"Columbus Japanese Language School","name_ja":"コロンバス日本語補習校","category":"school","region":"ohio",
-   "address":"450 West Wilson Bridge Road, Suite 360, Worthington, OH 43085","phone":"614-436-0114","web":"https://columbushoshuko.com","founded":"1980","lat":40.11141,"lon":-83.02717,
-   "about":"Saturday supplementary school (hoshūkō) for children of Japanese families, founded in 1980 by Japanese parents in central Ohio. Address listed is the school office.",
-   "about_ja":"1980年に中央オハイオの日本人保護者が設立した土曜日の補習授業校。住所は事務所。",
-   "sources":[{"label":"Wikidata Q97216986","url":"https://www.wikidata.org/wiki/Q97216986"},{"label":"Wikipedia","url":"https://en.wikipedia.org/wiki/Columbus_Japanese_Language_School"},{"label":"MapQuest listing","url":"https://www.mapquest.com/us/ohio/columbus-japanese-language-school-279379913"}],"checked":"2026-12-21"},
-  {"id":"honda-heritage","name":"Honda Heritage Center","name_ja":"ホンダ・ヘリテージセンター","category":"visit","region":"ohio",
-   "address":"24025 Honda Parkway, Marysville, OH 43040","phone":"937-644-6888","web":"https://www.honda.com/heritage-center","founded":"2014",
-   "about":"Honda's museum at its U.S. manufacturing hub, across the street from the Marysville Auto Plant. In 1982 the Accord built there became the first car from a Japanese maker produced in the U.S. Honda says the museum also opens the fourth Saturday of each month, 9 a.m. to noon, starting April 25, 2026; check weekday visits on its site.",
-   "about_ja":"マリーズビル四輪工場の向かいにあるホンダの博物館。1982年、ここで日本メーカー初の米国生産車アコードが誕生。",
-   "sources":[{"label":"Honda: Heritage Center","url":"https://www.honda.com/heritage-center"},{"label":"Logan County Chamber of Commerce","url":"https://members.logancountyohio.com/list/member/honda-heritage-center-museum-9485"}],"checked":"2026-12-21"},
-  {"id":"cgj-detroit","name":"Consulate-General of Japan in Detroit (serves Ohio and Michigan)","name_ja":"在デトロイト日本国総領事館（オハイオ州・ミシガン州管轄）","category":"government","region":"ohio",
-   "address":"1000 Woodward Avenue, Suite 620, Detroit, MI 48226","phone":"313-567-0120","web":"https://www.detroit.us.emb-japan.go.jp/itpr_en/","founded":"1993",
-   "about":"Japan's consulate for Ohio residents: visas, and services for Japanese nationals living in Ohio. Some older listings show the previous address at the Renaissance Center; the consulate's own page gives Woodward Avenue.",
-   "about_ja":"オハイオ州在住者を管轄する総領事館。ビザ申請、在留邦人向けサービス。",
-   "sources":[{"label":"Consulate-General of Japan in Detroit: about","url":"https://www.detroit.us.emb-japan.go.jp/itpr_en/about.html"},{"label":"Embassy of Japan: consulate guide","url":"https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"}],"checked":"2026-12-21"},
-  {"id":"dojo-westshore","name":"Westshore Isshinryu Karate","name_ja":"ウエストショア一心流空手","category":"isshinryu","region":"ohio",
-   "address":"2010 Recreation Lane, Avon, OH 44011","phone":"440-934-9622","web":"https://www.westshoreisshinryukarate.com",
-   "about":"Isshin-ryū classes for children and adults, serving Lorain and Cuyahoga counties.","about_ja":"子どもと大人向けの一心流空手教室。",
-   "sources":[{"label":"ZoomInfo company listing","url":"https://www.zoominfo.com/c/westshoreisshinryukaratecom/538977050"}],"checked":"2026-12-21"},
-  {"id":"dojo-cuyahoga","name":"Cuyahoga Karate Isshinryu Dojo","name_ja":"カイヤホガ空手 一心流道場","category":"isshinryu","region":"ohio",
-   "address":"1923 Bailey Road, Cuyahoga Falls, OH 44221","web":"https://cuyahogakarate.com",
-   "about":"Traditional Isshin-ryū karate and kobudō.","about_ja":"伝統的な一心流空手と古武道。",
-   "sources":[{"label":"Cuyahoga Karate: Meet the Sensei","url":"https://cuyahogakarate.com/meet-the-sensei"},{"label":"WellnessLiving listing","url":"https://www.wellnessliving.com/explore/locations/martial-arts/us-oh-cuyahoga_falls/cuyahogakarateisshinryudojo/"}],"checked":"2026-12-21"},
-  {"id":"dojo-pittak","name":"Pittak's Isshinryu Karate","name_ja":"ピタック一心流空手","category":"isshinryu","region":"ohio",
-   "address":"4990 Hudson Drive, Stow, OH 44224","web":"http://pittakskarate.cmasdirect.com/",
-   "about":"Isshin-ryū plus iaido, aikido and kendo. Listed by the International Isshinryu Karate federation's dojo page under Deborah Pittak, 8th dan. The dojo's own site gives a Tallmadge address (58 Byatt Rd, Tallmadge, OH 44278); confirm before visiting.",
-   "about_ja":"一心流空手のほか居合道・合気道・剣道。所在地は資料により異なるため訪問前に確認を。",
-   "sources":[{"label":"ISJA / IWKA dojo list","url":"http://www.isja.com/iwka-2012/IWKA_Web_Page/Dojo.html"},{"label":"dojos.info","url":"https://dojos.info/Pittaks-Isshinryu-Karate/"},{"label":"Pittak's Isshinryu Karate","url":"http://pittakskarate.cmasdirect.com/"}],"checked":"2026-12-21"},
-  {"id":"dojo-powers","name":"Powers Isshinryu Karate","name_ja":"パワーズ一心流空手","category":"isshinryu","region":"ohio",
-   "address":"34425 Lorain Road, North Ridgeville, OH 44039","phone":"440-327-3688","web":"http://www.powerskarate.com","lat":41.36627,"lon":-81.99897,
-   "about":"Isshin-ryū karate school.","about_ja":"一心流空手道場。",
-   "sources":[{"label":"Vymaps listing","url":"https://vymaps.com/US/Powers-Isshinryu-Karate-T840391000908275/"}],"checked":"2026-12-21"},
-  {"id":"dojo-kent","name":"Isshinryu Adults Kent Karate","name_ja":"ケント一心流空手（成人）","category":"isshinryu","region":"ohio",
-   "address":"122 West College Street, Kent, OH 44240","phone":"330-221-0295","lat":41.151432,"lon":-81.358899,
-   "about":"Adult Isshin-ryū classes.","about_ja":"成人向け一心流空手教室。",
-   "sources":[{"label":"Nextdoor business page","url":"https://nextdoor.com/pages/isshinryu-adults-kent-karate-kent-oh/"}],"checked":"2026-12-21"},
-  {"id":"karate-kaikan","name":"Okinawa Karate Kaikan","name_ja":"沖縄空手会館","category":"isshinryu","region":"okinawa",
-   "address":"854-1 Tomigusuku, Tomigusuku-shi, Okinawa 901-0241, Japan","address_ja":"〒901-0241 沖縄県豊見城市豊見城854-1","phone":"098-851-1025","fax":"098-851-0241","web":"https://www.karatekaikan.jp/en/","founded":"2017",
-   "about":"The prefecture's karate hall, opened March 2017 to preserve and teach karate as Okinawan culture: dojo, history exhibition and a restaurant serving Okinawa soba. About 14 minutes by car from Naha Airport. Dojo 9:00–21:00, reference room 9:00–18:00 (last entry 17:30). Closed Wednesdays and Dec 30–Jan 3. Free parking for 100 cars, including 5 accessible spaces. Buses 446, 101 and 105 to the Tomigusuku Kōen-mae stop.",
-   "about_ja":"空手を沖縄の文化として継承・発展させるため2017年3月に開館。道場、資料展示、沖縄そばの食堂。那覇空港から車で約14分。水曜・12月30日〜1月3日休館。",
-   "sources":[{"label":"Okinawa Convention & Visitors Bureau (MICE)","url":"https://mice.okinawastory.jp/en/en-venue/venue-all/v-25890/"},{"label":"ANA Japan Travel Planner","url":"https://www.ana.co.jp/en/gb/japan-travel-planner/okinawa/0000003.html"}],"checked":"2026-12-21"},
-  {"id":"shurijo","name":"Shurijo Castle Park","name_ja":"首里城公園","category":"visit","region":"okinawa",
-   "address":"1-2 Shurikinjo-cho, Naha, Okinawa 903-0815, Japan","address_ja":"〒903-0815 沖縄県那覇市首里金城町1-2","phone":"098-886-2020","web":"https://oki-park.jp/shurijo/en/","lat":26.2170306,"lon":127.719475,
-   "about":"Palace of the Ryukyu Kingdom from 1429 to 1879 and a UNESCO World Heritage site since 2000. Nearly destroyed in the 1945 Battle of Okinawa, rebuilt, then burned again in October 2019; restoration is under way and visitors can watch it. Yui Rail monorail to Shuri Station, then a 15-minute walk or buses 7 and 8.",
-   "about_ja":"1429〜1879年の琉球王国の王城。2000年に世界遺産登録。2019年10月の火災後、復元工事中で見学可能。ゆいレール首里駅から徒歩15分。",
-   "sources":[{"label":"Yui Rail: History & Culture area","url":"https://yui-rail.co.jp/navi/en/?p=1470"},{"label":"Wikipedia: Shuri Castle","url":"https://en.wikipedia.org/wiki/Shuri_Castle"}],"checked":"2026-12-21"},
-  {"id":"okinawa-museum","name":"Okinawa Prefectural Museum & Art Museum","name_ja":"沖縄県立博物館・美術館","category":"visit","region":"okinawa",
-   "address":"3-1-1 Omoromachi, Naha, Okinawa, Japan","address_ja":"沖縄県那覇市おもろまち3-1-1","phone":"098-941-8200","web":"https://okimu.jp/en/",
-   "about":"Okinawa's history, nature and art in one building. 9:00–18:00, until 20:00 Fridays and Saturdays; closed Mondays (open on national holidays and on June 23, Okinawa Memorial Day).",
-   "about_ja":"沖縄の歴史・自然・美術。9:00〜18:00（金・土は20:00まで）、月曜休館。",
-   "sources":[{"label":"Yui Rail: Ryukyu culture guide","url":"https://www.yui-rail.co.jp/navi/en/?p=1483"}],"checked":"2026-12-21"}
+  {
+   "id": "jasco",
+   "name": "Japan-America Society of Central Ohio (JASCO)",
+   "name_ja": "セントラル・オハイオ日米協会",
+   "category": "community",
+   "region": "ohio",
+   "address": "565 Metro Place South, Suite 300, Dublin, OH 43017-5382",
+   "phone": "614-300-3054",
+   "email": "jasco@us-japan.org",
+   "web": "https://jascentralohio.org",
+   "founded": "1997",
+   "about": "Nonprofit membership society bringing Ohio's Japanese and American communities together: Japanese language classes, business seminars, the Summer Festival, the Japanese Speech Contest and the Ohio Japan Bowl.",
+   "about_ja": "オハイオの日本人とアメリカ人のコミュニティをつなぐ非営利会員団体。日本語講座、ビジネスセミナー、夏祭り、日本語弁論大会、オハイオ・ジャパンボウルなど。",
+   "sources": [
+    {
+     "label": "Consulate-General of Japan in Detroit: Japan-related organizations",
+     "url": "https://www.detroit.us.emb-japan.go.jp/itpr_en/links.html"
+    },
+    {
+     "label": "National Association of Japan-America Societies",
+     "url": "https://us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Columbus Makes Art",
+     "url": "https://www.columbusmakesart.com/organization/519-japan-america-society-of-central-ohio"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "jasgc",
+   "name": "Japan-America Society of Greater Cincinnati (JASGC)",
+   "name_ja": "グレーター・シンシナティ日米協会",
+   "category": "community",
+   "region": "ohio",
+   "address": "300 Carew Tower, 441 Vine Street, Cincinnati, OH 45202",
+   "phone": "513-579-3114",
+   "fax": "513-579-3101",
+   "web": "http://www.jasgc.org/",
+   "about": "501(c)(3) nonprofit promoting understanding and cultural awareness between Japan and the Cincinnati region.",
+   "about_ja": "日本とシンシナティ地域の相互理解と文化交流を進める非営利団体。",
+   "sources": [
+    {
+     "label": "Consulate-General of Japan in Detroit: Japan-related organizations",
+     "url": "https://www.detroit.us.emb-japan.go.jp/itpr_en/links.html"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "jat",
+   "name": "Japanese American Association of Toledo (JAT)",
+   "name_ja": "トレド日米協会",
+   "category": "community",
+   "region": "ohio",
+   "address": "First Christian Church, 5271 Alexis Road, Sylvania, OH 43560",
+   "phone": "419-882-3313",
+   "fax": "419-882-5343",
+   "contact": "Tak Kawasaki",
+   "about": "Promotes Japanese culture in the Toledo area and shares ideas and culture between America and Japan. Meets at the address listed by the consulate.",
+   "about_ja": "トレド地域で日本文化を紹介し、日米の文化交流を進める団体。",
+   "sources": [
+    {
+     "label": "Consulate-General of Japan in Detroit: Japan-related organizations",
+     "url": "https://www.detroit.us.emb-japan.go.jp/itpr_en/links.html"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "cjls",
+   "name": "Columbus Japanese Language School",
+   "name_ja": "コロンバス日本語補習校",
+   "category": "school",
+   "region": "ohio",
+   "address": "450 West Wilson Bridge Road, Suite 360, Worthington, OH 43085",
+   "phone": "614-436-0114",
+   "web": "https://columbushoshuko.com",
+   "founded": "1980",
+   "lat": 40.11141,
+   "lon": -83.02717,
+   "about": "Saturday supplementary school (hoshūkō) for children of Japanese families, founded in 1980 by Japanese parents in central Ohio. Address listed is the school office.",
+   "about_ja": "1980年に中央オハイオの日本人保護者が設立した土曜日の補習授業校。住所は事務所。",
+   "sources": [
+    {
+     "label": "Wikidata Q97216986",
+     "url": "https://www.wikidata.org/wiki/Q97216986"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Columbus_Japanese_Language_School"
+    },
+    {
+     "label": "MapQuest listing",
+     "url": "https://www.mapquest.com/us/ohio/columbus-japanese-language-school-279379913"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "honda-heritage",
+   "name": "Honda Heritage Center",
+   "name_ja": "ホンダ・ヘリテージセンター",
+   "category": "visit",
+   "region": "ohio",
+   "address": "24025 Honda Parkway, Marysville, OH 43040",
+   "phone": "937-644-6888",
+   "web": "https://www.honda.com/heritage-center",
+   "founded": "2014",
+   "about": "Honda's museum at its U.S. manufacturing hub, across the street from the Marysville Auto Plant. In 1982 the Accord built there became the first car from a Japanese maker produced in the U.S. Honda says the museum also opens the fourth Saturday of each month, 9 a.m. to noon, starting April 25, 2026; check weekday visits on its site.",
+   "about_ja": "マリーズビル四輪工場の向かいにあるホンダの博物館。1982年、ここで日本メーカー初の米国生産車アコードが誕生。",
+   "sources": [
+    {
+     "label": "Honda: Heritage Center",
+     "url": "https://www.honda.com/heritage-center"
+    },
+    {
+     "label": "Logan County Chamber of Commerce",
+     "url": "https://members.logancountyohio.com/list/member/honda-heritage-center-museum-9485"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "cgj-detroit",
+   "name": "Consulate-General of Japan in Detroit (serves Ohio and Michigan)",
+   "name_ja": "在デトロイト日本国総領事館（オハイオ州・ミシガン州管轄）",
+   "category": "government",
+   "region": "ohio",
+   "address": "1000 Woodward Avenue, Suite 620, Detroit, MI 48226",
+   "phone": "313-567-0120",
+   "web": "https://www.detroit.us.emb-japan.go.jp/itpr_en/",
+   "founded": "1993",
+   "about": "Japan's consulate for Ohio residents: visas, and services for Japanese nationals living in Ohio. Some older listings show the previous address at the Renaissance Center; the consulate's own page gives Woodward Avenue.",
+   "about_ja": "オハイオ州在住者を管轄する総領事館。ビザ申請、在留邦人向けサービス。",
+   "sources": [
+    {
+     "label": "Consulate-General of Japan in Detroit: about",
+     "url": "https://www.detroit.us.emb-japan.go.jp/itpr_en/about.html"
+    },
+    {
+     "label": "Embassy of Japan: consulate guide",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dojo-westshore",
+   "name": "Westshore Isshinryu Karate",
+   "name_ja": "ウエストショア一心流空手",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "2010 Recreation Lane, Avon, OH 44011",
+   "phone": "440-934-9622",
+   "web": "https://www.westshoreisshinryukarate.com",
+   "about": "Isshin-ryū classes for children and adults, serving Lorain and Cuyahoga counties.",
+   "about_ja": "子どもと大人向けの一心流空手教室。",
+   "sources": [
+    {
+     "label": "ZoomInfo company listing",
+     "url": "https://www.zoominfo.com/c/westshoreisshinryukaratecom/538977050"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dojo-cuyahoga",
+   "name": "Cuyahoga Karate Isshinryu Dojo",
+   "name_ja": "カイヤホガ空手 一心流道場",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "1923 Bailey Road, Cuyahoga Falls, OH 44221",
+   "web": "https://cuyahogakarate.com",
+   "about": "Traditional Isshin-ryū karate and kobudō.",
+   "about_ja": "伝統的な一心流空手と古武道。",
+   "sources": [
+    {
+     "label": "Cuyahoga Karate: Meet the Sensei",
+     "url": "https://cuyahogakarate.com/meet-the-sensei"
+    },
+    {
+     "label": "WellnessLiving listing",
+     "url": "https://www.wellnessliving.com/explore/locations/martial-arts/us-oh-cuyahoga_falls/cuyahogakarateisshinryudojo/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dojo-pittak",
+   "name": "Pittak's Isshinryu Karate",
+   "name_ja": "ピタック一心流空手",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "4990 Hudson Drive, Stow, OH 44224",
+   "web": "http://pittakskarate.cmasdirect.com/",
+   "about": "Isshin-ryū plus iaido, aikido and kendo. Listed by the International Isshinryu Karate federation's dojo page under Deborah Pittak, 8th dan. The dojo's own site gives a Tallmadge address (58 Byatt Rd, Tallmadge, OH 44278); confirm before visiting.",
+   "about_ja": "一心流空手のほか居合道・合気道・剣道。所在地は資料により異なるため訪問前に確認を。",
+   "sources": [
+    {
+     "label": "ISJA / IWKA dojo list",
+     "url": "http://www.isja.com/iwka-2012/IWKA_Web_Page/Dojo.html"
+    },
+    {
+     "label": "dojos.info",
+     "url": "https://dojos.info/Pittaks-Isshinryu-Karate/"
+    },
+    {
+     "label": "Pittak's Isshinryu Karate",
+     "url": "http://pittakskarate.cmasdirect.com/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dojo-powers",
+   "name": "Powers Isshinryu Karate",
+   "name_ja": "パワーズ一心流空手",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "34425 Lorain Road, North Ridgeville, OH 44039",
+   "phone": "440-327-3688",
+   "web": "http://www.powerskarate.com",
+   "lat": 41.36627,
+   "lon": -81.99897,
+   "about": "Isshin-ryū karate school.",
+   "about_ja": "一心流空手道場。",
+   "sources": [
+    {
+     "label": "Vymaps listing",
+     "url": "https://vymaps.com/US/Powers-Isshinryu-Karate-T840391000908275/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dojo-kent",
+   "name": "Isshinryu Adults Kent Karate",
+   "name_ja": "ケント一心流空手（成人）",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "122 West College Street, Kent, OH 44240",
+   "phone": "330-221-0295",
+   "lat": 41.151432,
+   "lon": -81.358899,
+   "about": "Adult Isshin-ryū classes.",
+   "about_ja": "成人向け一心流空手教室。",
+   "sources": [
+    {
+     "label": "Nextdoor business page",
+     "url": "https://nextdoor.com/pages/isshinryu-adults-kent-karate-kent-oh/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "karate-kaikan",
+   "name": "Okinawa Karate Kaikan",
+   "name_ja": "沖縄空手会館",
+   "category": "isshinryu",
+   "region": "okinawa",
+   "address": "854-1 Tomigusuku, Tomigusuku-shi, Okinawa 901-0241, Japan",
+   "address_ja": "〒901-0241 沖縄県豊見城市豊見城854-1",
+   "phone": "098-851-1025",
+   "fax": "098-851-0241",
+   "web": "https://www.karatekaikan.jp/en/",
+   "founded": "2017",
+   "about": "The prefecture's karate hall, opened March 2017 to preserve and teach karate as Okinawan culture: dojo, history exhibition and a restaurant serving Okinawa soba. About 14 minutes by car from Naha Airport. Dojo 9:00–21:00, reference room 9:00–18:00 (last entry 17:30). Closed Wednesdays and Dec 30–Jan 3. Free parking for 100 cars, including 5 accessible spaces. Buses 446, 101 and 105 to the Tomigusuku Kōen-mae stop.",
+   "about_ja": "空手を沖縄の文化として継承・発展させるため2017年3月に開館。道場、資料展示、沖縄そばの食堂。那覇空港から車で約14分。水曜・12月30日〜1月3日休館。",
+   "sources": [
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE)",
+     "url": "https://mice.okinawastory.jp/en/en-venue/venue-all/v-25890/"
+    },
+    {
+     "label": "ANA Japan Travel Planner",
+     "url": "https://www.ana.co.jp/en/gb/japan-travel-planner/okinawa/0000003.html"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "shurijo",
+   "name": "Shurijo Castle Park",
+   "name_ja": "首里城公園",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "1-2 Shurikinjo-cho, Naha, Okinawa 903-0815, Japan",
+   "address_ja": "〒903-0815 沖縄県那覇市首里金城町1-2",
+   "phone": "098-886-2020",
+   "web": "https://oki-park.jp/shurijo/en/",
+   "lat": 26.2170306,
+   "lon": 127.719475,
+   "about": "Palace of the Ryukyu Kingdom from 1429 to 1879 and a UNESCO World Heritage site since 2000. Nearly destroyed in the 1945 Battle of Okinawa, rebuilt, then burned again in October 2019; restoration is under way and visitors can watch it. Yui Rail monorail to Shuri Station, then a 15-minute walk or buses 7 and 8.",
+   "about_ja": "1429〜1879年の琉球王国の王城。2000年に世界遺産登録。2019年10月の火災後、復元工事中で見学可能。ゆいレール首里駅から徒歩15分。",
+   "sources": [
+    {
+     "label": "Yui Rail: History & Culture area",
+     "url": "https://yui-rail.co.jp/navi/en/?p=1470"
+    },
+    {
+     "label": "Wikipedia: Shuri Castle",
+     "url": "https://en.wikipedia.org/wiki/Shuri_Castle"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "okinawa-museum",
+   "name": "Okinawa Prefectural Museum & Art Museum",
+   "name_ja": "沖縄県立博物館・美術館",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "3-1-1 Omoromachi, Naha, Okinawa, Japan",
+   "address_ja": "沖縄県那覇市おもろまち3-1-1",
+   "phone": "098-941-8200",
+   "web": "https://okimu.jp/en/",
+   "about": "Okinawa's history, nature and art in one building. 9:00–18:00, until 20:00 Fridays and Saturdays; closed Mondays (open on national holidays and on June 23, Okinawa Memorial Day).",
+   "about_ja": "沖縄の歴史・自然・美術。9:00〜18:00（金・土は20:00まで）、月曜休館。",
+   "sources": [
+    {
+     "label": "Yui Rail: Ryukyu culture guide",
+     "url": "https://www.yui-rail.co.jp/navi/en/?p=1483"
+    }
+   ],
+   "checked": "2026-12-21"
+  }
  ]
 }
