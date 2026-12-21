@@ -15405,6 +15405,962 @@
    "address_ja": "沖縄県中頭郡読谷村都屋33",
    "phone": "098-957-0225",
    "hours": "9:00-17:30 (meals 11:00-15:00, last order 14:00; tempura until 17:00); closed irregularly"
+  },
+  {
+   "id": "motobu-ishinagu",
+   "name": "Ishinagu",
+   "name_ja": "石なぐ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "778-2 Toguchi, Motobu, Kunigami District, Okinawa",
+   "about": "Weekday lunch restaurant in Toguchi, central Motobu.",
+   "about_ja": "本部町渡久地にある、平日ランチのお店です。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-113/"
+    },
+    {
+     "label": "石なぐ official page",
+     "url": "http://ishinagu.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町字渡久地778-2",
+   "phone": "0980-47-3911",
+   "web": "http://ishinagu.jp/",
+   "hours": "11:30-15:00 (last order); lunch weekdays only. Closed Thursdays. Parking available."
+  },
+  {
+   "id": "motobu-steakhouse88-churaumi",
+   "name": "Steak House 88 (Churaumi)",
+   "name_ja": "ステーキハウス88 美ら海店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "278-3 Urasaki, Motobu, Kunigami District, Okinawa",
+   "about": "Okinawa steakhouse chain's Motobu branch, open late.",
+   "about_ja": "沖縄の老舗ステーキチェーンの本部町の店舗。夜遅くまで営業しています。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-119/"
+    },
+    {
+     "label": "ステーキハウス88 美ら海店 official page",
+     "url": "https://s88.co.jp/shop/steak88/churaumi/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町浦崎278-3",
+   "phone": "0980-51-7588",
+   "web": "https://s88.co.jp/shop/steak88/churaumi/",
+   "hours": "11:00-23:00 (L.O. 22:00). No regular closing day. Parking available."
+  },
+  {
+   "id": "motobu-cafe-aun",
+   "name": "Cafe Aun",
+   "name_ja": "カフェ阿吽",
+   "category": "food",
+   "region": "okinawa",
+   "address": "433 Yamazato, Motobu, Kunigami District, Okinawa",
+   "about": "Hillside cafe in Yamazato, open Friday to Sunday.",
+   "about_ja": "山里にあるカフェ。金曜〜日曜の営業です。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-124/"
+    },
+    {
+     "label": "カフェ阿吽 official page",
+     "url": "https://aun-okinawa.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町山里433",
+   "phone": "0980-47-5380",
+   "web": "https://aun-okinawa.com/",
+   "hours": "10:00-18:00. Closed Monday-Thursday, Obon (Ukui) and New Year. Parking for 10 cars."
+  },
+  {
+   "id": "motobu-drive-in-hawaii",
+   "name": "Drive-In Hawaii",
+   "name_ja": "ドライブインハワイ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4578 Sakimotobu, Motobu, Kunigami District, Okinawa",
+   "about": "Roadside drive-in serving breakfast and lunch in Sakimotobu.",
+   "about_ja": "崎本部の道沿いにあるドライブイン。モーニングとランチが楽しめます。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-149/"
+    },
+    {
+     "label": "ドライブインハワイ official page",
+     "url": "https://hawaiiokinawa.net/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町字崎本部4578",
+   "phone": "0980-47-2927",
+   "web": "https://hawaiiokinawa.net/",
+   "hours": "Breakfast 7:00-11:00, lunch 11:00-15:00 (closes 16:00). Closed Wednesdays and Thursdays. Parking for 25 cars."
+  },
+  {
+   "id": "motobu-yakiniku-motobu-bokujo",
+   "name": "Yakiniku Motobu Bokujo (Motobu store)",
+   "name_ja": "焼肉もとぶ牧場 もとぶ店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "881-1 Ohama, Motobu, Kunigami District, Okinawa",
+   "about": "Grill restaurant run by a local cattle farm, serving Motobu beef.",
+   "about_ja": "地元の牧場が営む焼肉店。もとぶ牛を味わえます。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-155/"
+    },
+    {
+     "label": "焼肉もとぶ牧場 もとぶ店 official page",
+     "url": "http://www.motobu-farm.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町大浜881-1",
+   "phone": "0980-51-6777",
+   "web": "http://www.motobu-farm.com/",
+   "hours": "11:00-15:00 (as listed by the tourism association). Open every day. Parking available."
+  },
+  {
+   "id": "motobu-yaedake-bakery",
+   "name": "Yaedake Bakery",
+   "name_ja": "八重岳ベーカリー",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1254 Izumi, Motobu, Kunigami District, Okinawa",
+   "about": "Long-running bakery in the Izumi hills, near Mount Yaedake.",
+   "about_ja": "八重岳に近い伊豆味の山あいにある、長く愛されるパン屋さんです。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-167/"
+    },
+    {
+     "label": "八重岳ベーカリー official page",
+     "url": "http://www.yaedake.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町伊豆味1254",
+   "phone": "0980-47-5642",
+   "web": "http://www.yaedake.com/",
+   "hours": "10:00-17:00. Closed Saturdays. Parking for 50 cars."
+  },
+  {
+   "id": "motobu-yamachan",
+   "name": "Yamachan",
+   "name_ja": "やまちゃん",
+   "category": "food",
+   "region": "okinawa",
+   "address": "638-5 Yamakawa, Motobu, Kunigami District, Okinawa",
+   "about": "Morning-to-midday eatery in Yamakawa, near the aquarium road.",
+   "about_ja": "山川にある、朝から昼まで営業する食堂です。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-188/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町山川638-5",
+   "phone": "0980-48-2664",
+   "hours": "8:30-13:00. Closed Wednesdays and some holidays. Parking for 20 cars."
+  },
+  {
+   "id": "motobu-motobu-soba",
+   "name": "Motobu Soba",
+   "name_ja": "本部そば",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4639-1 Sakimotobu, Motobu, Kunigami District, Okinawa",
+   "about": "Okinawa soba shop in Sakimotobu, on Motobu's soba road.",
+   "about_ja": "崎本部にある沖縄そば店。本部の「そば街道」の一軒です。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-1991/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町字崎本部4639-1",
+   "phone": "0980-47-4500",
+   "hours": "11:00-15:30 (L.O. 15:00). Closed Wednesdays."
+  },
+  {
+   "id": "motobu-kaihomaru",
+   "name": "Uminchu Ryori Kaihomaru",
+   "name_ja": "海人料理 海邦丸",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1421-1 Yamakawa, Motobu, Kunigami District, Okinawa",
+   "about": "Fisherman-style seafood restaurant at Hanasaki Marche near the aquarium.",
+   "about_ja": "美ら海水族館近くの「花咲マルシェ」内にある海人（漁師）料理のお店です。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-2045/"
+    },
+    {
+     "label": "海人料理 海邦丸 official page",
+     "url": "https://hanasaki-marche.com/shoplist/detail.php?id=4"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "本部町山川1421-1",
+   "phone": "0980-48-3343",
+   "web": "https://hanasaki-marche.com/shoplist/detail.php?id=4",
+   "hours": "Lunch 11:00-15:00; dinner 17:30-22:00. No regular closing day. Parking available."
+  },
+  {
+   "id": "motobu-sashimitei",
+   "name": "Sashimi-tei",
+   "name_ja": "さしみ亭",
+   "category": "food",
+   "region": "okinawa",
+   "address": "882-7 Ohama, Motobu, Kunigami District, Okinawa",
+   "about": "Fresh fish shop and sashimi spot in Ohama.",
+   "about_ja": "大浜にある鮮魚店。新鮮な刺身が味わえます。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-234/"
+    },
+    {
+     "label": "さしみ亭 official page",
+     "url": "https://ja-jp.facebook.com/sasimitei/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町字大浜882-7",
+   "phone": "0980-47-5523",
+   "web": "https://ja-jp.facebook.com/sasimitei/",
+   "hours": "Fish shop from 11:00 until sold out. Closed Tuesdays and Wednesdays. Parking for 6 cars."
+  },
+  {
+   "id": "motobu-chinuman",
+   "name": "Okinawa Ryori Chinuman (Motobu)",
+   "name_ja": "沖縄料理ちぬまん",
+   "category": "food",
+   "region": "okinawa",
+   "address": "946-1 Ishikawa, Motobu, Okinawa",
+   "about": "Okinawan izakaya-style restaurant in Ishikawa, near the aquarium.",
+   "about_ja": "石川にある沖縄料理のお店。水族館の近くです。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-2403/"
+    },
+    {
+     "label": "沖縄料理ちぬまん official page",
+     "url": "https://www.chinuman.com/motobu.php"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県本部町字石川946-1",
+   "phone": "0980-43-6061",
+   "web": "https://www.chinuman.com/motobu.php",
+   "hours": "16:00-23:00. Open every day. Parking for 15-20 cars."
+  },
+  {
+   "id": "motobu-steakman",
+   "name": "Steakman",
+   "name_ja": "ステーキマン",
+   "category": "food",
+   "region": "okinawa",
+   "address": "879-15 Ohama, Motobu, Kunigami District, Okinawa",
+   "about": "Steak restaurant in Ohama, central Motobu.",
+   "about_ja": "大浜にあるステーキのお店です。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association (motobu-ka.com)",
+     "url": "https://www.motobu-ka.com/eatin/eatin-post-71/"
+    },
+    {
+     "label": "ステーキマン official page",
+     "url": "https://www.instagram.com/steakmanmotobu/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町字大浜879-15",
+   "phone": "0980-43-0311",
+   "web": "https://www.instagram.com/steakmanmotobu/",
+   "hours": "11:00-21:30. Irregular closing days. Parking available."
+  },
+  {
+   "id": "nijigame-shoten",
+   "name": "Nijigame Shoten (bingata crafts)",
+   "name_ja": "虹亀商店",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "335-1 Yoshitomi, Chinen, Nanjo City, Okinawa",
+   "about": "Handmade bingata (Okinawan stencil-dyed) goods: nameplates, Ryukyu lanterns, and printed tenugui towels.",
+   "about_ja": "沖縄の日差しに映える紅型雑貨を一点ずつ手作り。紅型表札や琉球あんどん、てぬぐいが人気。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/102/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://nijigame.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市知念吉富335-1",
+   "phone": "090-8293-1138",
+   "web": "https://nijigame.com/",
+   "hours": "11:00-17:00; closed Thursdays; parking available"
+  },
+  {
+   "id": "shibiranka",
+   "name": "Shibiranka (yachimun and craft select shop)",
+   "name_ja": "しびらんか",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "446 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "Select shop of everyday Okinawan pottery (yachimun) and crafts chosen by the owner.",
+   "about_ja": "やちむんを中心に、オーナーが選んだ普段使いの工芸雑貨のセレクトショップ。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/122/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://www.facebook.com/shibirankananjo/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市知念久手堅446",
+   "phone": "098-988-0303",
+   "web": "https://www.facebook.com/shibirankananjo/",
+   "hours": "10:00-17:00; closed Tuesdays and Wednesdays; parking available"
+  },
+  {
+   "id": "craft-to-studio-ks",
+   "name": "Kurafuto Studio K's (pottery gallery)",
+   "name_ja": "クラフ陶スタジオK’s",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1283 Hyakuna, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Studio of potter Katsuichiro Miyagi; playful traditional pottery, gallery with an ocean view.",
+   "about_ja": "陶芸家・宮城勝一郎さんの工房。遊び心ある器が並び、ギャラリーから海を一望できる。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/123/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://ksstudioks.thebase.in/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城百名1283",
+   "phone": "098-948-3662",
+   "web": "https://ksstudioks.thebase.in/",
+   "hours": "10:00-17:00; irregular holidays; parking available"
+  },
+  {
+   "id": "kibori-ya-woodwork",
+   "name": "Kibori-ya Woodwork Studio",
+   "name_ja": "木工房 木彫屋",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "91 Fusato, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Family-run studio making furniture, clocks and accessories from Okinawa-grown wood.",
+   "about_ja": "親子で営む工房。沖縄の木で家具や時計、アクセサリーを制作・販売。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/129/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城字富里91",
+   "phone": "098-948-7008",
+   "hours": "10:00-18:00; no regular holiday; parking available"
+  },
+  {
+   "id": "island-aroma-okinawa",
+   "name": "Island Aroma OKINAWA (handmade soap)",
+   "name_ja": "Island Aroma OKINAWA",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "42 Yoshitomi, Chinen, Nanjo City, Okinawa",
+   "about": "Aroma soaps made with Okinawan ingredients such as hibiscus, goya and brown sugar; gift sets.",
+   "about_ja": "ハイビスカスやゴーヤー、黒糖など県産素材のアロマソープを製造販売。ギフトセットも好評。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/131/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://island-aroma.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市知念字吉富42",
+   "phone": "098-948-3960",
+   "web": "https://island-aroma.com/",
+   "hours": "10:00-18:00; closed Sundays and holidays; parking available"
+  },
+  {
+   "id": "kobo-amamu",
+   "name": "Kobo Amamu (shisa workshop)",
+   "name_ja": "工房アマム",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "301-1 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "Plaster shisa lion-dogs made with old red roof tiles and beach glass, near Sefa Utaki; made to order.",
+   "about_ja": "斎場御嶽の近く。古赤瓦やビーチグラスを使った漆喰シーサーの工房と雑貨店。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/90/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://www.amamu-okinawa.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市知念久手堅301-1",
+   "phone": "098-975-7980",
+   "web": "https://www.amamu-okinawa.com/",
+   "hours": "11:00-sunset; Sat/Sun/holidays 10:30-18:00; irregular holidays; parking for 2"
+  },
+  {
+   "id": "toukiya-harutoshi",
+   "name": "Toukiya Harutoshi (hand-built shisa gallery)",
+   "name_ja": "とうき家～春壽（はるとし）",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "128 Odani, Sashiki, Nanjo City, Okinawa",
+   "about": "Studio-gallery of award-winning shisa maker Hisao Sano; every hand-built shisa is one of a kind.",
+   "about_ja": "シーサー作家・佐野壽雄さんの工房兼ギャラリー。手びねりの一点ものシーサー。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/93/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://toukiyaharutoshi4355.ti-da.net/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市佐敷小谷128",
+   "phone": "090-4775-3309",
+   "web": "https://toukiyaharutoshi4355.ti-da.net/",
+   "hours": "10:00-18:00; irregular holidays; parking available"
+  },
+  {
+   "id": "nanban-yaki-chinen-gama-tasuichi",
+   "name": "Nanban-yaki Chinen Kiln GALLERY & cafe +1 tasuichi",
+   "name_ja": "南蛮焼知念窯 GALLERY & cafe +1 tasuichi（たすいち）",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1180-10 Chinen, Chinen, Nanjo City, Okinawa",
+   "about": "Father-and-son potters' gallery of unglazed and lacquered work, with a cafe serving coffee in their cups.",
+   "about_ja": "一ノ宮さん親子の陶芸ギャラリー。釉薬を使わない作品など。併設カフェあり。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/95/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://nanbantasuichi.ti-da.net/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字知念1180-10",
+   "phone": "098-948-1613",
+   "web": "https://nanbantasuichi.ti-da.net/",
+   "hours": "Gallery 10:00-17:00; cafe 13:00-17:00 (to 18:00 in summer); irregular holidays; parking available"
+  },
+  {
+   "id": "cafooca-shark-leather",
+   "name": "cafooca (shark leather goods)",
+   "name_ja": "cafooca （カフーカ）",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "2239 Taira, Ozato, Nanjo City, Okinawa",
+   "about": "Wallets and bags made from the leather of sharks culled in Okinawa; tough and water-resistant.",
+   "about_ja": "沖縄で駆除されたサメの革を資源に、財布やバッグを製造・販売。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/96/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://cafooca.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里平良2239",
+   "phone": "090-6866-5674",
+   "web": "https://cafooca.com/",
+   "hours": "10:00-18:00; closed Sundays; parking available"
+  },
+  {
+   "id": "tobo-hi-no-ryu",
+   "name": "Tobo Hi-no-Ryu (pottery studio)",
+   "name_ja": "陶房 樋の龍",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "175-2 Kakinohana, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Colorful pottery made beside the Kakinohana Hija spring; a good stop after walking the spring path.",
+   "about_ja": "垣花樋川の湧き水のそばにある工房。色彩ゆたかな陶器に出会える。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/97/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城垣花175-2",
+   "phone": "090-6860-8545",
+   "hours": "13:00-18:00; irregular holidays; parking available"
+  },
+  {
+   "id": "gaisan-gama",
+   "name": "Gaisan-gama (pottery studio and classes)",
+   "name_ja": "涯山窯",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "268-1 Gushiken, Chinen, Nanjo City, Okinawa",
+   "about": "Potter Koichi Tamaki's studio-gallery near Chinen Castle ruins, with pottery-making classes.",
+   "about_ja": "知念城址近くの玉木弘一さんの工房兼ギャラリー。陶芸体験教室あり。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/10/"
+    },
+    {
+     "label": "Official site",
+     "url": "http://www.asahi-net.or.jp/~yu7y-nsoo/gaisan/gaisan.htm"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字具志堅268-1",
+   "phone": "098-948-7644",
+   "web": "http://www.asahi-net.or.jp/~yu7y-nsoo/gaisan/gaisan.htm",
+   "hours": "10:30-18:30; closed Wednesdays; parking for 6"
+  },
+  {
+   "id": "pu-ra-herb-soap",
+   "name": "Pu-ra (herb soap and fukugi dyeing)",
+   "name_ja": "ぷーら",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "171-1 Tamagusuku, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Handmade herb soaps (Kudaka salt, shell ginger, kucha clay) and fukugi-tree yellow dyeing.",
+   "about_ja": "久高の塩や月桃、くちゃの手作りハーブ石けんと、福木染めの店。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism Portal",
+     "url": "https://www.kankou-nanjo.okinawa/buy/85/"
+    },
+    {
+     "label": "Official site",
+     "url": "http://pu-ra.com"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城玉城171-1",
+   "phone": "098-917-1008",
+   "web": "http://pu-ra.com",
+   "hours": "Weekdays 13:00-17:00; Sat/Sun/holidays 11:00-17:00; closed Tuesdays and Wednesdays; parking for 6"
+  },
+  {
+   "id": "yutaka-parlor-kondoi",
+   "name": "Yutaka Parlor (Kondoi Beach)",
+   "name_ja": "ユタカパーラー",
+   "category": "food",
+   "region": "okinawa",
+   "address": "305 Taketomi, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Mobile beach parlor in a white bus on Kondoi Beach, Taketomi: cold drinks, shaved ice, parasol, snorkel gear and float rentals.",
+   "about_ja": "竹富島コンドイ浜の移動パーラー。白いバスが目印で、冷たい飲み物やかき氷、パラソル・シュノーケル用品・浮き輪のレンタルがあります。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/173/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字竹富305",
+   "phone": "0980-85-2153",
+   "hours": "Season: about late March to October (mobile parlor on Kondoi Beach)"
+  },
+  {
+   "id": "ganjuya-taketomi",
+   "name": "Shimayado Ganjuya & Parlor Ganjuya",
+   "name_ja": "島宿願寿屋 & ぱーらー願寿屋",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2279-1 Taketomi, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Two red-tile-roof cottages rented whole, each with an open-air bath under the stars, plus a small parlor next door for a break. 15 min walk from the port; free pickup on request.",
+   "about_ja": "伝統的な赤瓦屋根の一棟貸しコテージ2棟（露天風呂付き）と、休憩にぴったりのぱーらー。港から徒歩15分、無料送迎あり（要予約）。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/184/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字竹富2279-1",
+   "phone": "0980-85-2211",
+   "web": "http://ganjuya.com",
+   "hours": "Parlor 11:00-17:00 (last order 16:30), irregular closures, no reservations"
+  },
+  {
+   "id": "soba-takenoko-taketomi",
+   "name": "Soba Dokoro Takenoko",
+   "name_ja": "そば処 竹の子",
+   "category": "food",
+   "region": "okinawa",
+   "address": "101-1 Taketomi, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Yaeyama soba shop since 1975, served with its own house-made spice 'kuchu'. Sister inn Yadoya Takenoko (0980-85-2009). 5 min by car or 20 min walk from the port.",
+   "about_ja": "1975年創業のそば処。先代から受け継ぐ自家製香辛料「クチュ」をかけて。姉妹店に民宿「やど家たけのこ」（0980-85-2009）。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/197/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字竹富101-1",
+   "phone": "0980-85-2251",
+   "web": "http://takenoko-taketomi.com/",
+   "hours": "10:30-15:30; some evenings (ask); irregular closures; ends when soba sells out"
+  },
+  {
+   "id": "garden-asahi-taketomi",
+   "name": "Taketomi-jima Garden Asahi",
+   "name_ja": "竹富島ガーデンあさひ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "163-1 Taketomi, Taketomi-cho, Yaeyama-gun, Okinawa (Nishi-sanbashi street)",
+   "about": "Popular restaurant in a renovated traditional red-tile building near Nishi Pier, barrier-free inside. Known for soft-bone soki soba, kuruma prawn fry and Agu pork curry.",
+   "about_ja": "西桟橋近く、伝統建築を改装した人気の食事処。店内はバリアフリー。軟骨ソーキそば、車海老フライ、アグー豚カレーが人気。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/202/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字竹富163-1（西桟橋通り）",
+   "phone": "0980-85-2388",
+   "web": "http://garden-asahi.okinawa/",
+   "hours": "11:00-15:00, 18:00-21:00; irregular closures"
+  },
+  {
+   "id": "sea-techniko-kohama",
+   "name": "Sea Techniko",
+   "name_ja": "シー・テクニコ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "3400-38 Kohama, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Kohama marine outfitter since 1981: snorkeling, trial diving, boat fishing, landings on the 'Phantom Island' sandbar, and private boat charters.",
+   "about_ja": "1981年創業の小浜島の海遊びの老舗。シュノーケリング、体験ダイビング、船釣り、幻の島上陸、貸切ボートに対応。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/306/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字小浜3400-38",
+   "phone": "090-6867-4071",
+   "web": "https://ishigaki-snorkel.info/tour_kohama.html"
+  },
+  {
+   "id": "mine-kohama",
+   "name": "Kohama Island Activity Shop mine",
+   "name_ja": "小浜島遊び専門店 mine",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1919 Kohama, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Small-group snorkel specialist with five courses and custom requests; the only shop on Kohama offering jet blade rides.",
+   "about_ja": "完全少人数制のシュノーケル専門店。5コースのほかリクエストにも対応。小浜島で唯一ジェットブレードが楽しめます。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/322/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町小浜1919",
+   "phone": "080-2090-2220",
+   "web": "http://mine-kohama.com/",
+   "hours": "8:00-22:00; irregular closures"
+  },
+  {
+   "id": "kohama-kotsu-bus-tour",
+   "name": "Kohama Kotsu island bus tour",
+   "name_ja": "コハマ交通",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "3209-1 Kohama, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Guided sightseeing bus around Kohama's scenic spots and filming sites of the NHK drama 'Churasan'. Office 3 min by car or 8 min walk from the port.",
+   "about_ja": "朝ドラ「ちゅらさん」のロケ地や小浜島の景勝地を、個性豊かなガイドが案内する観光バス。ツアーは港から出発。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/327/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字小浜3209-1",
+   "phone": "0980-85-3830",
+   "web": "http://www.kohama-k.com/",
+   "hours": "Tours leave from the port; ask for charter rates"
+  },
+  {
+   "id": "cross-river-iriomote",
+   "name": "Cross River (Iriomote tours)",
+   "name_ja": "クロスリバー",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "584-1 Uehara, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Canoe-and-trek tours to the basin of Pinaisara Falls plus snorkeling in calm seasons. Clubhouse near Uehara Port with separate men's and women's toilets, hot showers and changing rooms. Pickup for west-side stays; day trips from Ishigaki possible.",
+   "about_ja": "カヌーで川を進み、トレッキングでピナイサーラの滝壺へ。上原港すぐのクラブハウスに男女別トイレ・温水シャワー・更衣室完備。石垣島からの日帰り参加も可。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/361/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字上原584-1",
+   "phone": "0980-85-6564",
+   "web": "http://www.cross-river.net/"
+  },
+  {
+   "id": "umico-iriomote",
+   "name": "Iriomote Guide UMICO",
+   "name_ja": "西表島ガイドUMICO",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "10-173 Uehara, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Small-group sea kayak, mangrove kayak, trekking, snorkel, and sagaribana blossom and firefly tours to quiet spots; suits families with small children and older couples. Pickup from Uehara Port.",
+   "about_ja": "少人数制で人の少ない隠れたポイントを案内。シーカヤック、マングローブカヤック、トレッキング、サガリバナ・ホタルツアー。小さなお子様連れやご年配の方にも。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/367/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字上原10-173",
+   "phone": "0980-85-7383 / 090-2908-9132",
+   "web": "http://umico.info/"
+  },
+  {
+   "id": "mr-sakana-diving-iriomote",
+   "name": "Mr. Sakana Diving Service",
+   "name_ja": "ミスターサカナダイビングサービス",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "657 Uehara, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Slow, photo-focused diving from mangroves to open sea on a large non-smoking boat; the island's only certified enriched-air nitrox fill station. 5 min walk from Uehara Port, pickup available. Owner also runs the traditional-style inn Ruka (ruka-iriomote.com).",
+   "about_ja": "マングローブから外洋まで、じっくり生態観察するダイビング。大型船は終日禁煙。島内唯一のエンリッチドナイトロックス公認充填所。上原港から徒歩5分。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/374/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字上原657",
+   "phone": "0980-85-6472",
+   "web": "https://www.mr-sakana.com/top"
+  },
+  {
+   "id": "yubujima-subtropical-garden",
+   "name": "Yubu Island Subtropical Botanical Garden",
+   "name_ja": "亜熱帯植物楽園 由布島",
+   "category": "family",
+   "region": "okinawa",
+   "address": "689 Komi, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Cross the shallows from Iriomote by water-buffalo cart to a small island that is one big subtropical garden, with fruit orchard, small zoo, restaurant and shop. About 23 min by bus from Ohara Port to Mihara cart stop.",
+   "about_ja": "西表島から水牛車で浅瀬の海を渡る亜熱帯植物楽園。果樹園や動物園、食事処、お土産店も。大原港からバス約23分、美原の水牛車乗り場から約10分。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/634/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字古見689",
+   "phone": "0980-85-5470",
+   "web": "http://www.yubujima.com",
+   "hours": "9:30-16:00 (last entry 15:15)"
+  },
+  {
+   "id": "nakama-river-mangrove-cruise",
+   "name": "Nakama River Mangrove Cruise",
+   "name_ja": "仲間川マングローブクルーズ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "201 Haemi (Ohara), Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Guided boat up the Nakama River through mangroves, with two courses (Sakishima suou tree, or mayapushiki). Passes the protected Ubundoru Yaeyama palm grove. Canoe and jungle-trek tours by reservation.",
+   "about_ja": "ガイド付きクルーズ船で仲間川のマングローブへ。「サキシマスオウノキ見学コース」と「マヤプシキコース」の2コース。天然記念物ウブンドルのヤエヤマヤシ群落も。チケットは大原港すぐの「ショップじゅごん」で（予約不要）。",
+   "sources": [
+    {
+     "label": "Taketomi Town Tourism Association",
+     "url": "https://painusima.com/646/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町字南風見201（大原）",
+   "phone": "0980-85-5304",
+   "web": "http://www.iriomote.com/",
+   "hours": "Year-round; times change with the tide (see website). Tickets at Shop Jugon by Ohara Port, no reservation needed"
+  },
+  {
+   "id": "gushikami-history-folk-museum",
+   "name": "Yaese Town Gushikami History and Folk Museum",
+   "name_ja": "八重瀬町立具志頭歴史民俗資料館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "352 Gushikami, Yaese Town, Shimajiri District, Okinawa",
+   "about": "Town-run museum of local history and folk life in Gushikami, with a small reading room.",
+   "about_ja": "具志頭にある町立の歴史民俗資料館。地域の歴史や暮らしを紹介し、図書室も併設しています。",
+   "sources": [
+    {
+     "label": "Yaese Town: public facilities list",
+     "url": "https://www.town.yaese.lg.jp/docs/2014031300075/"
+    },
+    {
+     "label": "Yaese Town homepage (museum link)",
+     "url": "https://www.town.yaese.lg.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡八重瀬町字具志頭352番地",
+   "phone": "098-835-7500",
+   "web": "https://www.fureai-cloud.jp/yaese-museum"
+  },
+  {
+   "id": "yaese-town-library",
+   "name": "Yaese Town Library and Children's Learning Center",
+   "name_ja": "八重瀬町図書館・こども学習センター",
+   "category": "family",
+   "region": "okinawa",
+   "address": "515-1 Yagibaru, Yaese Town, Shimajiri District, Okinawa",
+   "about": "The town's public library, combined with a learning center for children.",
+   "about_ja": "町立図書館とこども学習センターを兼ねた施設です。",
+   "sources": [
+    {
+     "label": "Yaese Town: public facilities list",
+     "url": "https://www.town.yaese.lg.jp/docs/2014031300075/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡八重瀬町字屋宜原515番地1",
+   "phone": "098-998-1350"
+  },
+  {
+   "id": "minami-no-eki-yaese",
+   "name": "Minami no Eki Yaese",
+   "name_ja": "南の駅やえせ",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "659 Gushikami, Yaese Town, Shimajiri District, Okinawa",
+   "about": "Roadside station building in Gushikami that also houses the town hall's Gushikami branch office.",
+   "about_ja": "具志頭にある「南の駅やえせ」。町役場の具志頭出張所が入っています。",
+   "sources": [
+    {
+     "label": "Yaese Town: public facilities list",
+     "url": "https://www.town.yaese.lg.jp/docs/2014031300075/"
+    },
+    {
+     "label": "Yaese Town guide map page (footer)",
+     "url": "https://www.town.yaese.lg.jp/docs/2014030300076/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡八重瀬町字具志頭659番地",
+   "phone": "098-998-2101"
+  },
+  {
+   "id": "kin-chiku-park",
+   "name": "Kin District Park",
+   "name_ja": "金武地区公園",
+   "category": "family",
+   "region": "okinawa",
+   "address": "Kin Town, Kunigami District, Okinawa",
+   "about": "Town park with a playground and an open field for baseball and ground golf.",
+   "about_ja": "遊具わきの広場で野球やグラウンドゴルフが楽しめる町の公園。利用無料。",
+   "sources": [
+    {
+     "label": "Kin Town: parks",
+     "url": "https://www.town.kin.okinawa.jp/shisetsuosagasu/684.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡金武町",
+   "phone": "098-968-8996",
+   "web": "https://www.town.kin.okinawa.jp/shisetsuosagasu/684.html",
+   "hours": "8:30-22:00"
+  },
+  {
+   "id": "kin-sports-hiroba",
+   "name": "Kin Sports Plaza Park",
+   "name_ja": "スポーツ広場（金武町）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "Kin Town, Kunigami District, Okinawa",
+   "about": "Park opened March 2003 with play equipment such as a strike-out game and a climbing wall, plus a multipurpose field.",
+   "about_ja": "平成15年3月完成の公園。ストライクアウトやクライミングウォールなどの遊具と多目的広場があります。利用無料。",
+   "sources": [
+    {
+     "label": "Kin Town: parks",
+     "url": "https://www.town.kin.okinawa.jp/shisetsuosagasu/684.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡金武町",
+   "phone": "098-968-2443",
+   "web": "https://www.town.kin.okinawa.jp/shisetsuosagasu/684.html",
+   "hours": "8:00-22:00"
+  },
+  {
+   "id": "oranda-mori-ryokuchi-park",
+   "name": "Oranda-mori Green Park",
+   "name_ja": "オランダ森緑地公園",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Kin Town, Kunigami District, Okinawa",
+   "about": "Wooded park the town recommends for spring outings and bug-catching, with a back field for ground golf and gateball.",
+   "about_ja": "春の遠足や虫取りに最適な緑地公園。奥の広場ではグラウンドゴルフやゲートボールができます。利用無料。",
+   "sources": [
+    {
+     "label": "Kin Town: parks",
+     "url": "https://www.town.kin.okinawa.jp/shisetsuosagasu/684.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡金武町",
+   "phone": "098-968-2443",
+   "web": "https://www.town.kin.okinawa.jp/shisetsuosagasu/684.html",
+   "hours": "8:00-22:00"
   }
  ]
 }
