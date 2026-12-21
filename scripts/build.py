@@ -80,8 +80,8 @@ def generated():
 
 
 
-def events_html():
-    ev = json.loads((ROOT / 'data/events.json').read_text(encoding='utf-8'))['events']
+def events_html(fn='events.json'):
+    ev = json.loads((ROOT / 'data' / fn).read_text(encoding='utf-8'))['events']
     out = []
     for x in ev:
         src = ' · '.join(f'<a href="{e(s["url"])}">{e(s["label"])}</a>' for s in x['sources'])
@@ -124,7 +124,7 @@ def main():
         body = re.sub(r'^<!--.*?-->\n', '', t)
         # {{list:region:category}} expands to listing cards
         body = re.sub(r'\{\{list:(\w+):(\w+)\}\}', lambda m: listing([p for p in DATA['places'] if p['region'] == m.group(1) and (m.group(2) == 'all' or p['category'] == m.group(2))]), body)
-        body = body.replace('{{events}}', events_html())
+        body = body.replace('{{events}}', events_html()).replace('{{ohio_events}}', events_html('ohio_events.json'))
         pages[f.name] = (title, body)
     pages.update(generated())
     pages['map.html'] = ('Map', map_page())
