@@ -8627,6 +8627,18 @@
     {
      "label": "Coordinates: GSI (国土地理院) address search: 沖縄県沖縄市胡屋五丁目７番",
      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E8%83%A1%E5%B1%8B5-7-1"
+    },
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE)",
+     "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-246"
+    },
+    {
+     "label": "Official site",
+     "url": "https://www.okzm.jp/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Koza",
+     "url": "https://visitokinawajapan.com/destinations/okinawa-main-island/central-okinawa-main-island/koza/"
     }
    ],
    "checked": "2026-12-21",
@@ -13240,6 +13252,28 @@
    "address_ja": "〒904-0302 沖縄県中頭郡読谷村喜名2346-11（読谷村地域振興センター1階）",
    "phone": "098-958-6494",
    "web": "https://www.yomitan-kankou.jp/eng/"
+  },
+  {
+   "id": "yume-plaza-okinawa-tourism-center",
+   "name": "Okinawa City Tourist Information and Yume Plaza Okinawa (local products shop)",
+   "name_ja": "沖縄市観光物産振興協会・沖縄観光物産センター 夢プラザおきなわ",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "Koza Music Town 106, 1-1-1 Uechi, Okinawa City, Okinawa 904-0031",
+   "about": "The city's official tourist information desk, with a shop selling Okinawa City and Okinawa products. Good first stop in Koza.",
+   "about_ja": "沖縄市の公式観光案内所。沖縄市をはじめ県内の物産を販売するショップ「夢プラザおきなわ」を併設しています。",
+   "sources": [
+    {
+     "label": "Okinawa City Tourism and Products Promotion Association (official)",
+     "url": "https://www.koza.ne.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0031 沖縄県沖縄市上地1-1-1 コザミュージックタウン106",
+   "phone": "098-989-5566",
+   "web": "https://www.koza.ne.jp/",
+   "hours": "Mon-Fri 8:30-19:00; Sat, Sun and holidays 10:00-18:00",
+   "fax": "098-989-5567"
   }
  ]
 }
