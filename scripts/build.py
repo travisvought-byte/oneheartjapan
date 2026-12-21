@@ -5,10 +5,11 @@ DATA = json.loads((ROOT / 'data/places.json').read_text(encoding='utf-8'))
 GC = '<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
 NAV = [('ohio.html', 'Ohio &amp; Japan', 'オハイオと日本'), ('okinawa.html', 'Okinawa', '沖縄'), ('military.html', 'Military families', '米軍関係者'),
        ('isshinryu.html', 'Isshin-ryū', '一心流'), ('directory.html', 'Directory', 'ディレクトリ'),
-       ('know.html', 'Know before you go', '渡航前に')]
+       ('getting-there.html', 'Getting there', '渡航'), ('know.html', 'Know before you go', '渡航前に')]
 CAT = {'community': ('🤝', 'Community groups', '交流団体'), 'school': ('🏫', 'Schools and language', '学校・日本語'),
        'visit': ('📍', 'Places to visit', '見どころ'), 'government': ('🏛️', 'Government offices', '公的機関'),
        'garden': ('🌸', 'Japanese gardens', '日本庭園'), 'history': ('🕊️', 'History and peace memorials', '歴史・平和祈念'),
+       'travel': ('✈️', 'Getting there', '渡航・旅行会社'),
        'isshinryu': ('🥋', 'Isshin-ryū and karate', '一心流・空手')}
 REGION = {'ohio': ('Ohio, the Heart of America', 'オハイオ州（アメリカのハート）'), 'usa': ('Across the United States', '全米'), 'okinawa': ('Okinawa', '沖縄')}
 e = html.escape

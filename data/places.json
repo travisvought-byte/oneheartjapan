@@ -846,6 +846,113 @@
     }
    ],
    "checked": "2026-12-21"
+  },
+  {
+   "id": "his-la",
+   "name": "H.I.S. International Tours (Los Angeles)",
+   "name_ja": "エイチ・アイ・エス ロサンゼルス",
+   "category": "travel",
+   "region": "usa",
+   "address": "2130 Sawtelle Boulevard, Suite 201, Los Angeles, CA 90025",
+   "phone": "866-447-1872",
+   "fax": "310-575-4544",
+   "web": "https://www.his-usa.com/",
+   "about": "U.S. office of H.I.S., the Tokyo-based agency known for low-cost travel. Sells discount fares to Japan used by Japanese travelers in the U.S.",
+   "about_ja": "格安旅行で知られるH.I.S.の米国オフィス。日本行き格安航空券。",
+   "sources": [
+    {
+     "label": "Japan National Tourism Organization USA: tour companies",
+     "url": "https://www.japan.travel/en/us/tour-companies/"
+    },
+    {
+     "label": "Wikipedia: H.I.S.",
+     "url": "https://en.wikipedia.org/wiki/H.I.S._(travel_agency)"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "his-ny",
+   "name": "H.I.S. International Tours (New York)",
+   "name_ja": "エイチ・アイ・エス ニューヨーク",
+   "category": "travel",
+   "region": "usa",
+   "address": "535 Fifth Avenue, 14th Floor, New York, NY 10017",
+   "phone": "866-447-1872",
+   "fax": "212-478-7023",
+   "email": "withyou@his-usa.com",
+   "web": "https://www.his-usa.com/",
+   "about": "New York office of H.I.S. International Tours.",
+   "about_ja": "H.I.S.ニューヨーク支店。",
+   "sources": [
+    {
+     "label": "Japan National Tourism Organization USA: tour companies",
+     "url": "https://www.japan.travel/en/us/tour-companies/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "iace-torrance",
+   "name": "IACE Travel (Torrance)",
+   "name_ja": "IACEトラベル トーランス",
+   "category": "travel",
+   "region": "usa",
+   "address": "3655 Torrance Boulevard, Suite 100, Torrance, CA 90503",
+   "phone": "310-533-6450",
+   "fax": "310-323-5551",
+   "email": "info@iace-asia.com",
+   "web": "https://www.iace-asia.com/",
+   "about": "Japanese travel agency serving the Japanese community in Southern California; an authorized Japan Rail Pass agent for Nippon Travel Agency.",
+   "about_ja": "南カリフォルニアの日系旅行会社。",
+   "sources": [
+    {
+     "label": "Japan National Tourism Organization USA: tour companies",
+     "url": "https://www.japan.travel/en/us/tour-companies/"
+    },
+    {
+     "label": "Japan Rail Pass: North America agents",
+     "url": "https://japanrailpass.net/en/area/04.html"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "iace-ny",
+   "name": "IACE Travel USA (New York)",
+   "name_ja": "IACEトラベル ニューヨーク",
+   "category": "travel",
+   "region": "usa",
+   "address": "142 West 57th Street, Floor 11, New York, NY 10019",
+   "phone": "212-972-3200",
+   "web": "https://www.iace-usa.com/",
+   "about": "New York office of IACE Travel; authorized Japan Rail Pass agent for Nippon Travel Agency.",
+   "about_ja": "IACEトラベル ニューヨーク支店。",
+   "sources": [
+    {
+     "label": "Japan Rail Pass: North America agents",
+     "url": "https://japanrailpass.net/en/area/04.html"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "kadena-amc",
+   "name": "Kadena AB AMC Passenger Terminal (733rd Air Mobility Squadron)",
+   "name_ja": "嘉手納基地 AMC旅客ターミナル",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "Bldg. 3409, Schreiber Avenue, Kadena AB, Japan 96368",
+   "web": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Kadena-AB-Passenger-Terminal",
+   "about": "Okinawa's military passenger terminal for the Patriot Express and Space-A flights. Space-A travelers arriving here must keep their boarding pass to clear Japanese immigration. Base access requires eligibility.",
+   "about_ja": "沖縄の米軍旅客ターミナル（パトリオット・エクスプレス、スペースA）。",
+   "sources": [
+    {
+     "label": "Air Mobility Command: Kadena AB terminal",
+     "url": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Kadena-AB-Passenger-Terminal"
+    }
+   ],
+   "checked": "2026-12-21"
   }
  ]
 }
