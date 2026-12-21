@@ -4993,6 +4993,1355 @@
    "address_ja": "沖縄県那覇市 国際通り（牧志周辺）",
    "web": "https://naha-kokusaidori.okinawa/",
    "hours": "Varies by shop"
+  },
+  {
+   "id": "us-jas-indiana",
+   "name": "Japan-America Society of Indiana, Inc.",
+   "name_ja": "Japan-America Society of Indiana, Inc.",
+   "category": "community",
+   "region": "usa",
+   "address": "39 West Jackson Place, Suite 100, Indianapolis, IN 46225",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Indiana.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Indianaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(317) 635-0123",
+   "email": "jasi@japanindiana.org",
+   "web": "https://japanindiana.org",
+   "serves": "Indiana"
+  },
+  {
+   "id": "us-jas-washington-dc",
+   "name": "Japan-America Society of Washington DC",
+   "name_ja": "Japan-America Society of Washington DC",
+   "category": "community",
+   "region": "usa",
+   "address": "1819 L Street NW, Suite 800, Washington, DC 20036",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Washington DC area.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Washington DC areaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(202) 833-2210",
+   "email": "info@jaswdc.org",
+   "web": "https://www.jaswdc.org/",
+   "serves": "Washington DC area"
+  },
+  {
+   "id": "us-japan-society-boston",
+   "name": "The Japan Society of Boston",
+   "name_ja": "The Japan Society of Boston",
+   "category": "community",
+   "region": "usa",
+   "address": "50 Milk Street, 16F, Boston, MA 02109",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Greater Boston / Massachusetts.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Greater Boston / Massachusettsを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(617) 514-7345",
+   "email": "info@japansocietyboston.org",
+   "web": "https://japansocietyboston.org",
+   "serves": "Greater Boston / Massachusetts"
+  },
+  {
+   "id": "us-japan-society-new-york",
+   "name": "Japan Society, Inc. (New York)",
+   "name_ja": "Japan Society, Inc. (New York)",
+   "category": "community",
+   "region": "usa",
+   "address": "333 East 47th Street, New York, NY 10017",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for New York City and region.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。New York City and regionを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(212) 832-1155",
+   "email": "lbermudez@japansociety.org",
+   "web": "https://japansociety.org/",
+   "serves": "New York City and region"
+  },
+  {
+   "id": "us-japan-culture-center-wny",
+   "name": "Japan Culture Center of Western NY",
+   "name_ja": "Japan Culture Center of Western NY",
+   "category": "community",
+   "region": "usa",
+   "address": "PO Box 1789, Buffalo, NY 14226",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Western New York. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Western New Yorkを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "email": "events@japanwny.org",
+   "web": "https://japanwny.org/",
+   "serves": "Western New York"
+  },
+  {
+   "id": "us-jas-central-ohio",
+   "name": "Japan-America Society of Central Ohio",
+   "name_ja": "Japan-America Society of Central Ohio",
+   "category": "community",
+   "region": "usa",
+   "address": "565 Metro Place South, Suite 300, Dublin, OH 43017-5382",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Central Ohio.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Central Ohioを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(614) 300-3054",
+   "email": "info@jascentralohio.org",
+   "web": "https://jascentralohio.org",
+   "serves": "Central Ohio"
+  },
+  {
+   "id": "us-jas-greater-cincinnati",
+   "name": "Japan America Society of Greater Cincinnati",
+   "name_ja": "Japan America Society of Greater Cincinnati",
+   "category": "community",
+   "region": "usa",
+   "address": "Cincinnati, OH (no street address listed by NAJAS)",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Greater Cincinnati, Ohio.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Greater Cincinnati, Ohioを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "email": "info@jasgc.org",
+   "web": "https://jasgc.org/",
+   "serves": "Greater Cincinnati, Ohio"
+  },
+  {
+   "id": "us-jas-pennsylvania",
+   "name": "The Japan-America Society of Pennsylvania",
+   "name_ja": "The Japan-America Society of Pennsylvania",
+   "category": "community",
+   "region": "usa",
+   "address": "580 S. Aiken Ave, Ste 500, Pittsburgh, PA 15232",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Western Pennsylvania / Pittsburgh.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Western Pennsylvania / Pittsburghを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(412) 856-8608",
+   "email": "jasp@japansocietypa.org",
+   "web": "https://japansocietypa.org",
+   "serves": "Western Pennsylvania / Pittsburgh"
+  },
+  {
+   "id": "us-jas-greater-philadelphia",
+   "name": "Japan America Society of Greater Philadelphia",
+   "name_ja": "Japan America Society of Greater Philadelphia",
+   "category": "community",
+   "region": "usa",
+   "address": "5070 Parkside Avenue, Suite 1404, Philadelphia, PA 19131",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Greater Philadelphia.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Greater Philadelphiaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(267) 237-3550",
+   "email": "info@japanphilly.org",
+   "web": "https://japanphilly.org",
+   "serves": "Greater Philadelphia"
+  },
+  {
+   "id": "ca-japan-society-toronto",
+   "name": "The Japan Society (Canada)",
+   "name_ja": "The Japan Society (Canada)",
+   "category": "community",
+   "region": "usa",
+   "address": "157 Adelaide Street West, Suite 604, Toronto, Ontario M5H 4E7, Canada",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Canada (Toronto); NAJAS member.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Canada (Toronto); NAJAS memberを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(416) 366-4196",
+   "email": "admin@japansocietycanada.com",
+   "web": "https://www.japansocietycanada.com/",
+   "serves": "Canada (Toronto); NAJAS member"
+  },
+  {
+   "id": "us-jas-michigan-sw-ontario",
+   "name": "Japan America Society of Michigan and Southwestern Ontario",
+   "name_ja": "Japan America Society of Michigan and Southwestern Ontario",
+   "category": "community",
+   "region": "usa",
+   "address": "777 Woodward Avenue, Suite 800, Detroit, MI 48226",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Michigan and Southwestern Ontario.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Michigan and Southwestern Ontarioを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(313) 596-0484",
+   "email": "jas@detroitchamber.com",
+   "web": "https://us-japan-canada.org",
+   "serves": "Michigan and Southwestern Ontario"
+  },
+  {
+   "id": "us-jas-southern-new-england",
+   "name": "Japan-America Society of Southern New England",
+   "name_ja": "Japan-America Society of Southern New England",
+   "category": "community",
+   "region": "usa",
+   "address": "95 Chase Rd #112, Portsmouth, RI 02871",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Southern New England (Rhode Island area).",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Southern New England (Rhode Island area)を対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "email": "info@jasne-janafa.org",
+   "web": "https://www.jasne-janafa.org/",
+   "serves": "Southern New England (Rhode Island area)"
+  },
+  {
+   "id": "us-jas-alabama",
+   "name": "The Japan-America Society of Alabama",
+   "name_ja": "The Japan-America Society of Alabama",
+   "category": "community",
+   "region": "usa",
+   "address": "P.O. Box 43114, Vestavia, AL 35243",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Alabama. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Alabamaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(205) 703-0960",
+   "email": "executivedirector@jasaweb.org",
+   "web": "https://japanalabama.com",
+   "serves": "Alabama"
+  },
+  {
+   "id": "us-jas-northwest-florida",
+   "name": "Japan-America Society of Northwest Florida",
+   "name_ja": "Japan-America Society of Northwest Florida",
+   "category": "community",
+   "region": "usa",
+   "address": "P.O. Box 933, Gulf Breeze, FL 32562",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Northwest Florida. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Northwest Floridaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(850) 602-7049",
+   "email": "info@jasnwfl.org",
+   "web": "https://jasnwfl.org",
+   "serves": "Northwest Florida"
+  },
+  {
+   "id": "us-jas-georgia",
+   "name": "The Japan-America Society of Georgia",
+   "name_ja": "The Japan-America Society of Georgia",
+   "category": "community",
+   "region": "usa",
+   "address": "1900 Century Place NE, Suite 112, Atlanta, GA 30345",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Georgia.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Georgiaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(404) 842-1400",
+   "email": "admin@jasgeorgia.org",
+   "web": "https://jasgeorgia.org",
+   "serves": "Georgia"
+  },
+  {
+   "id": "us-jas-mississippi",
+   "name": "The Japan-America Society of Mississippi",
+   "name_ja": "The Japan-America Society of Mississippi",
+   "category": "community",
+   "region": "usa",
+   "address": "(no address listed by NAJAS)",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Mississippi.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Mississippiを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "email": "jasmis.partnership@gmail.com",
+   "web": "https://www.jasmis-us.com/",
+   "serves": "Mississippi"
+  },
+  {
+   "id": "us-jas-kentucky",
+   "name": "Japan/America Society of Kentucky",
+   "name_ja": "Japan/America Society of Kentucky",
+   "category": "community",
+   "region": "usa",
+   "address": "464 Chenault Rd, Frankfort, KY 40601",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Kentucky.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Kentuckyを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(502) 695-4300",
+   "email": "programs@jask.org",
+   "web": "https://jask.org/",
+   "serves": "Kentucky"
+  },
+  {
+   "id": "us-jas-tennessee",
+   "name": "Japan-America Society of Tennessee, Inc.",
+   "name_ja": "Japan-America Society of Tennessee, Inc.",
+   "category": "community",
+   "region": "usa",
+   "address": "PO Box 330003, Nashville, TN 37203",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Tennessee. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Tennesseeを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(615) 663-6060",
+   "email": "jastninfo@jastn.org",
+   "web": "https://jastn.org",
+   "serves": "Tennessee"
+  },
+  {
+   "id": "us-jas-north-carolina",
+   "name": "Japan-America Society of North Carolina",
+   "name_ja": "Japan-America Society of North Carolina",
+   "category": "community",
+   "region": "usa",
+   "address": "4141 Parklake Ave, Suite 200, Raleigh, NC 27612",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for North Carolina.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。North Carolinaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(919) 278-7857",
+   "email": "Info@jasnc.org",
+   "web": "https://jasnc.org",
+   "serves": "North Carolina"
+  },
+  {
+   "id": "us-jas-miami-south-florida",
+   "name": "Japan-America Society of Miami/South Florida",
+   "name_ja": "Japan-America Society of Miami/South Florida",
+   "category": "community",
+   "region": "usa",
+   "address": "2525 Ponce De Leon, #825, Coral Gables, FL 33134",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Miami and South Florida.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Miami and South Floridaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(786) 505-0720",
+   "email": "info@jasmsfl.org",
+   "web": "https://jasmsfl.org/",
+   "serves": "Miami and South Florida"
+  },
+  {
+   "id": "us-jas-chicago",
+   "name": "The Japan America Society of Chicago",
+   "name_ja": "The Japan America Society of Chicago",
+   "category": "community",
+   "region": "usa",
+   "address": "500 W. Madison Street, Suite 1000, Chicago, IL 60661",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Chicago / Illinois.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Chicago / Illinoisを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(312) 263-3049 ext. 25",
+   "email": "kono@jaschicago.org",
+   "web": "https://jaschicago.org",
+   "serves": "Chicago / Illinois"
+  },
+  {
+   "id": "us-jas-wisconsin",
+   "name": "Japan America Society of Wisconsin",
+   "name_ja": "Japan America Society of Wisconsin",
+   "category": "community",
+   "region": "usa",
+   "address": "1422 Drake Street, Madison, WI 53711",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Wisconsin.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Wisconsinを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(608) 901-8999",
+   "email": "info@jaswi.org",
+   "web": "https://jaswi.org/",
+   "serves": "Wisconsin"
+  },
+  {
+   "id": "us-japan-society-new-orleans",
+   "name": "Japan Society of New Orleans",
+   "name_ja": "Japan Society of New Orleans",
+   "category": "community",
+   "region": "usa",
+   "address": "2919 Ridgeway Dr, Metairie, LA 70002",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for New Orleans / Louisiana.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。New Orleans / Louisianaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(504) 408-0963",
+   "email": "japansocietynola@gmail.com",
+   "web": "https://japansocietyofneworleans.org",
+   "serves": "New Orleans / Louisiana"
+  },
+  {
+   "id": "us-jas-minnesota",
+   "name": "Japan America Society of Minnesota",
+   "name_ja": "Japan America Society of Minnesota",
+   "category": "community",
+   "region": "usa",
+   "address": "P.O. Box 26639, Minneapolis, MN 55426",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Minnesota. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Minnesotaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "email": "jasm@mn-japan.org",
+   "web": "https://mn-japan.org",
+   "serves": "Minnesota"
+  },
+  {
+   "id": "us-jas-st-louis",
+   "name": "Japan America Society of St. Louis",
+   "name_ja": "Japan America Society of St. Louis",
+   "category": "community",
+   "region": "usa",
+   "address": "1 University Blvd., 554 Clark Hall, St Louis, MO 63121-4400",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for St. Louis / Missouri.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。St. Louis / Missouriを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(314) 516-5754",
+   "email": "cmeyer@jasstl.org",
+   "web": "https://jasstl.org",
+   "serves": "St. Louis / Missouri"
+  },
+  {
+   "id": "us-heart-of-america-jas",
+   "name": "Heart of America Japan-America Society",
+   "name_ja": "Heart of America Japan-America Society",
+   "category": "community",
+   "region": "usa",
+   "address": "P.O. Box 22487, Kansas City, MO 64113",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Kansas City region. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Kansas City regionを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(816) 914-2920",
+   "email": "hoa.japanamericasociety@gmail.com",
+   "web": "https://kcjas.org",
+   "serves": "Kansas City region"
+  },
+  {
+   "id": "us-jas-houston",
+   "name": "Japan America Society of Houston",
+   "name_ja": "Japan America Society of Houston",
+   "category": "community",
+   "region": "usa",
+   "address": "2990 Richmond Ave., Suite 670, Houston, TX 77098",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Houston / Texas.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Houston / Texasを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(713) 963-0121",
+   "email": "pybrown@jas-hou.org",
+   "web": "https://jas-hou.org",
+   "serves": "Houston / Texas"
+  },
+  {
+   "id": "us-jas-dallas-fort-worth",
+   "name": "Japan America Society Dallas/Fort Worth",
+   "name_ja": "Japan America Society Dallas/Fort Worth",
+   "category": "community",
+   "region": "usa",
+   "address": "500 N. Central Expressway, Suite 201, Plano, TX 75074",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Dallas-Fort Worth.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Dallas-Fort Worthを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(469) 573-6880",
+   "email": "info@jasdfw.org",
+   "web": "https://www.jasdfw.org/",
+   "serves": "Dallas-Fort Worth"
+  },
+  {
+   "id": "us-jas-greater-austin",
+   "name": "Japan-America Society of Greater Austin",
+   "name_ja": "Japan-America Society of Greater Austin",
+   "category": "community",
+   "region": "usa",
+   "address": "PO Box 9276, Austin, TX 78766",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Greater Austin. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Greater Austinを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(512) 500-5854",
+   "email": "info@jasgaaustin.org",
+   "web": "https://www.jasgaaustin.org/",
+   "serves": "Greater Austin"
+  },
+  {
+   "id": "us-jas-san-antonio",
+   "name": "Japan-America Society of San Antonio",
+   "name_ja": "Japan-America Society of San Antonio",
+   "category": "community",
+   "region": "usa",
+   "address": "P.O. Box 460444, San Antonio, TX 78246",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for San Antonio. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。San Antonioを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(210) 414-1357",
+   "email": "yuko.kawabe@jas-sa.org",
+   "web": "https://jas-sa.org",
+   "serves": "San Antonio"
+  },
+  {
+   "id": "us-jas-iowa",
+   "name": "Japan America Society of Iowa",
+   "name_ja": "Japan America Society of Iowa",
+   "category": "community",
+   "region": "usa",
+   "address": "4801 Franklin Ave., Des Moines, IA 50310",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Iowa.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Iowaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(515) 360-4345",
+   "email": "info@japaniowa.org",
+   "web": "https://www.japan-iowa.org/",
+   "serves": "Iowa"
+  },
+  {
+   "id": "us-japanese-culture-club-arizona",
+   "name": "Japanese Culture Club of Arizona",
+   "name_ja": "Japanese Culture Club of Arizona",
+   "category": "community",
+   "region": "usa",
+   "address": "10051 E Dynamite Blvd., Suite G105, Scottsdale, AZ 85262",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Arizona.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Arizonaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(480) 768-7570",
+   "email": "harumimaejima@mac.com",
+   "web": "https://japanesecultureclubofaz.org/",
+   "serves": "Arizona"
+  },
+  {
+   "id": "us-jas-southern-california",
+   "name": "Japan America Society of Southern California",
+   "name_ja": "Japan America Society of Southern California",
+   "category": "community",
+   "region": "usa",
+   "address": "1411 West 190th Street, Suite 360, Gardena, CA 90248",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Southern California.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Southern Californiaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(310) 965-9050",
+   "email": "info@jas-socal.org",
+   "web": "https://jas-socal.org",
+   "serves": "Southern California"
+  },
+  {
+   "id": "us-japan-society-northern-california",
+   "name": "Japan Society of Northern California",
+   "name_ja": "Japan Society of Northern California",
+   "category": "community",
+   "region": "usa",
+   "address": "945 Market Street, Ste 501, San Francisco, CA 94103",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Northern California.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Northern Californiaを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(415) 986-4383",
+   "email": "jsnc@usajapan.org",
+   "web": "https://usajapan.org",
+   "serves": "Northern California"
+  },
+  {
+   "id": "us-jas-oregon",
+   "name": "Japan-America Society of Oregon",
+   "name_ja": "Japan-America Society of Oregon",
+   "category": "community",
+   "region": "usa",
+   "address": "900 SW Fifth Avenue, Suite 1810, Portland, OR 97204",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Oregon.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Oregonを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(503) 552-8811",
+   "email": "info@jaso.org",
+   "web": "https://jaso.org",
+   "serves": "Oregon"
+  },
+  {
+   "id": "us-jas-hawaii",
+   "name": "Japan-America Society of Hawaii",
+   "name_ja": "Japan-America Society of Hawaii",
+   "category": "community",
+   "region": "usa",
+   "address": "1600 Kapiolani Blvd Ste 204, Honolulu, HI 96814",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Hawaii.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Hawaiiを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(808) 524-4450 (fax 808-524-4451)",
+   "email": "admindir@jashawaii.org",
+   "web": "https://www.jashawaii.org",
+   "serves": "Hawaii"
+  },
+  {
+   "id": "us-jas-state-of-washington",
+   "name": "Japan-America Society of the State of Washington",
+   "name_ja": "Japan-America Society of the State of Washington",
+   "category": "community",
+   "region": "usa",
+   "address": "3010 77th Avenue SE, Suite 102, Mercer Island, WA 98040",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Washington State.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Washington Stateを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(206) 374-0180",
+   "email": "jassw@jassw.org",
+   "web": "https://jassw.org",
+   "serves": "Washington State"
+  },
+  {
+   "id": "us-jas-colorado",
+   "name": "Japan America Society of Colorado",
+   "name_ja": "Japan America Society of Colorado",
+   "category": "community",
+   "region": "usa",
+   "address": "1373 Grant Street, #103, Denver, CO 80203",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Colorado.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Coloradoを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(303) 592-5364",
+   "email": "info@jascolorado.org",
+   "web": "https://jascolorado.org",
+   "serves": "Colorado"
+  },
+  {
+   "id": "us-jas-southern-colorado",
+   "name": "Japan-America Society of Southern Colorado",
+   "name_ja": "Japan-America Society of Southern Colorado",
+   "category": "community",
+   "region": "usa",
+   "address": "PO Box 1294, Colorado Springs, CO 80901",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for Southern Colorado. (P.O. box mailing address, not a walk-in office)",
+   "about_ja": "NAJAS加盟の非営利の日米協会。Southern Coloradoを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。（住所は私書箱）",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(719) 323-9550",
+   "email": "wayne@japanamerica.org",
+   "web": "https://japanamerica.org",
+   "serves": "Southern Colorado"
+  },
+  {
+   "id": "us-jas-san-diego",
+   "name": "Japan America Society of San Diego",
+   "name_ja": "Japan America Society of San Diego",
+   "category": "community",
+   "region": "usa",
+   "address": "(no address listed by NAJAS)",
+   "about": "Nonprofit Japan-America society and NAJAS member: Japan-related cultural, business and educational programs, events and networking for San Diego.",
+   "about_ja": "NAJAS加盟の非営利の日米協会。San Diegoを対象に、日本に関する文化・ビジネス・教育プログラム、イベント、交流を行う。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "email": "info@jassd.org",
+   "web": "https://www.jassd.org/",
+   "serves": "San Diego"
+  },
+  {
+   "id": "us-najas-national",
+   "name": "National Association of Japan-America Societies (NAJAS)",
+   "name_ja": "全米日米協会連合会",
+   "category": "community",
+   "region": "usa",
+   "address": "1819 L Street NW, Suite 200, Washington, DC 20036",
+   "about": "Umbrella group for Japan-America societies across North America; runs national programs such as the Japan US Military Program (JUMP), High School Diplomats and the Japan-America Grassroots Summit.",
+   "about_ja": "北米各地の日米協会の全国連合組織。日米軍人交流プログラム（JUMP）、高校生外交官、日米草の根交流サミットなどを実施。",
+   "sources": [
+    {
+     "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
+     "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    }
+   ],
+   "checked": "2026-12-21",
+   "email": "contact@us-japan.org",
+   "web": "https://www.us-japan.org/",
+   "serves": "Nationwide umbrella for U.S. Japan-America societies"
+  },
+  {
+   "id": "us-cgj-boston",
+   "name": "Consulate-General of Japan in Boston",
+   "name_ja": "在ボストン日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "100 High Street, 6th Floor, Boston, MA 02110",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Maine, Massachusetts, New Hampshire, Rhode Island, Vermont, Connecticut (except Fairfield County).",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Maine, Massachusetts, New Hampshire, Rhode Island, Vermont, Connecticut (except Fairfield County)。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "617-973-9772 to 9774",
+   "email": "infocul@bz.mofa.go.jp",
+   "web": "https://www.boston.us.emb-japan.go.jp/",
+   "serves": "Maine, Massachusetts, New Hampshire, Rhode Island, Vermont, Connecticut (except Fairfield County)"
+  },
+  {
+   "id": "us-cgj-new-york",
+   "name": "Consulate-General of Japan in New York",
+   "name_ja": "在ニューヨーク日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "299 Park Avenue, 18th Floor, New York, NY 10171",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving New York, New Jersey, Pennsylvania, Delaware, West Virginia, Connecticut (Fairfield County), Puerto Rico, U.S. Virgin Islands.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：New York, New Jersey, Pennsylvania, Delaware, West Virginia, Connecticut (Fairfield County), Puerto Rico, U.S. Virgin Islands。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "212-371-8222",
+   "email": "inquiry@ny.mofa.go.jp (culture); visainfo@ny.mofa.go.jp (visa)",
+   "web": "https://www.ny.us.emb-japan.go.jp/",
+   "serves": "New York, New Jersey, Pennsylvania, Delaware, West Virginia, Connecticut (Fairfield County), Puerto Rico, U.S. Virgin Islands"
+  },
+  {
+   "id": "us-embassy-of-japan",
+   "name": "Embassy of Japan in the United States",
+   "name_ja": "在アメリカ合衆国日本国大使館",
+   "category": "government",
+   "region": "usa",
+   "address": "2520 Massachusetts Avenue NW, Washington, DC 20008",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving District of Columbia, Maryland, Virginia (consular); national.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：District of Columbia, Maryland, Virginia (consular); national。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "202-238-6700 (main); 202-238-6800 (visa)",
+   "web": "https://www.us.emb-japan.go.jp/",
+   "serves": "District of Columbia, Maryland, Virginia (consular); national"
+  },
+  {
+   "id": "us-cgj-nashville",
+   "name": "Consulate-General of Japan in Nashville",
+   "name_ja": "在ナッシュビル日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "1801 West End Avenue, Suite 900, Nashville, TN 37203",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Arkansas, Kentucky, Louisiana, Mississippi, Tennessee.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Arkansas, Kentucky, Louisiana, Mississippi, Tennessee。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "615-340-4300",
+   "email": "info@nv.mofa.go.jp (culture); con3@nv.mofa.go.jp (visa)",
+   "web": "https://www.nashville.us.emb-japan.go.jp/",
+   "serves": "Arkansas, Kentucky, Louisiana, Mississippi, Tennessee"
+  },
+  {
+   "id": "us-cgj-atlanta",
+   "name": "Consulate-General of Japan in Atlanta",
+   "name_ja": "在アトランタ日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "3438 Peachtree Road, Suite 850, Atlanta, GA 30326",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Alabama, Georgia, North Carolina, South Carolina.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Alabama, Georgia, North Carolina, South Carolina。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "404-240-4300",
+   "email": "info@aa.mofa.go.jp (culture); visa-atl@aa.mofa.go.jp (visa)",
+   "web": "https://www.atlanta.us.emb-japan.go.jp/",
+   "serves": "Alabama, Georgia, North Carolina, South Carolina"
+  },
+  {
+   "id": "us-cgj-miami",
+   "name": "Consulate-General of Japan in Miami",
+   "name_ja": "在マイアミ日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "Brickell City Tower, Suite 3200, 80 SW 8th Street, Miami, FL 33130",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Florida.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Florida。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "305-530-9090",
+   "email": "culture@mi.mofa.go.jp (culture); consular1@mi.mofa.go.jp (visa)",
+   "web": "https://www.miami.us.emb-japan.go.jp/",
+   "serves": "Florida"
+  },
+  {
+   "id": "us-cgj-houston",
+   "name": "Consulate-General of Japan in Houston",
+   "name_ja": "在ヒューストン日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "2 Houston Center, Suite 3000, 909 Fannin Street, Houston, TX 77010",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Texas, Oklahoma.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Texas, Oklahoma。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "713-652-2977",
+   "email": "info@ho.mofa.go.jp (culture); jvisa@ho.mofa.go.jp (visa)",
+   "web": "https://www.houston.us.emb-japan.go.jp/",
+   "serves": "Texas, Oklahoma"
+  },
+  {
+   "id": "us-cgj-detroit",
+   "name": "Consulate-General of Japan in Detroit",
+   "name_ja": "在デトロイト日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "1000 Woodward Avenue, Suite 620, Detroit, MI 48226 (moved here March 23, 2026; old address 400 Renaissance Center Suite 1600)",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Michigan, Ohio.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Michigan, Ohio。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    },
+    {
+     "label": "Consulate-General of Japan in Detroit: relocation notice",
+     "url": "https://www.detroit.us.emb-japan.go.jp/itpr_ja/11_000001_00567.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "313-567-0120",
+   "email": "pr@dt.mofa.go.jp",
+   "web": "https://www.detroit.us.emb-japan.go.jp/",
+   "serves": "Michigan, Ohio"
+  },
+  {
+   "id": "us-cgj-chicago",
+   "name": "Consulate-General of Japan in Chicago",
+   "name_ja": "在シカゴ日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "Olympia Centre, Suite 1100, 737 North Michigan Avenue, Chicago, IL 60611",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Illinois, Indiana, Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota, South Dakota, Wisconsin.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Illinois, Indiana, Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota, South Dakota, Wisconsin。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "312-280-0400",
+   "email": "ryoji1@cg.mofa.go.jp (visa); Japan Information Center: jic@cg.mofa.go.jp, 312-280-0430, Suite 1000",
+   "web": "https://www.chicago.us.emb-japan.go.jp/",
+   "serves": "Illinois, Indiana, Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota, South Dakota, Wisconsin"
+  },
+  {
+   "id": "us-cgj-denver",
+   "name": "Consulate-General of Japan in Denver",
+   "name_ja": "在デンバー日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "1225 17th Street, Suite 3000, Denver, CO 80202-5505",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Colorado, New Mexico, Utah, Wyoming.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Colorado, New Mexico, Utah, Wyoming。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "303-534-1151",
+   "email": "cgjd-pr@de.mofa.go.jp (culture); cgjd-consular@de.mofa.go.jp (visa)",
+   "web": "https://www.denver.us.emb-japan.go.jp/",
+   "serves": "Colorado, New Mexico, Utah, Wyoming"
+  },
+  {
+   "id": "us-cgj-seattle",
+   "name": "Consulate-General of Japan in Seattle",
+   "name_ja": "在シアトル日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "701 Pike Street, Suite 1000, Seattle, WA 98101",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Washington, Montana, Northern Idaho.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Washington, Montana, Northern Idaho。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "206-682-9107 to 9110",
+   "email": "culture@se.mofa.go.jp (culture); visa@se.mofa.go.jp (visa)",
+   "web": "https://www.seattle.us.emb-japan.go.jp/",
+   "serves": "Washington, Montana, Northern Idaho"
+  },
+  {
+   "id": "us-cjo-portland",
+   "name": "Consular Office of Japan in Portland",
+   "name_ja": "在ポートランド領事事務所",
+   "category": "government",
+   "region": "usa",
+   "address": "2700 Wells Fargo Center, 1300 SW 5th Avenue, Portland, OR 97201",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Oregon, Southern Idaho.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Oregon, Southern Idaho。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "503-221-1811",
+   "email": "bunkaportland@se.mofa.go.jp (culture); ryojiportland@se.mofa.go.jp (visa)",
+   "web": "https://www.portland.us.emb-japan.go.jp/",
+   "serves": "Oregon, Southern Idaho"
+  },
+  {
+   "id": "us-cgj-san-francisco",
+   "name": "Consulate-General of Japan in San Francisco",
+   "name_ja": "在サンフランシスコ日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "275 Battery Street, Suite 2100, San Francisco, CA 94111",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Northern and Central California, Nevada.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Northern and Central California, Nevada。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "415-780-6000 (JICC 415-780-6085)",
+   "email": "sashou@sr.mofa.go.jp (visa); japaninfo@sr.mofa.go.jp (JICC)",
+   "web": "https://www.sf.us.emb-japan.go.jp/",
+   "serves": "Northern and Central California, Nevada"
+  },
+  {
+   "id": "us-cgj-los-angeles",
+   "name": "Consulate-General of Japan in Los Angeles",
+   "name_ja": "在ロサンゼルス日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "350 South Grand Avenue, Suite 1700, Los Angeles, CA 90071",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Arizona; Southern California (Imperial, Los Angeles, Orange, Riverside, San Bernardino, San Diego, San Luis Obispo, Santa Barbara, Ventura counties).",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Arizona; Southern California (Imperial, Los Angeles, Orange, Riverside, San Bernardino, San Diego, San Luis Obispo, Santa Barbara, Ventura counties)。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "213-617-6700",
+   "web": "https://www.la.us.emb-japan.go.jp/",
+   "serves": "Arizona; Southern California (Imperial, Los Angeles, Orange, Riverside, San Bernardino, San Diego, San Luis Obispo, Santa Barbara, Ventura counties)"
+  },
+  {
+   "id": "us-cjo-anchorage",
+   "name": "Consular Office of Japan in Anchorage",
+   "name_ja": "在アンカレッジ領事事務所",
+   "category": "government",
+   "region": "usa",
+   "address": "3601 C Street, Suite 1300, Anchorage, AK 99503-5925",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Alaska.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Alaska。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "907-562-8424",
+   "email": "pubcul-ak@se.mofa.go.jp (culture); ryouji-ak@se.mofa.go.jp (visa)",
+   "web": "https://www.anchorage.us.emb-japan.go.jp/",
+   "serves": "Alaska"
+  },
+  {
+   "id": "us-cgj-honolulu",
+   "name": "Consulate-General of Japan in Honolulu",
+   "name_ja": "在ホノルル日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "1742 Nuuanu Avenue, Honolulu, HI 96817-3201",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Hawaii, American Samoa.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Hawaii, American Samoa。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "NAJAS table: Japanese Consular and J-A Society Networks in the USA (Sept 2026)",
+     "url": "https://www.us-japan.org/resources/Documents/Japanese%20Consulates%20General%20Corresponding%20Societies%20Table%20Sept%202026.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "808-543-3111",
+   "web": "https://www.honolulu.us.emb-japan.go.jp/",
+   "serves": "Hawaii, American Samoa"
+  },
+  {
+   "id": "us-cgj-hagatna-guam",
+   "name": "Consulate-General of Japan in Hagåtña (Guam)",
+   "name_ja": "在ハガッニャ日本国総領事館",
+   "category": "government",
+   "region": "usa",
+   "address": "Suite 604, Guam International Trade Center Building, 590 South Marine Drive, Tamuning, Guam 96913",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Guam.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Guam。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "671-646-1290; 671-646-5220",
+   "email": "infocgj@ag.mofa.go.jp",
+   "web": "https://www.hagatna.us.emb-japan.go.jp/",
+   "serves": "Guam"
+  },
+  {
+   "id": "us-cjo-saipan",
+   "name": "Consular Office of Japan in Saipan",
+   "name_ja": "在サイパン領事事務所",
+   "category": "government",
+   "region": "usa",
+   "address": "2nd Floor, Bank of Hawaii Building, Puerto Rico, Saipan, MP 96950",
+   "about": "Japanese government office for visas, passports and services for Japanese nationals, plus cultural and business outreach, serving Northern Mariana Islands.",
+   "about_ja": "ビザ、旅券、在留邦人サービス、文化・経済交流を担当する日本政府の在外公館。管轄：Northern Mariana Islands。",
+   "sources": [
+    {
+     "label": "Embassy of Japan JICC consulate guide, checked 2026-12-21",
+     "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "670-323-7201; 670-323-7202",
+   "email": "cojsaipan@ag.mofa.go.jp",
+   "web": "https://www.hagatna.us.emb-japan.go.jp/itpr_en/saipan_top.html",
+   "serves": "Northern Mariana Islands"
+  },
+  {
+   "id": "us-hawaii-united-okinawa-association",
+   "name": "Hawaii United Okinawa Association (Hawaii Okinawa Center)",
+   "name_ja": "ハワイ沖縄連合会",
+   "category": "community",
+   "region": "usa",
+   "address": "94-587 Ukee Street, Waipahu, HI 96797",
+   "about": "Umbrella group for Hawaii's Okinawan clubs, based at the Hawaii Okinawa Center (opened June 1990 for the 90th anniversary of Okinawan immigration to Hawaii, which began in 1900). Office hours Mon-Fri 9am-4:30pm.",
+   "about_ja": "ハワイ各地の沖縄系クラブの連合会。ハワイ沖縄センター（1900年に始まった沖縄からのハワイ移民90周年を記念し1990年6月開館）を拠点とする。平日9時〜16時半。",
+   "sources": [
+    {
+     "label": "HUOA: Hawaii Okinawa Center",
+     "url": "https://huoa.org/nuuzi/about/hoc.html"
+    },
+    {
+     "label": "Okinawa Prefecture list of overseas Okinawan associations (Feb 2024)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/009/820/20240222ver.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "808-676-5400",
+   "email": "info@huoa.org",
+   "web": "https://huoa.org/",
+   "serves": "Hawaii; umbrella for Okinawan clubs in Hawaii"
+  },
+  {
+   "id": "us-okinawa-association-of-america",
+   "name": "Okinawa Association of America",
+   "name_ja": "北米沖縄県人会",
+   "category": "community",
+   "region": "usa",
+   "address": "16500 S Western Ave #100, Gardena, CA 90247 (GuideStar lists Ste 103)",
+   "about": "501(c)(3) nonprofit (EIN 95-4490174) promoting Okinawan culture: culture classes, library, New Year celebration, annual bazaar, senior activities and scholarships for students of Okinawan descent.",
+   "about_ja": "沖縄文化を広める501(c)(3)非営利団体（EIN 95-4490174）。文化教室、図書室、新年会、バザー、高齢者活動、沖縄系学生への奨学金。",
+   "sources": [
+    {
+     "label": "OAA website",
+     "url": "https://www.oaamensore.org/"
+    },
+    {
+     "label": "GuideStar profile",
+     "url": "https://www.guidestar.org/profile/95-4490174"
+    },
+    {
+     "label": "Okinawa Prefecture list of overseas Okinawan associations (Feb 2024)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/009/820/20240222ver.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://www.oaamensore.org/",
+   "serves": "Southern California / North America"
   }
  ]
 }
