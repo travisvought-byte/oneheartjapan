@@ -19030,6 +19030,558 @@
    "fax": "050-5865-6788",
    "lat": 26.167608,
    "lon": 127.824272
+  },
+  {
+   "id": "briand-chatan",
+   "name": "Briand Chatan (wagyu fillet charcoal grill)",
+   "name_ja": "ぶりあん ヒレ肉専門店 黒毛和牛炭火焼き 北谷店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Makai Resort Chatan 3F-A, 51-1 Mihama, Chatan Town, Okinawa 904-0115",
+   "about": "Charcoal-grilled Japanese Black wagyu fillet and chateaubriand, with ocean views and private rooms.",
+   "about_ja": "厳選した黒毛和牛のヒレとシャトーブリアンを炭火焼きで味わえる専門店。海を望む個室・半個室あり。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/%e3%81%b6%e3%82%8a%e3%81%82%e3%82%93-%e3%83%92%e3%83%ac%e8%82%89%e5%b0%82%e9%96%80%e5%ba%97-%e9%bb%92%e6%af%9b%e5%92%8c%e7%89%9b%e7%82%ad%e7%81%ab%e7%84%bc%e3%81%8d-%e5%8c%97%e8%b0%b7%e5%ba%97/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/%e3%81%b6%e3%82%8a%e3%81%82%e3%82%93-%e3%83%92%e3%83%ac%e8%82%89%e5%b0%82%e9%96%80%e5%ba%97-%e9%bb%92%e6%af%9b%e5%92%8c%e7%89%9b%e7%82%ad%e7%81%ab%e7%84%bc%e3%81%8d-%e5%8c%97%e8%b0%b7%e5%ba%97/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜51-1 マカイリゾート北谷3F-A",
+   "phone": "098-979-5396",
+   "web": "https://briand-chatan.owst.jp/",
+   "hours": "Daily 16:00-22:00 (food and drink last order 21:30, last entry 21:00)",
+   "lat": 26.320462,
+   "lon": 127.753762
+  },
+  {
+   "id": "bakubakutei",
+   "name": "Bakubakutei",
+   "name_ja": "ばくばく亭",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2F, 315-1 Yoshihara, Chatan Town, Okinawa 904-0105",
+   "about": "Hilltop family restaurant known for its original cheese-filled hamburg steak, with views over the west coast.",
+   "about_ja": "西海岸を見渡す高台にある、元祖チーズインハンバーグの洋食店。1984年に長野で創業。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/bakubakutei/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/bakubakutei/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0105 沖縄県中頭郡北谷町字吉原315-1 2F",
+   "phone": "098-926-6888",
+   "web": "https://tabelog.com/okinawa/A4703/A470304/47001957/",
+   "hours": "Tue-Sun 11:30-15:00 (LO 14:30) / 17:00-21:00 (LO 19:30); closes when sold out, often earlier on weekends",
+   "fax": "098-926-6888",
+   "lat": 26.316088,
+   "lon": 127.773282
+  },
+  {
+   "id": "chatan-uminchu-no-kai",
+   "name": "Chatan Uminchu no Kai (Araha Beach marine activities)",
+   "name_ja": "北谷町海人の会",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Araha Beach Management Building, 2-21 Chatan, Chatan Town, Okinawa 904-0116",
+   "about": "Snorkeling, parasailing, towed tubes, kayaking and fishing trips from Araha Beach.",
+   "about_ja": "アラハビーチでシュノーケリング、パラセーリング、ドラゴンボート、カヤック、釣りなどのマリンレジャーを提供。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/chatan-uminchu/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/chatan-uminchu/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0116 沖縄県中頭郡北谷町北谷2-21 アラハビーチ管理棟",
+   "phone": "098-936-2068",
+   "web": "http://uminchunokai.com/",
+   "hours": "Apr-Oct 8:00-18:00; Nov-Mar 9:00-17:00",
+   "lat": 26.30558,
+   "lon": 127.757561
+  },
+  {
+   "id": "double-decker-mihama",
+   "name": "Double Decker Mihama",
+   "name_ja": "ダブルデッカー美浜",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Seaside Square 1F, 9-8 Mihama, Chatan Town, Okinawa 904-0115",
+   "about": "Long-running British-pub-style cafe and bar with a red London double-decker bus you can dine in; known for beef stew omelet rice.",
+   "about_ja": "赤い2階建てロンドンバスが目印の老舗カフェ＆バー。C-1グルメバトル2連覇のビーフシチューオムライスが人気。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/double-decker/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/double-decker/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜9-8 シーサイドスクエア1F",
+   "phone": "098-926-1991",
+   "web": "https://f066500.gorp.jp/",
+   "hours": "17:00-2:00 next day (food LO 24:00, drinks LO 1:30)",
+   "lat": 26.316899,
+   "lon": 127.75332
+  },
+  {
+   "id": "edomae-sushi-kiraku",
+   "name": "Edomae Sushi Kiraku",
+   "name_ja": "江戸前すし 喜楽",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Depot Island C-2F, 9-1 Mihama, Chatan Town, Okinawa 904-0115",
+   "about": "Tokyo-style Edomae sushi in American Village by a chef with 25 years in Tokyo; counter and tatami seating.",
+   "about_ja": "東京で25年修業した職人が握る本格江戸前すし。アメリカンビレッジ・デポアイランド内。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/edomae-sushi-kiyaku/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/edomae-sushi-kiyaku/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜9-1 デポアイランドC-2F",
+   "phone": "098-936-9300",
+   "hours": "Dinner 18:00-23:00",
+   "fax": "098-936-9300",
+   "lat": 26.315988,
+   "lon": 127.754373
+  },
+  {
+   "id": "hamaya-okinawa-soba",
+   "name": "Hamaya Okinawa Soba",
+   "name_ja": "浜屋 沖縄そば",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-99 Miyagi, Chatan Town, Okinawa 904-0113",
+   "about": "Well-known Okinawa soba shop near the Sunabe/Miyagi coast; TripAdvisor Certificate of Excellence 2014-2019.",
+   "about_ja": "宮城の人気沖縄そば店。トリップアドバイザー エクセレンス認証（2014-2019）。車いす入店可。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/hamaya/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/hamaya/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0113 沖縄県中頭郡北谷町字宮城2-99",
+   "phone": "098-936-5929",
+   "web": "https://hamayasoba.gorp.jp/",
+   "hours": "Daily 10:00-17:30 (LO 17:00)",
+   "fax": "098-936-5240",
+   "lat": 26.329327,
+   "lon": 127.743748
+  },
+  {
+   "id": "jumbo-steak-hans-mihama",
+   "name": "Jumbo Steak HAN'S Mihama",
+   "name_ja": "ジャンボステーキHAN'S 美浜店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Depot Island Building A 2F, 9-1 Mihama, Chatan Town, Okinawa 904-0115",
+   "about": "Okinawa steakhouse chain branch in Depot Island, American Village.",
+   "about_ja": "アメリカンビレッジ・デポアイランドにあるステーキハウス。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/jumbo-steak/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/jumbo-steak/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜9-1 デポアイランドビルA館2F",
+   "phone": "098-917-4880",
+   "web": "https://fbub601.gorp.jp/",
+   "hours": "11:00-23:00",
+   "fax": "098-917-5071",
+   "lat": 26.315562,
+   "lon": 127.754157
+  },
+  {
+   "id": "kinpaginpa",
+   "name": "Kinpaginpa (Okinawan izakaya)",
+   "name_ja": "きんぱぎんぱ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-4-7 Mihama, Chatan Town, Okinawa 904-0115",
+   "about": "Creative Okinawan izakaya in a red-tile Ryukyu house moved from Yanbaru, using local fish, Agu pork and awamori; open since 2006.",
+   "about_ja": "山原から移築した赤瓦の琉球古民家で、地元食材と泡盛を楽しむ創作沖縄居酒屋。2006年開業。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/kinpaginpa/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/kinpaginpa/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜2-4-7",
+   "phone": "098-926-0076",
+   "web": "http://kinpaginpa.jugem.jp/",
+   "hours": "17:30-1:00 next day (LO 24:00)",
+   "fax": "098-926-0076",
+   "lat": 26.316162,
+   "lon": 127.758253
+  },
+  {
+   "id": "okinawa-island-service",
+   "name": "Okinawa Island Service (yacht cruises)",
+   "name_ja": "OKINAWA ISLAND SERVICE",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Chatan Fisherina, 54 Mihama, Chatan Town, Okinawa 904-0115",
+   "about": "Private boat cruises from Chatan Fisherina marina for families and groups.",
+   "about_ja": "北谷フィッシャリーナ発のプライベートクルーズ。家族やグループ向け。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/okinawa-island-service/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/okinawa-island-service/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜54 北谷フィッシャリーナ",
+   "phone": "098-893-3659",
+   "web": "http://www.ok-islands.com/",
+   "hours": "10:00-18:00; cruises depart about 11:30, 13:30, 15:30, 18:00 (varies by season)",
+   "lat": 26.3215397,
+   "lon": 127.7546666
+  },
+  {
+   "id": "tokufumi-sushi",
+   "name": "Tokufumi Sushi (seafood and sushi)",
+   "name_ja": "海産物 徳文寿し",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-6-1 Mihama, Chatan Town, Okinawa 904-0115",
+   "about": "Long-established local sushi and seafood shop; sit at the counter. Okinawan dishes on advance request.",
+   "about_ja": "北谷の老舗寿司・海鮮店。カウンターがおすすめ。予約で沖縄料理も。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/tokufumi-susi/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/tokufumi-susi/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜1丁目6-1",
+   "phone": "098-926-1008",
+   "web": "https://www.hotpepper.jp/strJ000600411/",
+   "hours": "Mon, Tue, Thu, Fri, holidays and eves: 18:00-23:00",
+   "lat": 26.313251,
+   "lon": 127.759666
+  },
+  {
+   "id": "yan-cafe",
+   "name": "YAN CAFE (art cafe, Araha Beach)",
+   "name_ja": "YAN CAFE（ヤンカフェ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-20-1 Chatan, Chatan Town, Okinawa 904-0116",
+   "about": "Beachfront art cafe at Araha Beach with specialty coffee, local-fruit smoothies and resin art for sale.",
+   "about_ja": "アラハビーチ前のアートカフェ。スペシャルティコーヒーと県産フルーツのスムージー、レジン作品の販売も。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/yancafe-2/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/yancafe-2/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0116 沖縄県中頭郡北谷町北谷2丁目20-1",
+   "phone": "098-989-0708",
+   "web": "https://www.yancafe-sea.com/",
+   "hours": "Mon and Fri 12:00-17:00; Sat, Sun, holidays Apr-Sep 9:00-19:00, Oct-Mar 9:00-17:30",
+   "lat": 26.306515,
+   "lon": 127.757429
+  },
+  {
+   "id": "pizza-in-okinawa",
+   "name": "Pizza in Okinawa",
+   "name_ja": "Pizza in Okinawa（ピザインオキナワ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "368 Sunabe, Chatan Town, Okinawa 904-0111",
+   "about": "Pizza restaurant in Sunabe, near the seawall and Miyagi coast.",
+   "about_ja": "砂辺にあるピザレストラン。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (EN)",
+     "url": "https://chatantourism.com/en/spot/pizza-in-okinawa/"
+    },
+    {
+     "label": "北谷町観光協会 (JA)",
+     "url": "https://chatantourism.com/spot/pizza-in-okinawa/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0111 沖縄県中頭郡北谷町字砂辺368",
+   "phone": "098-936-7060",
+   "web": "https://pizzain.jp/",
+   "hours": "11:00-22:00 (LO 21:00)",
+   "lat": 26.33092,
+   "lon": 127.750033
+  },
+  {
+   "id": "minsah-kogeikan",
+   "name": "Azamiya Minsah Kogeikan (Minsah Craft Hall)",
+   "name_ja": "あざみ屋 みんさー工芸館",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "909 Tonoshiro, Ishigaki, Okinawa 907-0004",
+   "about": "Workshop and shop for Yaeyama minsah weaving; you can watch the looms. Fax 0980-83-4066; Taiwanese spoken; wheelchair OK; cards and e-money; free parking; 20 min from the airport.",
+   "about_ja": "八重山伝統のみんさー織の工房見学とショップ。台湾語対応、車椅子可、カード・電子マネー可、無料駐車場あり。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e3%81%82%e3%81%96%e3%81%bf%e5%b1%8b%e3%81%bf%e3%82%93%e3%81%95%e3%83%bc%e5%b7%a5%e8%8a%b8%e9%a4%a8/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0004 沖縄県石垣市登野城909",
+   "phone": "0980-82-3473",
+   "web": "http://www.minsah.co.jp/",
+   "hours": "09:00-18:00, open daily"
+  },
+  {
+   "id": "yaeyama-peace-memorial-museum",
+   "name": "Yaeyama Peace Memorial Museum",
+   "name_ja": "八重山平和祈念館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "79 Shin'ei-cho, Ishigaki, Okinawa 907-0014",
+   "about": "Okinawa Prefecture museum on the wartime malaria tragedy in Yaeyama and a call for lasting peace.",
+   "about_ja": "戦争マラリアの実相を伝え、八重山から恒久平和を発信する県立の祈念館。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e5%85%ab%e9%87%8d%e5%b1%b1%e5%b9%b3%e5%92%8c%e7%a5%88%e5%bf%b5%e9%a4%a8/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0014 沖縄県石垣市新栄町79",
+   "phone": "0980-88-6161",
+   "web": "https://www.pref.okinawa.jp/yaeyama-peace-museum/index.html",
+   "hours": "09:00-17:00; closed Mondays (open if Monday is a public holiday, Irei no Hi or substitute holiday), Dec 29-Jan 3 and special closure days. Admission adults 100 yen (groups 70), students 50 yen (groups 35); groups are 20+."
+  },
+  {
+   "id": "yaeyama-museum",
+   "name": "Ishigaki City Yaeyama Museum",
+   "name_ja": "石垣市立八重山博物館",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "4-1 Tonoshiro, Ishigaki, Okinawa 907-0004",
+   "about": "City museum of Yaeyama history and culture: folk artifacts, art and crafts. Fax 0980-82-4716.",
+   "about_ja": "八重山の歴史と文化を伝える民俗資料や美術工芸品を収蔵・展示する市立博物館。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e5%b8%82%e7%ab%8b%e5%85%ab%e9%87%8d%e5%b1%b1%e5%8d%9a%e7%89%a9%e9%a4%a8/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0004 沖縄県石垣市登野城4-1",
+   "phone": "0980-82-4712",
+   "web": "http://www.city.ishigaki.okinawa.jp/400000/410000/410500/index.html",
+   "hours": "09:00-17:00 (last entry 16:30); closed Mondays (and the next day if Monday is a holiday), public holidays, Dec 29-Jan 3, fumigation and exhibit-change days. Permanent exhibit adults 200 yen, students (junior high+) 100 yen, elementary and younger free; 20% off for groups of 20+."
+  },
+  {
+   "id": "miyara-dunchi",
+   "name": "Miyara Dunchi (historic residence)",
+   "name_ja": "宮良殿内（みやらどぅんち）",
+   "category": "history",
+   "region": "okinawa",
+   "address": "178 Okawa, Ishigaki, Okinawa 907-0022",
+   "about": "Historic Ryukyu-era official's residence and garden in central Ishigaki. No parking; 7 min by car from the ferry terminal.",
+   "about_ja": "石垣市街地にある琉球王朝時代の士族の邸宅と庭園。駐車場なし。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e5%ae%ae%e8%89%af%e6%ae%bf%e5%86%85%ef%bc%88%e3%81%bf%e3%82%84%e3%82%89%e3%81%a9%e3%81%85%e3%82%93%e3%81%a1/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0022 沖縄県石垣市大川178",
+   "hours": "09:00-17:00; closed Tuesdays and New Year holidays. Admission adults 200 yen, students (elementary to high school) 150 yen."
+  },
+  {
+   "id": "torinji",
+   "name": "Torin-ji Temple",
+   "name_ja": "桃林寺",
+   "category": "history",
+   "region": "okinawa",
+   "address": "285 Ishigaki, Ishigaki, Okinawa 907-0023",
+   "about": "Historic Buddhist temple in central Ishigaki, listed by the tourism association under history. Parking available.",
+   "about_ja": "石垣市街地にある歴史ある寺院。駐車場あり。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e6%a1%83%e6%9e%97%e5%af%ba/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0023 沖縄県石垣市石垣285",
+   "phone": "0980-82-2142"
+  },
+  {
+   "id": "ishigaki-stalactite-cave",
+   "name": "Ishigakijima Shonyudo (Stalactite Cave)",
+   "name_ja": "石垣島鍾乳洞",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1666 Ishigaki, Ishigaki, Okinawa 907-0023",
+   "about": "Limestone cave tour with a restaurant and shop on site. Fax 0980-83-8078; cards and e-money; parking; not wheelchair accessible.",
+   "about_ja": "鍾乳洞の観光施設。敷地内に食事処と売店あり。カード・電子マネー可、駐車場あり。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e5%b3%b6%e9%8d%be%e4%b9%b3%e6%b4%9e/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0023 沖縄県石垣市石垣1666",
+   "phone": "0980-83-1550",
+   "web": "http://www.ishigaki-cave.com/",
+   "hours": "09:00-18:30 (last entry 18:00), open daily"
+  },
+  {
+   "id": "yaima-mura",
+   "name": "Ishigaki Yaima Village",
+   "name_ja": "石垣やいま村",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "967-1 Nagura, Ishigaki, Okinawa 907-0021",
+   "about": "Theme park of relocated traditional red-tile Yaeyama houses near Nagura Bay. Fax 0980-83-4620; wheelchair OK; cards and e-money; free parking.",
+   "about_ja": "赤瓦の古民家を移築した八重山の文化テーマパーク。車椅子可、無料駐車場あり。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e3%82%84%e3%81%84%e3%81%be%e6%9d%91/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0021 沖縄県石垣市名蔵967-1",
+   "phone": "0980-82-8798",
+   "web": "http://www.yaimamura.com/",
+   "hours": "09:00-17:30, open daily"
+  },
+  {
+   "id": "yonekoyaki",
+   "name": "Yonekoyaki Kobo (shisa workshop)",
+   "name_ja": "米子焼工房",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "447-1 Fukai, Ishigaki, Okinawa 907-0451",
+   "about": "Maker of colorful original shisa lion-dogs, with giant shisa sculptures set in the landscape. Fax 0980-88-2677; English spoken; wheelchair OK; cards and e-money; free parking.",
+   "about_ja": "オリジナルシーサーの製造販売。巨大オブジェと自然が調和した工房。英語対応、無料駐車場あり。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%b1%b3%e5%ad%90%e7%84%bc%e5%b7%a5%e6%88%bf/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0451 沖縄県石垣市桴海447-1",
+   "phone": "0980-88-2559",
+   "web": "http://yonekoyaki.com/",
+   "hours": "09:00-16:50, open daily"
+  },
+  {
+   "id": "ishigaki-observatory",
+   "name": "Ishigakijima Astronomical Observatory",
+   "name_ja": "石垣島天文台",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1024-1 Arakawa, Ishigaki, Okinawa 907-0024",
+   "about": "National observatory on Mt. Maeshi with night stargazing, 4D digital universe shows and telescope tours (up to 30 people). Fax 0980-88-0014; English OK; cash only; 8 parking spaces.",
+   "about_ja": "夜間の天体観望、4次元デジタル宇宙映像、望遠鏡見学（最大30名）ができる天文台。英語対応、駐車場8台。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e7%9f%b3%e5%9e%a3%e5%b3%b6%e5%a4%a9%e6%96%87%e5%8f%b0/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0024 沖縄県石垣市字新川1024-1",
+   "phone": "0980-88-0013",
+   "web": "http://www.miz.nao.ac.jp/ishigaki/",
+   "hours": "10:00-22:00; closed Mondays and Tuesdays"
+  },
+  {
+   "id": "banna-park",
+   "name": "Banna Park",
+   "name_ja": "バンナ公園",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2241-1 Tonoshiro, Ishigaki, Okinawa 907-0024",
+   "about": "Large hillside forest park with a visitor center, insect museum, nature programs and workshops. Wheelchair OK; free parking.",
+   "about_ja": "ビジターセンター・昆虫館、自然体験プログラムやワークショップがある森の公園。無料駐車場あり。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e3%83%90%e3%83%b3%e3%83%8a%e5%85%ac%e5%9c%92/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0024 沖縄県石垣市字登野城2241-1",
+   "phone": "0980-82-6993",
+   "web": "https://banna.jp/",
+   "hours": "09:00-21:00"
+  },
+  {
+   "id": "hirakubo-zaki",
+   "name": "Cape Hirakubo (Hirakubo-zaki)",
+   "name_ja": "平久保崎",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "234-50 Hirakubo, Ishigaki, Okinawa 907-0331",
+   "about": "Northern tip of Ishigaki with a lighthouse and wide ocean views. About 40 min by car from the airport; parking available.",
+   "about_ja": "石垣島最北端の岬。灯台と広い海の眺望。空港から車で約40分、駐車場あり。",
+   "sources": [
+    {
+     "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
+     "url": "https://yaeyama.or.jp/%e5%b9%b3%e4%b9%85%e4%bf%9d%e5%b4%8e/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒907-0331 沖縄県石垣市平久保234-50"
   }
  ]
 }
