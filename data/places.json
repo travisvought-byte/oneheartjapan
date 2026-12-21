@@ -3182,11 +3182,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 13260, Lebanon Road, Green Hill, Mount Juliet, Wilson County, Middle Tennessee, Tennessee, 37122, United States",
+     "url": "https://www.openstreetmap.org/way/1167079077"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Mr. John Viall",
-   "state": "TN"
+   "state": "TN",
+   "lat": 36.2231375,
+   "lon": -86.546889
   },
   {
    "id": "sc-northern-shaolin-school-of-martial-arts",
@@ -3201,11 +3207,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 2354, Ebenezer Road, Botany Woods, Rock Hill, York County, South Carolina, 29732, United States",
+     "url": "https://www.openstreetmap.org/way/1477362255"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Mr. Delmar Minor",
-   "state": "SC"
+   "state": "SC",
+   "lat": 34.9722583,
+   "lon": -81.0548781
   },
   {
    "id": "tn-oak-ridge-atomic-city-martial-arts",
@@ -3220,11 +3232,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 109, Towne Road, Jackson Square, Oak Ridge, Anderson County, East Tennessee, Tennessee, 37830, United States",
+     "url": "https://www.openstreetmap.org/way/19375236"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Bill Duncan",
-   "state": "TN"
+   "state": "TN",
+   "lat": 36.0290582,
+   "lon": -84.238819
   },
   {
    "id": "tn-oneheart-dojo",
@@ -3239,11 +3257,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1211, Apache Street, Ingleside Hill, Athens, McMinn County, East Tennessee, Tennessee, 37303, United States",
+     "url": "https://www.openstreetmap.org/way/19544045"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Dennis Thomas",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.45484,
+   "lon": -84.5791079
   },
   {
    "id": "tn-park-s-isshin-ryu-karate",
@@ -3258,11 +3282,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 285, Main Street, South Dayton, Dayton, Rhea County, East Tennessee, Tennessee, 37321, United States",
+     "url": "https://www.openstreetmap.org/way/19585322"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Steve Fisher",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.4924541,
+   "lon": -85.0136342
   },
   {
    "id": "tn-roane-school-of-isshin-ryu-karate",
@@ -3277,11 +3307,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 318, Trenton Street, Pine Hills, Harriman, Roane County, East Tennessee, Tennessee, 37748, United States",
+     "url": "https://www.openstreetmap.org/way/19593280"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Tommy True",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.9330977,
+   "lon": -84.5514197
   },
   {
    "id": "tn-scarborough-s-academy-of-isshin-ryu",
@@ -3308,18 +3344,24 @@
    "name_ja": "The Lebanon Dojo",
    "category": "isshinryu",
    "region": "usa",
-   "address": "108 Webster Lane, Lebanon, TN 37803",
-   "about": "Isshin-ryū school listed by the IIKA. IIKA gives ZIP 37803, which is a Maryville-area ZIP; Lebanon, TN is usually 37087/37090. Verify before pinning.",
+   "address": "108 Webster Lane, Lebanon, TN 37087",
+   "about": "Isshin-ryū school listed by the IIKA. IIKA gives ZIP 37803, which is a Maryville-area ZIP; Lebanon, TN is usually 37087/37090. Verify before pinning. ZIP corrected to 37087 (the source list shows 37803).",
    "about_ja": "Isshin-ryū school listed by the IIKA. IIKA gives ZIP 37803, which is a Maryville-area ZIP; Lebanon, TN is usually 37087/37090. Verify before pinning.",
    "sources": [
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 108, Webster Lane, Lebanon, Wilson County, Middle Tennessee, Tennessee, 37087, United States",
+     "url": "https://www.openstreetmap.org/way/19677484"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Tony Williams",
-   "state": "TN"
+   "state": "TN",
+   "lat": 36.2226351,
+   "lon": -86.2907923
   },
   {
    "id": "tn-volunteer-school-of-isshin-ryu-karate",
@@ -3384,12 +3426,18 @@
     {
      "label": "Wikipedia: Blue Seal",
      "url": "https://en.wikipedia.org/wiki/Blue_Seal"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: ブルーシールアイスクリーム, 牧港, マチナト･ポイントエリア, 浦添市, 沖縄県, 901-2501, 日本",
+     "url": "https://www.openstreetmap.org/node/12049809235"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県浦添市牧港5-5-6",
    "phone": "098-877-8258",
-   "hours": "Daily 9:00-24:00; Fri-Sat until 1:00"
+   "hours": "Daily 9:00-24:00; Fri-Sat until 1:00",
+   "lat": 26.2673597,
+   "lon": 127.7214033
   },
   {
    "id": "blue-seal-kokusai-dori",
@@ -3458,13 +3506,19 @@
     {
      "label": "Orion Happy Park official (Japanese)",
      "url": "https://www.orionbeer.co.jp/happypark/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: オリオンハッピーパーク, 県道18号線, オリオンビール, 名護, 名護市, 沖縄県, 905-8540, 日本",
+     "url": "https://www.openstreetmap.org/node/2004388445"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県名護市東江2-2-1",
    "phone": "0570-00-4103",
    "web": "https://www.orionbeer.co.jp/happypark/",
-   "hours": "9:30-17:00; closed Mondays, New Year period and designated days. Book by 16:00 the day before."
+   "hours": "9:30-17:00; closed Mondays, New Year period and designated days. Book by 16:00 the day before.",
+   "lat": 26.5870038,
+   "lon": 127.9895081
   },
   {
    "id": "shuri-soba",
@@ -3479,12 +3533,18 @@
     {
      "label": "GLTJP: Shuri Soba",
      "url": "https://www.gltjp.com/en/directory/item/13454/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 首里そば, 首里赤田町一丁目, 首里池端町, 那覇市, 沖縄県, 903-0813, 日本",
+     "url": "https://www.openstreetmap.org/way/986884669"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市首里赤田町1-7",
    "phone": "098-884-0556",
-   "hours": "11:30-14:00 or until sold out; closed Thursdays and Sundays"
+   "hours": "11:30-14:00 or until sold out; closed Thursdays and Sundays",
+   "lat": 26.2175414,
+   "lon": 127.7227843
   },
   {
    "id": "kishimoto-shokudo",
@@ -3533,11 +3593,17 @@
     {
      "label": "NPR: A surprising Japanese presence in central Ohio",
      "url": "https://www.npr.org/sections/thesalt/2016/05/11/476198119/a-surprising-japanese-presence-in-central-ohio"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Tensuke Market, 1167, Old Henderson Road, Knolls West, Columbus, Franklin County, Ohio, 43220, United States",
+     "url": "https://www.openstreetmap.org/node/3536195998"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(614) 451-6002",
-   "web": "https://tensukemarket.com"
+   "web": "https://tensukemarket.com",
+   "lat": 40.0508665,
+   "lon": -83.0514807
   },
   {
    "id": "oh-tensuke-ramen",
@@ -3560,10 +3626,16 @@
     {
      "label": "Experience Columbus (website)",
      "url": "https://www.experiencecolumbus.com/blog/post/10-japanese-restaurants-to-explore/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Tensuke Express, 1155, Old Henderson Road, Knolls West, Columbus, Franklin County, Ohio, 43220, United States",
+     "url": "https://www.openstreetmap.org/node/4515618492"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://tensukeexpress.com"
+   "web": "https://tensukeexpress.com",
+   "lat": 40.0509131,
+   "lon": -83.0510969
   },
   {
    "id": "oh-belles-bread",
@@ -3582,10 +3654,16 @@
     {
      "label": "Belle's Bread site",
      "url": "https://bellesbread.japanmarketplace.com/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Belle's Bread Japanese Bakery and Café, 1168, Kenny Centre Mall, Knolls West, Columbus, Franklin County, Ohio, 43220, United States",
+     "url": "https://www.openstreetmap.org/node/6847409440"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://bellesbread.japanmarketplace.com/"
+   "web": "https://bellesbread.japanmarketplace.com/",
+   "lat": 40.0504681,
+   "lon": -83.051757
   },
   {
    "id": "oh-akai-hana",
@@ -3604,9 +3682,15 @@
     {
      "label": "Experience Columbus",
      "url": "https://www.experiencecolumbus.com/blog/post/10-japanese-restaurants-to-explore/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Akai Hana, 1173, Old Henderson Road, Knolls West, Columbus, Franklin County, Ohio, 43220, United States",
+     "url": "https://www.openstreetmap.org/node/3659382028"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.050656,
+   "lon": -83.0518249
   },
   {
    "id": "oh-japan-marketplace",
@@ -3625,10 +3709,16 @@
     {
      "label": "NPR (2016)",
      "url": "https://www.npr.org/sections/thesalt/2016/05/11/476198119/a-surprising-japanese-presence-in-central-ohio"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Japan Marketplace, Columbus, Franklin County, Ohio, United States",
+     "url": "https://www.openstreetmap.org/way/999291927"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://japanmarketplace.com/"
+   "web": "https://japanmarketplace.com/",
+   "lat": 40.0506388,
+   "lon": -83.0515542
   },
   {
    "id": "oh-kihachi",
@@ -3643,11 +3733,17 @@
     {
      "label": "GAYOT",
      "url": "https://www.gayot.com/restaurants/menu/kihachi-japanese-restaurant-columbus-oh-43235_73co090101.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 2667, Federated Boulevard, Columbus, Franklin County, Ohio, 43235, United States",
+     "url": "https://www.openstreetmap.org/node/11508683023"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(614) 764-9040",
-   "hours": "Dinner Mon-Sat (per GAYOT)"
+   "hours": "Dinner Mon-Sat (per GAYOT)",
+   "lat": 40.1013492,
+   "lon": -83.0889287
   },
   {
    "id": "oh-meshikou",
@@ -3666,10 +3762,16 @@
     {
      "label": "Breakfast With Nick (2023)",
      "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Meshikou, 1506, Bethel Road, Northwest Columbus, Columbus, Franklin County, Ohio, 43235, United States",
+     "url": "https://www.openstreetmap.org/node/13429401201"
     }
    ],
    "checked": "2026-12-21",
-   "phone": "(614) 457-1689"
+   "phone": "(614) 457-1689",
+   "lat": 40.065129,
+   "lon": -83.0589653
   },
   {
    "id": "oh-fukuryu-lane",
@@ -3684,12 +3786,18 @@
     {
      "label": "Fukuryu Ramen official site",
      "url": "https://fukuryuramen.com"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1600, West Lane Avenue, College Hill, Upper Arlington, Franklin County, Ohio, 43221, United States",
+     "url": "https://www.openstreetmap.org/node/8042454655"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(614) 929-5910",
    "web": "https://fukuryuramen.com",
-   "hours": "Sun, Tue-Wed 11am-8:30pm; Thu-Sat 11am-9:30pm; Mon closed"
+   "hours": "Sun, Tue-Wed 11am-8:30pm; Thu-Sat 11am-9:30pm; Mon closed",
+   "lat": 40.0072969,
+   "lon": -83.0536676
   },
   {
    "id": "oh-fukuryu-bridgepark",
@@ -3704,12 +3812,18 @@
     {
      "label": "Fukuryu Ramen official site",
      "url": "https://fukuryuramen.com"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Fukuryu Ramen, 4540, Bridge Park Avenue, Bridge Park, Dublin, Washington Township, Franklin County, Ohio, 43017, United States",
+     "url": "https://www.openstreetmap.org/node/7291760865"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(614) 553-7392",
    "web": "https://fukuryuramen.com",
-   "hours": "Sun-Tue 11:30am-8pm; Thu-Sat 11:30am-9:30pm; Wed closed"
+   "hours": "Sun-Tue 11:30am-8pm; Thu-Sat 11:30am-9:30pm; Wed closed",
+   "lat": 40.1025594,
+   "lon": -83.1087878
   },
   {
    "id": "oh-kyushu-ramen",
@@ -3728,9 +3842,15 @@
     {
      "label": "Breakfast With Nick: third location on Bethel (Nov 2025)",
      "url": "https://breakfastwithnick.com/2025/11/19/kyushu-ramen-bar-opens-third-location-on-bethel-road/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Kyushu Ramen Bar, 1280, West 5th Avenue, Fifth by Northwest, Columbus, Franklin County, Ohio, 43212, United States",
+     "url": "https://www.openstreetmap.org/node/14474262101"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.9888912,
+   "lon": -83.0401471
   },
   {
    "id": "oh-kirin-noodle",
@@ -3745,9 +3865,15 @@
     {
      "label": "Breakfast With Nick (2023)",
      "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 4227, North High Street, Whetstone, Clintonville, Columbus, Franklin County, Ohio, 43214, United States",
+     "url": "https://www.openstreetmap.org/way/1370782992"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.0480957,
+   "lon": -83.0203746
   },
   {
    "id": "oh-satori-ramen",
@@ -3762,9 +3888,15 @@
     {
      "label": "Breakfast With Nick (2023)",
      "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Satori Ramen Bar, 59, Spruce Street, Park Street District, Columbus, Franklin County, Ohio, 43215, United States",
+     "url": "https://www.openstreetmap.org/node/6818225090"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.9716517,
+   "lon": -83.0043877
   },
   {
    "id": "oh-mizu-no-kaori",
@@ -3779,9 +3911,15 @@
     {
      "label": "Breakfast With Nick (2023)",
      "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Harvest Pizza, 495, South Fourth Street, German Village, Columbus, Franklin County, Ohio, 43215, United States",
+     "url": "https://www.openstreetmap.org/way/449472145"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.952494,
+   "lon": -82.9946477
   },
   {
    "id": "oh-hiro-ramen",
