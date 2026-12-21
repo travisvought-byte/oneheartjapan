@@ -10110,6 +10110,1014 @@
    "checked": "2026-12-21",
    "address_ja": "〒905-2263 沖縄県名護市字安部156-2",
    "phone": "0980-55-8880"
+  },
+  {
+   "id": "ja-umanchu-ichiba-itoman",
+   "name": "JA Farmers Market Itoman \"Umanchu Ichiba\"",
+   "name_ja": "JAファーマーズマーケットいとまん うまんちゅ市場",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4-20 Nishizaki-cho, Itoman-shi, Okinawa",
+   "about": "JA Okinawa's farmers market at Michi-no-Eki Itoman: island vegetables, tropical fruit and local goods straight from Itoman growers, with shipping available.",
+   "about_ja": "道の駅いとまん内にあるJAおきなわの直売所。糸満の農家が育てた島野菜や南国フルーツなどを産地直送で販売し、発送にも対応しています。",
+   "sources": [
+    {
+     "label": "NAVITIME Japan Travel",
+     "url": "https://japantravel.navitime.com/en/area/jp/spot/02301-1803056/"
+    },
+    {
+     "label": "ANA Japan Travel Planner: Michi-no-Eki Itoman",
+     "url": "https://ana.co.jp/en/jp/japan-travel-planner/okinawa/0000020.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市西崎町4-20",
+   "phone": "098-992-6510",
+   "web": "http://www.yukura.jp/contents/detail.php?page_id=8",
+   "hours": "9:00-18:00; closed 4th Wednesday monthly, Kyubon (lunar Obon) and New Year holidays"
+  },
+  {
+   "id": "itoman-fish-center",
+   "name": "Itoman Fisheries Cooperative Fish Center",
+   "name_ja": "糸満漁業協同組合 お魚センター",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4-19-1 Nishizaki-cho, Itoman-shi, Okinawa (Michi-no-Eki Itoman)",
+   "about": "Seafood from Itoman's port and around Okinawa: fresh fish, sashimi and ready-made dishes like seafood rice bowls, with an eat-in area.",
+   "about_ja": "糸満港や県内各地から届く魚介を扱う市場。鮮魚や刺身、海鮮丼などの惣菜があり、その場で食べられるスペースもあります。",
+   "sources": [
+    {
+     "label": "ANA Japan Travel Planner: Michi-no-Eki Itoman",
+     "url": "https://ana.co.jp/en/jp/japan-travel-planner/okinawa/0000020.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市西崎町4-19-1（道の駅いとまん内）",
+   "phone": "098-992-2803",
+   "hours": "9:00-18:00; closed Jan 2-4"
+  },
+  {
+   "id": "tomari-iyumachi",
+   "name": "Tomari Iyumachi (Tomari Port Fish Market)",
+   "name_ja": "泊いゆまち（泊港漁市場）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-1-18 Minatomachi, Naha-shi, Okinawa 900-0001",
+   "about": "Naha's fishermen's market by Tomari Port: stalls of fresh local fish, tuna sashimi and sushi at market prices, a favorite with locals.",
+   "about_ja": "泊港そばにある那覇の漁港市場。県産マグロの刺身や寿司、鮮魚を手頃な値段で買える、地元でも人気の場所です。",
+   "sources": [
+    {
+     "label": "Funliday",
+     "url": "https://www.funliday.com/pois/4225204?hl=ja"
+    },
+    {
+     "label": "Tabelog review",
+     "url": "https://tabelog.com/en/okinawa/A4701/A470101/47010966/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒900-0001 沖縄県那覇市港町1丁目1-18",
+   "phone": "098-868-1096",
+   "hours": "Daily 7:00-17:00"
+  },
+  {
+   "id": "us-noble-fish-clawson",
+   "name": "Noble Fish",
+   "name_ja": "ノーブル・フィッシュ",
+   "category": "food",
+   "region": "usa",
+   "address": "45 E 14 Mile Rd, Clawson, MI 48017",
+   "about": "Long-running Japanese market and sushi counter in Metro Detroit. In 2024 it announced an expansion into a 12,000 sq ft Asian food hall.",
+   "about_ja": "デトロイト都市圏で長く続く日本食材店と寿司カウンター。2024年に約1,100平方メートルのアジアンフードホールへの拡張を発表。",
+   "sources": [
+    {
+     "label": "MapQuest: Noble Fish",
+     "url": "https://www.mapquest.com/us/michigan/noble-fish-6267027"
+    },
+    {
+     "label": "ClickOnDetroit, Dec 9, 2024",
+     "url": "https://www.clickondetroit.com/news/local/2024/12/09/clawson-sushi-spot-japanese-bakery-expanding-with-creation-of-12000-square-foot-asian-food-hall"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "us-sakura-novi",
+   "name": "Sakura Novi",
+   "name_ja": "サクラ・ノバイ",
+   "category": "food",
+   "region": "usa",
+   "address": "Novi, MI (street address not given in source)",
+   "about": "$55 million Asian-inspired mixed-use development in Novi with apartments, dining and shops, aimed at expat professionals and families. Tenants include BookOff (Japanese resale chain), with Teso Life (Japanese department store) and Sumo Japanese Grill announced.",
+   "about_ja": "ノバイ市にある5,500万ドル規模のアジア風複合施設。住宅、飲食店、店舗があり、駐在員とその家族を想定。ブックオフが営業中、Teso Life(日本の百貨店チェーン)などが出店予定。",
+   "sources": [
+    {
+     "label": "Axios Detroit, Apr 17, 2026",
+     "url": "https://www.axios.com/local/detroit/2026/04/17/sakura-novi-retail-dining-restaurant-shopping"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "us-ayame-lexington",
+   "name": "Ayame Japanese Market",
+   "name_ja": "あやめ(日本食材店)",
+   "category": "food",
+   "region": "usa",
+   "address": "115 Codell Dr, Lexington, KY 40509",
+   "about": "Japanese grocery in southeast Lexington, opened October 2013: dry, chilled and frozen foods, cosmetics and bath goods, and Japanese movies and TV. Part of the Japanese food scene that grew around Toyota's Georgetown plant.",
+   "about_ja": "レキシントン南東部の日本食材店(2013年10月開店)。乾物・冷蔵・冷凍食品、化粧品やバス用品、日本の映画やドラマも。ジョージタウンのトヨタ工場とともに育った日本食文化の一つ。",
+   "sources": [
+    {
+     "label": "MapQuest: Ayame",
+     "url": "https://www.mapquest.com/us/kentucky/ayame-438549506"
+    },
+    {
+     "label": "Louisville Public Media / NPR, Jan 17, 2018",
+     "url": "https://lpm.org/news/2018-01-17/how-kentuckys-toyota-plant-helped-shape-the-regions-food-culture"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "us-one-world-market-indy",
+   "name": "One World Market (Indianapolis)",
+   "name_ja": "ワンワールドマーケット(インディアナポリス)",
+   "category": "food",
+   "region": "usa",
+   "address": "8466 Castleton Corner Dr, Indianapolis, IN 46250",
+   "about": "Japanese grocery on the northeast side of Indianapolis: miso, tofu, green tea, snacks, produce, sushi-grade fish and bento. Confirm hours before driving.",
+   "about_ja": "インディアナポリス北東部の日本食材店。味噌、豆腐、緑茶、お菓子、青果、刺身用の魚、お弁当など。訪問前に営業時間を確認してください。",
+   "sources": [
+    {
+     "label": "MapQuest: One World Market Indianapolis",
+     "url": "https://startpage.mapquest.com/us/indiana/one-world-market-261864902"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "us-ebisu-pittsburgh",
+   "name": "Ebisu Japanese Life Store",
+   "name_ja": "えびす(日本の生活雑貨店)",
+   "category": "food",
+   "region": "usa",
+   "address": "5846 Forbes Ave, Pittsburgh, PA 15217",
+   "about": "Japanese lifestyle store in Squirrel Hill with snacks, drinks, kitchenware, skincare, anime goods and lucky cats. Confirm hours before driving.",
+   "about_ja": "スクワレルヒルにある日本の生活雑貨店。お菓子、飲み物、台所用品、スキンケア、アニメグッズ、招き猫など。訪問前に営業時間を確認してください。",
+   "sources": [
+    {
+     "label": "Axios Pittsburgh, Sep 5, 2025",
+     "url": "https://www.axios.com/local/pittsburgh/2025/09/05/pittsburgh-japanese-life-store-ebisu"
+    },
+    {
+     "label": "MapQuest: Ebisu Pitt",
+     "url": "https://startpage.mapquest.com/us/pennsylvania/ebisu-pitt-750130219"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-sora-cle",
+   "name": "Sora",
+   "name_ja": "ソラ（天）",
+   "category": "food",
+   "region": "ohio",
+   "address": "1121 W 10th St, Cleveland, OH 44113",
+   "about": "Japanese restaurant and sushi bar in downtown Cleveland's Warehouse District, with sushi, bao and ramen.",
+   "about_ja": "クリーブランド・ダウンタウンの日本料理店兼寿司バー。寿司、バオ、ラーメンを提供。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=3329032580221022503"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.eatatsora.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(216) 294-1800",
+   "web": "https://www.eatatsora.com/",
+   "hours": "[Sora 天 | Japanese • Sushi] Mon-Wed: 11AM-11PM; Thu-Fri: 11AM-2AM; Sat: 3PM-2AM; Sun: 3-11PM / [Kitchen] Mon-Wed: 11AM-10PM; Thu-Fri: 11AM-1AM; Sat: 3PM-1AM; Sun: 3-10PM",
+   "lat": 41.500294,
+   "lon": -81.7039015
+  },
+  {
+   "id": "oh-alpha-ramen",
+   "name": "Alpha Ramen",
+   "name_ja": "アルファ・ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "3701 Payne Ave, Cleveland, OH 44114",
+   "about": "Counter-service ramen shop on Cleveland's east side with fresh noodles, takoyaki and pork buns.",
+   "about_ja": "クリーブランド東部のカウンター式ラーメン店。自家製麺、たこ焼き、豚まんが人気。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=3262915533807080410"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.alpharamen.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(216) 331-5863",
+   "web": "https://www.alpharamen.com/",
+   "hours": "Mon-Tue, Thu-Fri: 11AM-9PM; Sat: 12-9PM; Sun: 12-8:30PM",
+   "lat": 41.5098102,
+   "lon": -81.6626552
+  },
+  {
+   "id": "oh-otani-downtown",
+   "name": "Otani Noodle (Downtown)",
+   "name_ja": "大谷ヌードル（ダウンタウン店）",
+   "category": "food",
+   "region": "ohio",
+   "address": "234 Euclid Ave, Cleveland, OH 44114",
+   "about": "Casual Japanese noodle and rice-bowl shop on Euclid Avenue downtown, with bubble tea.",
+   "about_ja": "ダウンタウンのユークリッド通りにある気軽な麺・丼の店。タピオカドリンクもあり。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=10875767243992191482"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://otaninoodle.com/"
+    },
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=3117017639339386286"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.otaninoodle.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(216) 762-1815",
+   "web": "http://otaninoodle.com/",
+   "hours": "Mon-Fri: 11AM-9PM; Sat-Sun: 12-9PM",
+   "lat": 41.4993921,
+   "lon": -81.6913909
+  },
+  {
+   "id": "oh-pacific-east",
+   "name": "Pacific East Japanese Restaurant",
+   "name_ja": "パシフィック・イースト",
+   "category": "food",
+   "region": "ohio",
+   "address": "1763 Coventry Rd, Cleveland Heights, OH 44118",
+   "about": "Long-running Coventry Village sushi restaurant in Cleveland Heights that also serves Malaysian dishes.",
+   "about_ja": "クリーブランドハイツのコベントリー地区にある老舗寿司店。マレーシア料理も提供。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=12817762635127053194"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.pacificeastcoventry88.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(216) 320-2302",
+   "web": "http://www.pacificeastcoventry88.com/",
+   "hours": "Mon-Thu: 11AM-3PM, 5-9:30PM; Fri: 11AM-3PM, 5-10:30PM; Sat: 12-3PM, 5-10:30PM; Sun: 3-9:30PM",
+   "lat": 41.5115315,
+   "lon": -81.5798224
+  },
+  {
+   "id": "oh-ginko",
+   "name": "Ginko Restaurant",
+   "name_ja": "銀杏（ギンコ）",
+   "category": "food",
+   "region": "ohio",
+   "address": "2247 Professor Ave B, Cleveland, OH 44113",
+   "about": "Upscale speakeasy-style sushi and shabu-shabu restaurant in Tremont, Cleveland.",
+   "about_ja": "クリーブランド・トレモント地区の隠れ家風高級寿司・しゃぶしゃぶ店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=784653553083665364"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://danteboccuzzi.com/ginko-restaurant/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(216) 274-1202",
+   "web": "https://danteboccuzzi.com/ginko-restaurant/",
+   "hours": "Tue-Sat: 4-10PM",
+   "lat": 41.4815894,
+   "lon": -81.6864412
+  },
+  {
+   "id": "oh-funshi-beachwood",
+   "name": "FUNSHI Revolving Sushi (Beachwood)",
+   "name_ja": "ファンシー回転寿司（ビーチウッド店）",
+   "category": "food",
+   "region": "ohio",
+   "address": "2101 Richmond Rd Ste 817, Beachwood, OH 44122",
+   "about": "Conveyor-belt sushi with tablet ordering, ramen and boba at Beachwood Place, east of Cleveland.",
+   "about_ja": "クリーブランド東郊ビーチウッドの回転寿司。タブレット注文、ラーメン、タピオカあり。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=15312376299117922472"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.funshisushi.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(216) 342-4012",
+   "web": "https://www.funshisushi.com/",
+   "hours": "Mon-Thu, Sun: 11:30AM-9:30PM; Fri-Sat: 11:30AM-10:30PM",
+   "lat": 41.500807,
+   "lon": -81.4957415
+  },
+  {
+   "id": "oh-genki-cincy",
+   "name": "Genki Ramen & Izakaya",
+   "name_ja": "元気ラーメン＆居酒屋",
+   "category": "food",
+   "region": "ohio",
+   "address": "3200 Vandercar Way Suite 5, Cincinnati, OH 45209",
+   "about": "Ramen and izakaya small plates at Rookwood in Cincinnati, styled after a Japanese noodle shop.",
+   "about_ja": "シンシナティ・ルークウッドのラーメンと居酒屋料理の店。日本の麺屋風の雰囲気。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=15434008146335759363"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.genkiramencincy.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(513) 818-9363",
+   "web": "http://www.genkiramencincy.com/",
+   "hours": "Mon-Thu: 11AM-2:30PM, 4-9:30PM; Fri-Sat: 11AM-2:30PM, 4-10PM; Sun: 12-9PM",
+   "lat": 39.1586078,
+   "lon": -84.4278304
+  },
+  {
+   "id": "oh-zundo",
+   "name": "Zundo Ramen and Donburi",
+   "name_ja": "ずんどうラーメン＆丼",
+   "category": "food",
+   "region": "ohio",
+   "address": "220 W 12th St, Cincinnati, OH 45202",
+   "about": "Ramen, donburi and sake in Cincinnati's Over-the-Rhine neighborhood.",
+   "about_ja": "シンシナティのオーバー・ザ・ライン地区でラーメン、丼、日本酒を提供。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=1113437794896074353"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://zundootr.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(513) 975-0706",
+   "web": "http://zundootr.com/",
+   "hours": "[Zundo Ramen and Donburi] Tue-Thu: 11:30AM-2:30PM, 5-9PM; Fri: 11:30AM-2:30PM, 5:30-9:30PM; Sat: 12-9:30PM; Sun: 12-9PM / [Takeout] Mon-Fri: 11:30AM-2:30PM, 5-9PM; Sat-Sun: 12-9PM",
+   "lat": 39.1078259,
+   "lon": -84.5190277
+  },
+  {
+   "id": "oh-mei",
+   "name": "Mei Japanese Restaurant",
+   "name_ja": "メイ日本料理",
+   "category": "food",
+   "region": "ohio",
+   "address": "8608 Market Pl Ln, Cincinnati, OH 45242",
+   "about": "Sit-down Japanese restaurant in the Montgomery area of Cincinnati with private tatami rooms.",
+   "about_ja": "シンシナティ郊外モンゴメリー地区の日本料理店。個室の座敷あり。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=3531351685199743093"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.meijapaneserestaurant.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(513) 891-6880",
+   "web": "http://www.meijapaneserestaurant.com/",
+   "hours": "Tue-Thu: 5:30-9PM; Fri: 5:30-9:30PM; Sat: 12-9:30PM; Sun: 12-9PM",
+   "lat": 39.2368428,
+   "lon": -84.3478848
+  },
+  {
+   "id": "oh-rokaru",
+   "name": "Rokaru Ramen",
+   "name_ja": "ロカル・ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "6461 Glenway Ave, Cincinnati, OH 45211",
+   "about": "Customizable ramen bowls and boba on Cincinnati's west side.",
+   "about_ja": "シンシナティ西部のラーメン店。トッピングを選べる一杯とタピオカ。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=7598407099984920746"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://rokaruramen.us/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(513) 574-5888",
+   "web": "http://rokaruramen.us/",
+   "hours": "Tue-Thu: 11:30AM-9PM; Fri-Sat: 11:30AM-9:30PM; Sun: 12:30-9PM [Exception] 2026-12-24 to 2026-12-25: 11:30AM-8:30PM [Exception] 2026-12-31 to 2027-01-01: 11:30AM-9PM",
+   "lat": 39.151702,
+   "lon": -84.6283112
+  },
+  {
+   "id": "oh-osaka-ramen",
+   "name": "Osaka Ramen House",
+   "name_ja": "大阪ラーメンハウス",
+   "category": "food",
+   "region": "ohio",
+   "address": "8084 Beechmont Ave, Cincinnati, OH 45255",
+   "about": "Ramen and Japanese appetizers on Beechmont Avenue, east Cincinnati.",
+   "about_ja": "シンシナティ東部ビーチモント通りのラーメン店。前菜も充実。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=17456637679937370557"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.osakaramenhouse.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(513) 914-5005",
+   "web": "https://www.osakaramenhouse.com/",
+   "hours": "Tue-Thu: 11AM-9:30PM; Fri-Sat: 11AM-10PM; Sun: 12-9:30PM",
+   "lat": 39.0733897,
+   "lon": -84.3310526
+  },
+  {
+   "id": "oh-akashi",
+   "name": "Akashi Sushi Bar",
+   "name_ja": "明石寿司バー",
+   "category": "food",
+   "region": "ohio",
+   "address": "2020 Harshman Rd, Dayton, OH 45424",
+   "about": "Sushi and ramen on Harshman Road near Wright-Patterson AFB, Dayton.",
+   "about_ja": "デイトン、ライト・パターソン空軍基地近くの寿司とラーメンの店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=9858973982539406448"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.akashirestaurant.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(937) 233-8005",
+   "web": "http://www.akashirestaurant.com/",
+   "hours": "Mon-Fri: 10AM-2PM, 4-9:30PM; Sat: 4-9:45PM",
+   "lat": 39.7993917,
+   "lon": -84.1290583
+  },
+  {
+   "id": "oh-songs-sushi",
+   "name": "Song's Sushi",
+   "name_ja": "ソングス寿司",
+   "category": "food",
+   "region": "ohio",
+   "address": "5515 Airway Rd, Dayton, OH 45431",
+   "about": "Quiet neighborhood sushi restaurant on Airway Road, Dayton.",
+   "about_ja": "デイトンのエアウェイ通りにある落ち着いた寿司店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=4149867534682685915"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.facebook.com/songs.sushi/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(937) 254-8989",
+   "web": "https://www.facebook.com/songs.sushi/",
+   "hours": "Mon-Thu: 11AM-9PM; Fri: 11AM-9:30PM; Sat: 12-9:30PM",
+   "lat": 39.7708714,
+   "lon": -84.1084393
+  },
+  {
+   "id": "oh-kabuki",
+   "name": "Kabuki Restaurant & Sushi Bar",
+   "name_ja": "歌舞伎レストラン＆寿司バー",
+   "category": "food",
+   "region": "ohio",
+   "address": "848 S Main St, Centerville, OH 45458",
+   "about": "Sushi bar with Japanese, Korean and Chinese dishes in Centerville, south of Dayton.",
+   "about_ja": "デイトン南郊センタービルの寿司バー。日本・韓国・中華料理もあり。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=8864297085235508363"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.eatatkabuki.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(937) 435-9500",
+   "web": "http://www.eatatkabuki.com/",
+   "hours": "Mon-Thu, Sun: 11AM-9:30PM; Fri-Sat: 11AM-10PM [Exception] 2026-12-24: 11AM-9:30PM; 2026-12-25: Closed",
+   "lat": 39.615697,
+   "lon": -84.159518
+  },
+  {
+   "id": "oh-kawa-beavercreek",
+   "name": "Kawa Revolving Sushi (Beavercreek)",
+   "name_ja": "カワ回転寿司（ビーバークリーク店）",
+   "category": "food",
+   "region": "ohio",
+   "address": "2819 Centre Dr, Beavercreek, OH 45324",
+   "about": "Conveyor-belt sushi with robot servers at The Greene area, Beavercreek, near Dayton.",
+   "about_ja": "デイトン近郊ビーバークリークの回転寿司。ロボット配膳あり。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=16397499295474794223"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://kawarevolvingsushi.com/"
+    },
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=5278716164506657772"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(937) 705-6031",
+   "web": "https://kawarevolvingsushi.com/",
+   "hours": "Mon-Thu: 11AM-10PM; Fri-Sat: 11AM-10:30PM; Sun: 11:30AM-9:30PM [Exception] 2026-12-24: 11AM-10PM; 2026-12-25: 11AM-9:30PM [Exception] 2026-12-31: 11AM-10PM; 2027-01-01: 11AM-10:30PM [Exception] 2027-01-18: 11AM-10PM",
+   "lat": 39.7716066,
+   "lon": -84.0508135
+  },
+  {
+   "id": "oh-hoshi-ramen",
+   "name": "Hoshi Ramen",
+   "name_ja": "星ラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "2820 Colonel Glenn Hwy, Fairborn, OH 45324",
+   "about": "Ramen shop in Fairborn, just outside Wright-Patterson AFB.",
+   "about_ja": "ライト・パターソン空軍基地すぐそば、フェアボーンのラーメン店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=7858373542442628846"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.hoshiramen.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(937) 318-8006",
+   "web": "http://www.hoshiramen.com/",
+   "hours": "Tue-Thu: 11AM-8PM; Fri: 11AM-9PM; Sat: 11:30AM-9PM; Sun: 12-8PM [Exception] 2026-12-24 to 2026-12-25: Closed [Exception] 2027-01-01: Closed",
+   "lat": 39.7775955,
+   "lon": -84.058464
+  },
+  {
+   "id": "oh-kyoto-ka",
+   "name": "Kyoto KA Restaurant",
+   "name_ja": "京都KA",
+   "category": "food",
+   "region": "ohio",
+   "address": "6801 Central Ave J, Toledo, OH 43617",
+   "about": "Japanese restaurant in west Toledo serving sushi and noodles in generous portions.",
+   "about_ja": "トレド西部の日本料理店。ボリュームある寿司と麺料理。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=15243787820866670803"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.kyotoka.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(419) 841-2070",
+   "web": "http://www.kyotoka.com/",
+   "hours": "Mon-Thu: 11:30AM-2PM, 4:30-9PM; Fri: 11:30AM-2PM, 4:30-10PM; Sat: 12-10PM",
+   "lat": 41.6735877,
+   "lon": -83.7060394
+  },
+  {
+   "id": "oh-kotobuki",
+   "name": "Kotobuki",
+   "name_ja": "寿（ことぶき）",
+   "category": "food",
+   "region": "ohio",
+   "address": "5577 Monroe St, Sylvania, OH 43560",
+   "about": "Sit-down sushi and ramen restaurant in Sylvania, next to Toledo.",
+   "about_ja": "トレド隣接シルバニアの寿司とラーメンの店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=4301207918191535048"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://kotobukitoledo.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(419) 882-8711",
+   "web": "https://kotobukitoledo.com/",
+   "hours": "Mon-Thu: 11:30AM-2PM, 5-9:30PM; Fri-Sat: 11:30AM-2PM, 5-10:30PM",
+   "lat": 41.7070105,
+   "lon": -83.6698302
+  },
+  {
+   "id": "oh-tougen",
+   "name": "Tougen Japanese Restaurant",
+   "name_ja": "桃源",
+   "category": "food",
+   "region": "ohio",
+   "address": "7414 Central Ave, Toledo, OH 43617",
+   "about": "Small Toledo restaurant with sushi, hibachi and ramen.",
+   "about_ja": "トレドの小さな日本料理店。寿司、鉄板焼き、ラーメン。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=7504548032882384051"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://us-tabitorder.tabit.cloud/?site=660b01c7c8d92948c793a7d4#/start"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(419) 720-1098",
+   "web": "https://us-tabitorder.tabit.cloud/?site=660b01c7c8d92948c793a7d4#/start",
+   "hours": "Tue-Thu: 11AM-2:30PM, 5-9:30PM; Fri-Sat: 11AM-2:30PM, 5-10:30PM; Sun: 1-8PM",
+   "lat": 41.6746833,
+   "lon": -83.7206256
+  },
+  {
+   "id": "oh-kengo",
+   "name": "Kengo Sushi & Yakitori",
+   "name_ja": "ケンゴ寿司＆焼き鳥",
+   "category": "food",
+   "region": "ohio",
+   "address": "38 S St Clair St, Toledo, OH 43604",
+   "about": "23-seat chef's-tasting sushi and yakitori restaurant in downtown Toledo; reservations recommended.",
+   "about_ja": "トレド・ダウンタウンの23席の寿司と焼き鳥の店。おまかせコースあり、要予約推奨。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=16030818159511213670"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://www.kengotoledo.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(419) 214-0574",
+   "web": "http://www.kengotoledo.com/",
+   "hours": "Tue-Sat: 5-10PM [Exception] 2026-12-24 to 2026-12-26: Closed [Exception] 2026-12-29 to 2027-01-02: Closed [Exception] 2027-01-05: Closed",
+   "lat": 41.6465424,
+   "lon": -83.5392059
+  },
+  {
+   "id": "oh-kato-ramen",
+   "name": "Kato Ramen Toledo",
+   "name_ja": "加藤ラーメン トレド",
+   "category": "food",
+   "region": "ohio",
+   "address": "40 S St Clair St, Toledo, OH 43604",
+   "about": "Ramen shop in downtown Toledo, lunch hours, next door to Kengo.",
+   "about_ja": "トレド・ダウンタウンのラーメン店。ランチ営業、ケンゴの隣。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=17493579698852204063"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://katoramen.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(419) 469-8929",
+   "web": "http://katoramen.com/",
+   "hours": "Tue-Fri: 11AM-2:30PM; Sat: 11AM-4:30PM [Exception] 2026-12-24 to 2026-12-26: Closed [Exception] 2026-12-29 to 2027-01-02: Closed [Exception] 2027-01-05: Closed",
+   "lat": 41.6464607,
+   "lon": -83.5391152
+  },
+  {
+   "id": "oh-sakura-akron",
+   "name": "Sakura (Akron)",
+   "name_ja": "さくら（アクロン）",
+   "category": "food",
+   "region": "ohio",
+   "address": "3900 Medina Rd Ste x, Akron, OH 44333",
+   "about": "Sushi restaurant on Medina Road in Fairlawn/Akron with Japanese entrees and a bar.",
+   "about_ja": "アクロンのメディナ通りにある寿司店。日本料理とバーあり。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=18303918632816599273"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.go2sakuraakron.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(330) 670-0288",
+   "web": "https://www.go2sakuraakron.com/",
+   "hours": "Mon-Thu: 11AM-2:30PM, 4:30-9:30PM; Fri-Sat: 11AM-2:30PM, 4:30-10:30PM; Sun: 12-2:30PM, 4:30-9:30PM",
+   "lat": 41.1342667,
+   "lon": -81.6383222
+  },
+  {
+   "id": "oh-noodle-king",
+   "name": "Noodle King",
+   "name_ja": "ヌードル・キング",
+   "category": "food",
+   "region": "ohio",
+   "address": "3900 Medina Rd W, Akron, OH 44333",
+   "about": "Ramen and pho restaurant on Medina Road, Akron.",
+   "about_ja": "アクロン、メディナ通りのラーメンとフォーの店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=7646837124807228331"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://noodlekingakron.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(330) 576-3166",
+   "web": "http://noodlekingakron.com/",
+   "hours": "Mon-Sun: 11:30AM-9PM",
+   "lat": 41.134275,
+   "lon": -81.6384088
+  },
+  {
+   "id": "oh-maki-cf",
+   "name": "Maki House Cuyahoga Falls",
+   "name_ja": "マキハウス カヤホガフォールズ店",
+   "category": "food",
+   "region": "ohio",
+   "address": "2022 Portage Trail, Cuyahoga Falls, OH 44223",
+   "about": "Ramen, sushi, teriyaki bowls and boba in Cuyahoga Falls, next to Akron.",
+   "about_ja": "アクロン隣接カヤホガフォールズのラーメン、寿司、照り焼き丼、タピオカの店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=1186483996267883265"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "http://makihouseohio.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(234) 231-1502",
+   "web": "http://makihouseohio.com/",
+   "hours": "[Maki House Cuyahoga Falls] Mon-Sun: 11AM-9PM / [Online Service Hours] Mon-Sun: 11AM-9PM",
+   "lat": 41.1481737,
+   "lon": -81.5074571
+  },
+  {
+   "id": "oh-umami-noodle",
+   "name": "Umami Noodle",
+   "name_ja": "うまみヌードル",
+   "category": "food",
+   "region": "ohio",
+   "address": "677 Howe Ave, Cuyahoga Falls, OH 44221",
+   "about": "Counter-service ramen shop in Cuyahoga Falls, next to Akron.",
+   "about_ja": "アクロン隣接カヤホガフォールズのカウンター式ラーメン店。",
+   "sources": [
+    {
+     "label": "Google Maps listing (checked 2026-12-21)",
+     "url": "https://maps.google.com/maps?cid=3251695126737882817"
+    },
+    {
+     "label": "Official site / ordering page",
+     "url": "https://www.umami-noodle.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(330) 849-5022",
+   "web": "https://www.umami-noodle.com/",
+   "hours": "Tue-Sat: 11AM-9PM; Sun: 12-9PM",
+   "lat": 41.1201699,
+   "lon": -81.4746484
+  },
+  {
+   "id": "omiya-bonsai-art-museum",
+   "name": "Omiya Bonsai Art Museum, Saitama",
+   "name_ja": "さいたま市大宮盆栽美術館",
+   "category": "culture",
+   "region": "japan",
+   "address": "2-24-3 Toro-cho, Kita-ku, Saitama City, Saitama 331-0804",
+   "about": "City-run museum of bonsai masterpieces, bonsai pots and art, next to the historic Omiya Bonsai Village nurseries.",
+   "about_ja": "盆栽の名品や鉢、盆栽を描いた美術品を展示する市立美術館。大宮盆栽村のすぐそばにあります。",
+   "sources": [
+    {
+     "label": "Omiya Bonsai Art Museum: Access & Admission (official)",
+     "url": "https://bonsai-art-museum.jp/en/access"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒331-0804 埼玉県さいたま市北区土呂町2-24-3",
+   "phone": "048-780-2091",
+   "web": "https://bonsai-art-museum.jp/en/",
+   "hours": "9:00-16:30 (Mar-Oct), 9:00-16:00 (Nov-Feb); last entry 30 min before close. Closed Thursdays (except holidays) and Dec 29-Jan 3."
+  },
+  {
+   "id": "railway-museum-saitama",
+   "name": "The Railway Museum",
+   "name_ja": "鉄道博物館",
+   "category": "culture",
+   "region": "japan",
+   "address": "3-47 Onari-cho, Omiya-ku, Saitama City, Saitama 330-0852",
+   "about": "JR East Railway Culture Foundation museum opened in 2007, with full-size historic trains, shinkansen and driving simulators.",
+   "about_ja": "2007年開館。実物の歴史的車両や新幹線、運転シミュレーターがそろう鉄道の博物館です。",
+   "sources": [
+    {
+     "label": "Wikipedia: Railway Museum (Saitama)",
+     "url": "https://en.wikipedia.org/wiki/Railway_Museum_(Saitama)"
+    },
+    {
+     "label": "Railway Museum (official)",
+     "url": "https://www.railway-museum.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒330-0852 埼玉県さいたま市大宮区大成町3-47",
+   "web": "https://www.railway-museum.jp/",
+   "lat": 35.92111,
+   "lon": 139.61806
+  },
+  {
+   "id": "musashi-ichinomiya-hikawa-shrine",
+   "name": "Musashi Ichinomiya Hikawa Shrine (Omiya)",
+   "name_ja": "武蔵一宮 氷川神社",
+   "category": "culture",
+   "region": "japan",
+   "address": "1-407 Takahana-cho, Omiya-ku, Saitama City, Saitama",
+   "about": "Head shrine of Musashi Province, recorded by 901 and visited by Emperor Meiji in 1868; Omiya ('great shrine') is named for it. Long tree-lined approach.",
+   "about_ja": "武蔵国一宮。901年の記録に名が見え、1868年に明治天皇が参拝。「大宮」の地名の由来で、長いケヤキ並木の参道で知られます。",
+   "sources": [
+    {
+     "label": "Wikipedia: Hikawa Shrine (Saitama)",
+     "url": "https://en.wikipedia.org/wiki/Hikawa_Shrine_(Saitama)"
+    },
+    {
+     "label": "Hikawa Shrine (official)",
+     "url": "https://musashiichinomiya-hikawa.or.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "埼玉県さいたま市大宮区高鼻町1-407",
+   "web": "https://musashiichinomiya-hikawa.or.jp/",
+   "lat": 35.91667,
+   "lon": 139.62944
+  },
+  {
+   "id": "chichibu-shrine",
+   "name": "Chichibu Shrine",
+   "name_ja": "秩父神社",
+   "category": "culture",
+   "region": "japan",
+   "address": "1-3 Banba-machi, Chichibu, Saitama 368-0041",
+   "about": "Ancient shrine of the Chichibu region, home of the Chichibu Night Festival each December; carved Edo-period hall.",
+   "about_ja": "秩父地方の古社で、毎年12月の秩父夜祭の舞台。江戸時代の彫刻が施された社殿があります。",
+   "sources": [
+    {
+     "label": "Wikipedia: Chichibu Shrine",
+     "url": "https://en.wikipedia.org/wiki/Chichibu_Shrine"
+    },
+    {
+     "label": "Chichibu Shrine (official)",
+     "url": "https://www.chichibu-jinja.or.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒368-0041 埼玉県秩父市番場町1-3",
+   "web": "https://www.chichibu-jinja.or.jp/",
+   "lat": 35.9975,
+   "lon": 139.08417
+  },
+  {
+   "id": "fukushuen-garden",
+   "name": "Fukushu-en Garden",
+   "name_ja": "福州園",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "2-29-19 Kume, Naha, Okinawa",
+   "about": "Chinese garden in Naha's Kume area, opened in 1992 for the 10th anniversary of Naha's sister-city tie with Fuzhou, China. Built with Fuzhou wood and stone by Fuzhou craftsmen: pond and bridges, koi, a waterfall with a cave, and a lookout pavilion.",
+   "about_ja": "那覇市久米にある中国式庭園。福州市との友好都市締結10周年を記念して1992年に開園しました。福州の木材や石を使い、福州の職人が造園。池と橋、鯉、洞窟のある滝、庭園を見渡せる東屋があります。",
+   "sources": [
+    {
+     "label": "NAVITIME Japan Travel: Fukushu-en garden",
+     "url": "https://japantravel.navitime.com/en/area/jp/spot/02301-1300668/"
+    },
+    {
+     "label": "Wikipedia: Fukushuen",
+     "url": "https://en.wikipedia.org/wiki/Fukush%C5%ABen"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市久米2-29-19",
+   "phone": "098-943-6978",
+   "hours": "9:00-21:00, last entry 20:30; closed Wednesdays (next day if Wednesday is a holiday) per NAVITIME. Wikipedia lists 9:00-18:00, so confirm before visiting.",
+   "lat": 26.21797,
+   "lon": 127.675943
+  },
+  {
+   "id": "okinawa-shrine",
+   "name": "Okinawa Shrine (Okinawa-jinja)",
+   "name_ja": "沖縄神社",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "5 Shuri Torihori-cho, Naha, Okinawa",
+   "about": "Shinto shrine founded in the late Taisho era on the grounds of Shuri Castle, using the castle's main hall as its worship hall. Destroyed in the Battle of Okinawa in May 1945 and later rebuilt near Bengadake.",
+   "about_ja": "大正末期、首里城の正殿を拝殿として創建された神社。1945年5月の沖縄戦で焼失し、その後弁ヶ嶽付近に再建されました。",
+   "sources": [
+    {
+     "label": "Wikipedia: Okinawa Shrine",
+     "url": "https://en.wikipedia.org/wiki/Okinawa_Shrine"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市首里鳥堀町5",
+   "web": "http://jinjacho.naminouegu.jp/okinawajinja.html",
+   "lat": 26.2173917,
+   "lon": 127.7309639
+  },
+  {
+   "id": "sueyoshi-gu",
+   "name": "Sueyoshi-gu Shrine",
+   "name_ja": "末吉宮",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "Sueyoshi Park, Sueyoshi-cho, Shuri, Naha, Okinawa",
+   "about": "One of the Ryukyu Hassha, the eight shrines given special status by the Ryukyu royal government. Founded around 1456. Its main hall and stone steps were named a National Treasure in 1936; the stone approach is a prefectural cultural property. Walk from Giho or Shiritsu-Byoin-mae station on the Yui Rail.",
+   "about_ja": "琉球王府から特別な扱いを受けた琉球八社の一つ。1456年頃の創建。本殿と石段は1936年に国宝に指定され、石造りの参道は県指定有形文化財です。ゆいレール儀保駅または市立病院前駅から徒歩圏内。",
+   "sources": [
+    {
+     "label": "Jeepe: Ryukyu Hassha Sueyoshi-gu",
+     "url": "https://www.jeepe.jp/en/articles/ryukyu-hassha-sueyoshi-gu-2304"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市首里末吉町 末吉公園内"
+  },
+  {
+   "id": "futenma-gu",
+   "name": "Futenma-gu Shrine and Cave",
+   "name_ja": "普天満宮・洞窟",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "Futenma, Ginowan, Okinawa",
+   "about": "Shrine in Ginowan with a limestone cave behind it, one of the Ryukyu Hassha. The cave can be visited with the shrine office.",
+   "about_ja": "宜野湾市にある琉球八社の一つで、境内奥に鍾乳洞があります。",
+   "sources": [
+    {
+     "label": "NAVITIME Japan Travel: Futenmangu Shrine and Cave",
+     "url": "https://japantravel.navitime.com/en/area/jp/spot/02301-1803019"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宜野湾市普天間",
+   "phone": "098-892-3344"
   }
  ]
 }
