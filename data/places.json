@@ -13274,6 +13274,616 @@
    "web": "https://www.koza.ne.jp/",
    "hours": "Mon-Fri 8:30-19:00; Sat, Sun and holidays 10:00-18:00",
    "fax": "098-989-5567"
+  },
+  {
+   "id": "miyakojima-kaihoukan",
+   "name": "Miyakojima Kaihoukan (Asobi Town)",
+   "name_ja": "宮古島海宝館 アソビタウン",
+   "category": "family",
+   "region": "okinawa",
+   "address": "591-1 Hora, Gusukube, Miyakojima City, Okinawa 906-0101",
+   "about": "Seashell museum and play-and-eat complex near Cape Higashi-Hennazaki, with a sea-view restaurant upstairs.",
+   "about_ja": "東平安名崎の近くにある貝の博物館。体験や食事も楽しめ、2階には海を望むレストランがあります。",
+   "sources": [
+    {
+     "label": "Kaihoukan official site",
+     "url": "https://kaihoukan.co.jp/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Three Days on Miyako Island",
+     "url": "https://visitokinawajapan.com/?p=17367"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒906-0101 沖縄県宮古島市城辺字保良591-1",
+   "phone": "0980-77-2323",
+   "web": "https://kaihoukan.co.jp/",
+   "hours": "9:00-17:00, open year-round"
+  },
+  {
+   "id": "miyakojima-taiken-craft-village",
+   "name": "Miyakojima City Traditional Crafts Village",
+   "name_ja": "宮古島市体験工芸村",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1166-286 Higashinakasonesoe, Hirara, Miyakojima City, Okinawa 906-0011 (inside Miyakojima City Tropical Botanical Garden)",
+   "about": "Hands-on workshops in Miyako crafts: weaving and dyeing, pottery, shell craft, grass-woven folk tools and Ryukyu costume.",
+   "about_ja": "織物・染物、陶芸、貝細工、民具づくり、琉装体験など宮古の伝統工芸を体験できる工房村です。",
+   "sources": [
+    {
+     "label": "Crafts Village official site",
+     "url": "https://miyakotaiken.com/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Three Days on Miyako Island",
+     "url": "https://visitokinawajapan.com/?p=17367"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒906-0011 宮古島市平良東仲宗根添1166-286 宮古島市熱帯植物園内",
+   "phone": "0980-73-4111",
+   "web": "https://miyakotaiken.com/",
+   "hours": "10:00-18:00, Monday-Sunday"
+  },
+  {
+   "id": "miyakojima-botanical-garden",
+   "name": "Miyakojima City Tropical Botanical Garden",
+   "name_ja": "宮古島市熱帯植物園",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Higashinakasonesoe, Hirara, Miyakojima City, Okinawa (same grounds as the Crafts Village, 1166-286)",
+   "about": "Free city-run garden of tropical and subtropical plants in Hirara; phone is the city tourism and commerce department.",
+   "about_ja": "平良にある市営の熱帯植物園で、入園無料。電話は市の観光商工担当課です。",
+   "sources": [
+    {
+     "label": "Miyakojima City Botanical Garden (English page)",
+     "url": "http://www3.miyakojima.ed.jp/shokubutsuen/english/index.htm"
+    },
+    {
+     "label": "Crafts Village official site (address of garden grounds)",
+     "url": "https://miyakotaiken.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市平良東仲宗根添（体験工芸村と同じ敷地、1166-286）",
+   "phone": "0980-76-3184",
+   "web": "http://www3.miyakojima.ed.jp/shokubutsuen/english/index.htm",
+   "hours": "Open every day; free admission"
+  },
+  {
+   "id": "yukishio-museum",
+   "name": "Yukishio Museum",
+   "name_ja": "雪塩ミュージアム",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "870-1 Kugai, Hirara, Miyakojima City, Okinawa 906-0015 (operating company address; museum is just before Ikema Bridge)",
+   "about": "Factory museum and shop for Miyako's powder-fine Yukishio sea salt, near Ikema Bridge; known for salt soft-serve.",
+   "about_ja": "池間大橋の手前にある、宮古島の「雪塩」の製塩所ミュージアム兼売店。雪塩ソフトが人気です。",
+   "sources": [
+    {
+     "label": "Yukishio Museum official site",
+     "url": "https://museum.yukishio.com/"
+    },
+    {
+     "label": "Miyakojima no Yukishio company site",
+     "url": "https://www.yukishio.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒906-0015 沖縄県宮古島市平良字久貝870-1（運営会社 株式会社宮古島の雪塩の所在地。ミュージアムは池間大橋の手前）",
+   "phone": "0980-72-5667",
+   "web": "https://museum.yukishio.com/",
+   "hours": "Apr-Aug 9:00-18:00; Sep-Mar 9:00-17:00; Jan 1 10:00-17:00"
+  },
+  {
+   "id": "alternative-farm-miyako",
+   "name": "Alternative Farm Miyako (sugarcane farm experience)",
+   "name_ja": "オルタナティブファーム宮古",
+   "category": "food",
+   "region": "okinawa",
+   "address": "53 Yonaha, Shimoji, Miyakojima City, Okinawa 906-0305",
+   "about": "Sugarcane farm offering hands-on farm experiences for visitors and selling its own brown-sugar syrup and jams.",
+   "about_ja": "サトウキビ農園での農業体験ができ、自家製の黒糖シロップやジャムも販売しています。",
+   "sources": [
+    {
+     "label": "Alternative Farm Miyako official site",
+     "url": "https://alternative-farm.com/taiken-overseas-visitors/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Three Days on Miyako Island",
+     "url": "https://visitokinawajapan.com/?p=17367"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒906-0305 沖縄県宮古島市下地与那覇53",
+   "phone": "090-7205-5199",
+   "web": "https://alternative-farm.com/taiken-overseas-visitors/"
+  },
+  {
+   "id": "cafe-nuis",
+   "name": "cafe nuis",
+   "name_ja": "cafe nuis（カフェ ニュイス）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "652-2 Fukuzato, Gusukube, Miyakojima City, Okinawa 906-0103",
+   "about": "Countryside cafe using Miyako ingredients and fresh-ground coffee; also sells its own soaps.",
+   "about_ja": "宮古島の食材を使ったメニューと挽きたてコーヒーのカフェ。オリジナル石鹸も販売しています。",
+   "sources": [
+    {
+     "label": "cafe nuis official site",
+     "url": "https://nuku-mori.jp/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Three Days on Miyako Island",
+     "url": "https://visitokinawajapan.com/?p=17367"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒906-0103 沖縄県宮古島市城辺字福里652番地2",
+   "phone": "0980-77-2154",
+   "web": "https://nuku-mori.jp/",
+   "hours": "7:30-16:00; closed Thursday and Friday"
+  },
+  {
+   "id": "nago-museum",
+   "name": "Nago Museum",
+   "name_ja": "名護博物館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "4-20-50 Onaka, Nago, Okinawa 905-0017",
+   "about": "Nago City's own museum of local history, nature and daily life in northern Okinawa.",
+   "about_ja": "名護市が運営する、やんばるの歴史・自然・暮らしを紹介する博物館です。",
+   "sources": [
+    {
+     "label": "Nago Museum, Nago City official site",
+     "url": "https://www.city.nago.okinawa.jp/museum/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0017 沖縄県名護市大中四丁目20番50号",
+   "phone": "0980-54-8875",
+   "web": "https://www.city.nago.okinawa.jp/museum/",
+   "fax": "0980-54-8876"
+  },
+  {
+   "id": "yaedake-sakura-no-mori-park",
+   "name": "Mount Yaedake and Yaedake Sakura no Mori Park",
+   "name_ja": "八重岳（八重岳桜の森公園）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "921 Namizato, Motobu, Kunigami District, Okinawa",
+   "about": "Okinawa Island's second-highest peak (453.4 m), lined with more than 7,000 Kanhi cherry trees; the Motobu Yaedake Cherry Blossom Festival in January is among Japan's earliest. The park has play equipment, rest areas and toilets.",
+   "about_ja": "標高453.4mの沖縄本島で2番目に高い山。約7,000本以上の寒緋桜が並び、1月の本部八重岳桜まつりは日本一早い桜まつりとして知られます。中腹の公園には遊具や休憩施設があります。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association: Yaedake",
+     "url": "https://www.motobu-ka.com/tourist_info/tourist_info-post-679/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町字並里921番地",
+   "phone": "0980-47-2700",
+   "web": "https://www.motobu-ka.com/tourist_info/tourist_info-post-679/"
+  },
+  {
+   "id": "yamazato-cone-karst",
+   "name": "Yamazato Cone Karst",
+   "name_ja": "山里の円錐カルスト",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Yamazato to Ōdō area along National Route 115, Motobu, Kunigami District, Okinawa",
+   "about": "Japan's only cone karst landscape: cone-shaped limestone hills about 200 million years old, which Route 115 winds between. No single street address; the source gives the district only.",
+   "about_ja": "国内唯一の円錐カルスト地形。約2億年前の石灰岩が溶け残った円錐状の丘が並び、国道115号線がその間を縫って走ります。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association: Yamazato cone karst",
+     "url": "https://www.motobu-ka.com/tourist_info/tourist_info-post-684/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町 山里〜大堂地区（国道115号線沿い）",
+   "web": "https://www.motobu-ka.com/tourist_info/tourist_info-post-684/"
+  },
+  {
+   "id": "minna-island",
+   "name": "Minna Island (Minna Beach)",
+   "name_ja": "水納島（水納ビーチ）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Minna Island, Motobu, Kunigami District, Okinawa (ferry from Toguchi Port, Motobu)",
+   "about": "Tiny crescent-shaped 'croissant island' about 3 km off Motobu, ringed by coral; about 15 minutes by the high-speed boat New Wing Minna from Toguchi Port. Minna Beach on the west side is the place for swimming and snorkeling.",
+   "about_ja": "本部の沖約3kmに浮かぶ三日月形の小さな島（クロワッサンアイランド）。渡久地港から高速船「ニューウィングみんな」で約15分。西側の水納ビーチがマリンレジャーにおすすめです。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association: Minna Island",
+     "url": "https://www.motobu-ka.com/tourist_info/tourist_info-post-690/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町 水納島（渡久地港から高速船）",
+   "web": "https://www.motobu-ka.com/tourist_info/tourist_info-post-690/"
+  },
+  {
+   "id": "motobu-tourism-association",
+   "name": "Motobu Tourism Association",
+   "name_ja": "本部町観光協会",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "881-1 Ōhama, Motobu, Kunigami District, Okinawa 905-0212",
+   "about": "Official tourism office for Motobu: events, restaurants (including the Okinawa Soba Road), activities, lodging and ferry info for Ie and Minna islands.",
+   "about_ja": "本部町の公式観光協会。イベント、飲食店（沖縄そば街道など）、アクティビティ、宿泊、伊江島・水納島フェリー情報を案内しています。",
+   "sources": [
+    {
+     "label": "Motobu Tourism Association official site",
+     "url": "https://www.motobu-ka.com/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0212 沖縄県本部町字大浜881-1",
+   "phone": "0980-47-3641",
+   "web": "https://www.motobu-ka.com/",
+   "hours": "Phone 9:00-17:00; may not answer on weekends and holidays (staff at events)",
+   "fax": "0980-47-3412"
+  },
+  {
+   "id": "valley-of-gangala",
+   "name": "Valley of Gangala",
+   "name_ja": "ガンガラーの谷",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "202 Maekawa, Tamagusuku, Nanjo City, Okinawa 901-0616",
+   "about": "Subtropical forest valley formed when a limestone cave collapsed long ago. Seen only on a reserved guided walk of about 1 km; the world's oldest known fish hook (about 23,000 years old) was found here. Tours start at the Cave Cafe; the bus stop is Gyokusendo-mae.",
+   "about_ja": "鍾乳洞が崩れてできた亜熱帯の森の谷。予約制ガイドツアー（約1km）でのみ入場できます。約2万3千年前の世界最古の釣り針が見つかった場所です。ツアーはケイブカフェから出発、最寄りは玉泉洞前バス停。",
+   "sources": [
+    {
+     "label": "Valley of Gangala official site",
+     "url": "https://www.gangala.com/en/"
+    },
+    {
+     "label": "Valley of Gangala access page",
+     "url": "https://www.gangala.com/access/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-0616 沖縄県南城市玉城字前川202番地",
+   "phone": "098-948-4192",
+   "web": "https://www.gangala.com/en/",
+   "hours": "Reservations 9:00-17:30, open every day. Entry by reserved guided tour only."
+  },
+  {
+   "id": "nanjo-local-products-center",
+   "name": "Nanjo City Local Products Center",
+   "name_ja": "南城市地域物産館",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "539 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "The city's own shop for Nanjo specialty foods and local crafts, near Sefa-utaki.",
+   "about_ja": "南城市の特産品や工芸品がそろう地域の物産館。斎場御嶽の近くです。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/115/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字久手堅539",
+   "phone": "098-949-1667",
+   "web": "https://www.nanji.okinawa/",
+   "hours": "9:00-18:00, open every day"
+  },
+  {
+   "id": "ou-island-imaiyu-market",
+   "name": "Ou Island Imaiyu Market",
+   "name_ja": "奥武島いまいゆ市場",
+   "category": "food",
+   "region": "okinawa",
+   "address": "19-9 Ou, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Fish market and visitor facility on Ou Island, the small island you can drive to that is known for Okinawan-style tempura stands.",
+   "about_ja": "車で渡れる奥武島の鮮魚市場・体験交流施設。沖縄風天ぷらの店でも知られる島です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/128/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字奥武19-9",
+   "phone": "098-948-7632 (Ou Island Fisheries Cooperative)",
+   "hours": "9:00-18:00, no regular closing day; the fresh fish stall may close in rough seas"
+  },
+  {
+   "id": "azama-kyodo-baiten",
+   "name": "Azama Community Store",
+   "name_ja": "あざま共同売店",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1141-1 Azama, Chinen, Nanjo City, Okinawa",
+   "about": "A village co-op store (kyodo baiten), a classic piece of everyday Okinawan life, in Azama.",
+   "about_ja": "地域で支える安座真の共同売店。沖縄の暮らしを感じられるお店です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/104/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市知念安座真1141-1",
+   "phone": "080-7040-8747",
+   "web": "https://www.facebook.com/azamabaiten/",
+   "hours": "6:30-18:00; irregular closing days (check Facebook or Instagram)"
+  },
+  {
+   "id": "tamagusuku-yaki",
+   "name": "Tamagusuku-yaki Pottery",
+   "name_ja": "玉城焼",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "90-4 Tamagusuku, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Pottery studio and shop with a red-tile roof and shisa lions out front; the owner trained in Kyoto Kiyomizu ware and at Tsuboya workshops.",
+   "about_ja": "赤瓦とシーサーが目印の焼き物の工房兼店舗。オーナーは京都の清水焼や壺屋の工房で修行しました。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/127/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城玉城90-4",
+   "phone": "098-949-7696",
+   "web": "https://www.tamagusukuyaki.com/",
+   "hours": "9:00-18:00, irregular closing days"
+  },
+  {
+   "id": "itanma-prawn-farm",
+   "name": "Itanma Live Kuruma Prawn Farm",
+   "name_ja": "活車海老の板馬養殖センター",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1198 Chinen, Chinen, Nanjo City, Okinawa",
+   "about": "Kuruma prawn farm on the Chinen Peninsula selling live prawns.",
+   "about_ja": "知念半島の車海老養殖センター。活きた車海老を販売しています。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/124/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字知名1198",
+   "phone": "098-947-0605",
+   "web": "https://itanma.jp/",
+   "hours": "Reception weekdays 9:00-17:00, weekends 10:00-16:00"
+  },
+  {
+   "id": "kanekobo-swordsmith",
+   "name": "Kanekobo Japanese Sword Forge",
+   "name_ja": "日本刀鍛錬所 兼工房",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1682-1 Ozato, Ozato, Nanjo City, Okinawa",
+   "about": "Working Japanese sword forge. The swordsmith makes small blades, finished by his wife with Ryukyu lacquer.",
+   "about_ja": "日本刀の鍛錬所。刀匠が打った小刀に、奥様が琉球漆を施した作品があります。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/92/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市大里字大城1682-1",
+   "phone": "098-945-9297",
+   "web": "https://kaneruor.jp/",
+   "hours": "10:00-17:00, irregular closing days"
+  },
+  {
+   "id": "shimazakeya",
+   "name": "Shimazakeya",
+   "name_ja": "農業生産法人 島酒家",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "234-4 Yakabu, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Farm company making dried farm and sea products from Okinawan ingredients and selling liquor.",
+   "about_ja": "沖縄の素材を使ったドライ農水産加工品の製造・卸売と酒類販売を行う企業です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/253/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字屋嘉部234-4",
+   "phone": "098-988-3588",
+   "web": "https://www.shimazakeya.com/",
+   "hours": "9:00-12:00 and 13:00-17:30; closed Saturday and Sunday, plus about two weekdays a month"
+  },
+  {
+   "id": "okinawa-soba-kintaro",
+   "name": "Okinawa Soba Kintaro",
+   "name_ja": "沖縄そば 金太郎",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1197 Funakoshi, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Okinawa soba shop with a pork-bone white broth, a large parking lot and a big dining room that suits groups.",
+   "about_ja": "とんこつベースの白濁スープの沖縄そば店。駐車場も店内も広く、団体にも便利です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/106/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字船越1197",
+   "phone": "098-988-3430",
+   "web": "https://okinawasoba-kintarou.jp/",
+   "hours": "11:00-17:00 (last order 16:30); closed Wednesday unless a holiday"
+  },
+  {
+   "id": "ryushin-soba",
+   "name": "Ryushin Soba",
+   "name_ja": "琉心そば",
+   "category": "food",
+   "region": "okinawa",
+   "address": "731-1 Nakama, Ozato, Nanjo City, Okinawa",
+   "about": "Okinawa soba shop in Ozato.",
+   "about_ja": "大里にある沖縄そばの店です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/107/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里字仲間731-1",
+   "phone": "098-946-7543",
+   "web": "https://ryushinsoba.ti-da.net/",
+   "hours": "11:00-15:00; closed Tuesday, Wednesday and New Year"
+  },
+  {
+   "id": "cheese-guy-okinawa",
+   "name": "The Cheese Guy (The Cheese Shop)",
+   "name_ja": "The Cheese Guy (The Cheese Shop)",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1155 Nakama, Ozato, Nanjo City, Okinawa",
+   "about": "Cheese shop in Ozato listed by the city tourism portal.",
+   "about_ja": "大里にあるチーズのお店。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/116/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市大里字仲間1155",
+   "phone": "090-2051-5188",
+   "web": "https://thecheeseguyinokinawa.com/ja",
+   "hours": "13:00-18:00"
+  },
+  {
+   "id": "takaesu-salt-hamahiga",
+   "name": "Takaesu Salt Works (Hamahiga Island Salt Workshop)",
+   "name_ja": "浜比嘉島の塩工房 高江洲製塩所",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1597 Katsuren-Higa, Uruma City, Okinawa",
+   "about": "Small salt works on Hamahiga Island using the traditional flowing-down salt field method. Free viewing; make your own salt and take it home in a salt pot.",
+   "about_ja": "浜比嘉島で昔ながらの「流下式塩田」による塩づくりを無料で見学できます。塩づくり体験では、できた塩をオリジナルの塩壺に入れて持ち帰れます。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/hamahigasalt/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市勝連比嘉1597",
+   "phone": "098-977-8667",
+   "web": "http://hamahigasalt.com/",
+   "hours": "10:00-16:00 (salt-making experience until 15:00); closed Sat, Sun and holidays"
+  },
+  {
+   "id": "hanzaki-bingata",
+   "name": "Hanzaki Bingata (bingata dyeing workshop)",
+   "name_ja": "ハンザキビンガタ",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "2-15-14 Ishikawa-Akasaki, Uruma City, Okinawa",
+   "about": "Hands-on bingata, Okinawa's traditional stencil dyeing, in pop designs. Dye your own tote bag and take it home the same day.",
+   "about_ja": "沖縄の伝統工芸・紅型染めをポップなデザインで気軽に体験できます。オリジナルのトートバッグを染めて、その日のうちに持ち帰れます。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/hanzakibingata/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市石川赤崎2-15-14",
+   "phone": "080-6495-0902",
+   "web": "https://hanzakizome.shopinfo.jp/",
+   "hours": "Irregular; reserve at least two days ahead; irregular closing days (call to confirm)"
+  },
+  {
+   "id": "kaichu-chaya",
+   "name": "Kaichu Chaya (at Umi-no-Eki Ayahashi-kan, Kaichu Road)",
+   "name_ja": "海中茶屋（海の駅あやはし館）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Umi-no-Eki Ayahashi-kan 1F, 4 Yonashiro-Yahi, Uruma City, Okinawa 904-2427",
+   "about": "Ocean-view cafe on the Kaichu Road sea causeway. Okinawa soba with noodles made with local Katsuren mozuku seaweed, plus curry, taco rice and desserts.",
+   "about_ja": "海中道路の「海の駅あやはし館」にある全席オーシャンビューのカフェレストラン。勝連産もずくを練り込んだ沖縄そばのほか、カレーやタコライス、自家製デザートも楽しめます。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/kaichuchaya/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-2427 沖縄県うるま市与那城屋平4番地 海の駅あやはし館1階",
+   "phone": "070-3801-8884",
+   "web": "https://ryukyu-pro.com/",
+   "hours": "10:30-21:00 (last order 20:30); may change with weather and season; open daily"
+  },
+  {
+   "id": "ryukyu-glass-mitsuboshi",
+   "name": "Ryukyu Glass Studio Mitsuboshi (Three Stars)",
+   "name_ja": "琉球ガラス工房 三ツ星",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "291 Yonashiro-Teruma, Uruma City, Okinawa",
+   "about": "Seaside studio where you blow your own Ryukyu glass piece with staff help. No age limit, from small children to grandparents.",
+   "about_ja": "海の見える工房で琉球ガラスの吹きガラスを体験できます。年齢制限はなく、小さなお子さまから年配の方までスタッフがしっかりサポートします。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/ryukyu-glasskobothreestars/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市与那城照間291",
+   "phone": "098-989-6354",
+   "web": "https://r.goope.jp/mitubosi",
+   "hours": "Reception 10:00-15:00; closed Sat and Sun (occasional extra closures)"
+  },
+  {
+   "id": "tsuken-island-sea-crews",
+   "name": "Tsuken Island Sea Crews",
+   "name_ja": "津堅島シークルーズ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2629-4 Katsuren-Tsuken, Uruma City, Okinawa (Tsuken Island)",
+   "about": "Beach activities, marine sports and hands-free BBQ on quiet Tsuken Island, about 15 minutes by fast boat or 30 by ferry from Heshikiya Port.",
+   "about_ja": "平敷屋港から高速船で約15分、フェリーで約30分の津堅島で、マリンスポーツや手ぶらBBQが楽しめます。観光地化されていない穴場の離島です。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/tsuken-island-sea-crews/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市勝連津堅2629-4",
+   "phone": "098-978-7008",
+   "web": "https://sea-crews.com/",
+   "hours": "8:00-17:00 (last order 16:30); open daily; marine activities closed November to March"
+  },
+  {
+   "id": "umi-cafe-urutama",
+   "name": "Umi Cafe Urutama",
+   "name_ja": "海カフェ うるたま",
+   "category": "food",
+   "region": "okinawa",
+   "address": "TERUMA eastcoast 2F, 1860-1 Yonashiro-Teruma, Uruma City, Okinawa",
+   "about": "Seaside egg-dish cafe using Okinawa eggs, with glass walls facing the east coast and a kids' space.",
+   "about_ja": "沖縄県産の卵を使った卵料理のシーサイドカフェ。全面ガラス張りで東海岸の絶景を一望でき、キッズスペースもあります。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/urutama/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市与那城照間1860-1 TERUMA eastcost 2F",
+   "phone": "098-989-5740",
+   "web": "https://teruma-bbq.com/urutama/",
+   "hours": "11:00-17:00 (varies by season); closed Mondays (Tuesday if Monday is a holiday) and year-end holidays"
   }
  ]
 }
