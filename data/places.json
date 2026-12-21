@@ -4767,12 +4767,18 @@
     {
      "label": "Ufugi official (English)",
      "url": "https://www.ufugi-yambaru.com/english/?p=30"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Yambaru Wildlife Conservation Center (国頭村)",
+     "url": "https://www.openstreetmap.org/relation/17033931"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡国頭村字比地263-1",
    "phone": "0980-50-1025",
-   "web": "https://www.ufugi-yambaru.com/english/"
+   "web": "https://www.ufugi-yambaru.com/english/",
+   "lat": 26.7282341,
+   "lon": 128.1793239
   },
   {
    "id": "ta-taki-falls",
@@ -4884,10 +4890,16 @@
     {
      "label": "GLTJP – Bise Fukugi Tree-lined Path",
      "url": "https://gltjp.com/en/directory/item/15394"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Bise Fukugi (tourism attraction, 備瀬, 本部町)",
+     "url": "https://www.openstreetmap.org/node/5895799085"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "〒905-0207 沖縄県国頭郡本部町備瀬"
+   "address_ja": "〒905-0207 沖縄県国頭郡本部町備瀬",
+   "lat": 26.7028431,
+   "lon": 127.88057
   },
   {
    "id": "cape-zanpa",
@@ -7623,12 +7635,18 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Okuma Beach Visitor's Center",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&limit=2&q=Okuma%20Beach%2C%20Kunigami"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡国頭村字奥間913",
    "phone": "0980-41-2222",
-   "web": "http://okuma-resort.com/"
+   "web": "http://okuma-resort.com/",
+   "lat": 26.7420316,
+   "lon": 128.1564856
   },
   {
    "id": "manza-beach",
@@ -7659,11 +7677,17 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 万座ビーチ (beach)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&limit=2&q=%E4%B8%87%E5%BA%A7%E3%83%93%E3%83%BC%E3%83%81"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡恩納村瀬良垣2260",
-   "web": "https://www.anaintercontinental-manza.jp/en/"
+   "web": "https://www.anaintercontinental-manza.jp/en/",
+   "lat": 26.5062117,
+   "lon": 127.8591639
   },
   {
    "id": "sunmarina-beach",
@@ -7686,10 +7710,16 @@
     {
      "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
      "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: サンマリナビーチ (beach, 冨着)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&limit=2&q=%E3%82%B5%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%93%E3%83%BC%E3%83%81"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡恩納村冨着66-1"
+   "address_ja": "沖縄県国頭郡恩納村冨着66-1",
+   "lat": 26.4621228,
+   "lon": 127.8116946
   },
   {
    "id": "azama-sansan-beach",
@@ -7708,10 +7738,16 @@
     {
      "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
      "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: あざまサンサンビーチ (beach)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&limit=2&q=%E3%81%82%E3%81%96%E3%81%BE%E3%82%B5%E3%83%B3%E3%82%B5%E3%83%B3%E3%83%93%E3%83%BC%E3%83%81"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県南城市知念安座真1141-3"
+   "address_ja": "沖縄県南城市知念安座真1141-3",
+   "lat": 26.178103,
+   "lon": 127.8292462
   },
   {
    "id": "nishibama-beach",
@@ -7730,10 +7766,16 @@
     {
      "label": "Rurubu - Kerama beaches (2026 info still being checked)",
      "url": "https://rurubu.jp/andmore/article/3325?page=6"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 北浜ビーチ (beach, 阿嘉)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&limit=2&q=%E3%83%8B%E3%82%B7%E3%83%90%E3%83%9E%E3%83%93%E3%83%BC%E3%83%81"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県島尻郡座間味村阿嘉"
+   "address_ja": "沖縄県島尻郡座間味村阿嘉",
+   "lat": 26.2014302,
+   "lon": 127.2877251
   },
   {
    "id": "oh-osu-institute-for-japanese-studies",
@@ -7781,11 +7823,17 @@
     {
      "label": "Consulate-General of Japan in Detroit, Ohio Japanese course survey, Fall 2024",
      "url": "https://www.detroit.us.emb-japan.go.jp/files/100659857.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Clifton Court Hall (building), 2800 Clifton Ave",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&q=Clifton%20Court%20Hall%2C%20Cincinnati"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(513) 556-2735",
-   "web": "https://www.artsci.uc.edu/programs-degrees/minor-and-certificates/japanese-language-culture.html"
+   "web": "https://www.artsci.uc.edu/programs-degrees/minor-and-certificates/japanese-language-culture.html",
+   "lat": 39.1331067,
+   "lon": -84.5196632
   },
   {
    "id": "ky-jls-greater-cincinnati",
@@ -7921,11 +7969,17 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 残波ビーチ (beach, 宇座)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&limit=2&q=%E6%AE%8B%E6%B3%A2%E3%83%93%E3%83%BC%E3%83%81"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡読谷村宇座1933",
-   "web": "https://grand-mercure-okinawacapezanpa-resort.jp/en/"
+   "web": "https://grand-mercure-okinawacapezanpa-resort.jp/en/",
+   "lat": 26.4353402,
+   "lon": 127.7159846
   },
   {
    "id": "beach-ginowan-tropical",
@@ -8029,10 +8083,16 @@
     {
      "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
      "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: ニライビーチ (beach, 儀間)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&limit=2&q=%E3%83%8B%E3%83%A9%E3%82%A4%E3%83%93%E3%83%BC%E3%83%81"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県中頭郡読谷村儀間833"
+   "address_ja": "沖縄県中頭郡読谷村儀間833",
+   "lat": 26.4133427,
+   "lon": 127.7150376
   },
   {
    "id": "beach-naminoue",
@@ -8121,11 +8181,17 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: あざまサンサンビーチ (beach)",
+     "url": "https://www.openstreetmap.org/relation/7004815"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市知念安座真1141-3",
-   "web": "https://azamasunsunbeach.com/"
+   "web": "https://azamasunsunbeach.com/",
+   "lat": 26.178103,
+   "lon": 127.8292462
   },
   {
    "id": "beach-emerald",
@@ -8230,11 +8296,17 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: ムーンビーチ (beach)",
+     "url": "https://www.openstreetmap.org/way/397191208"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡恩納村前兼久1203",
-   "web": "https://www.moonbeach.co.jp/en/"
+   "web": "https://www.moonbeach.co.jp/en/",
+   "lat": 26.4509406,
+   "lon": 127.8020918
   },
   {
    "id": "beach-tiger",
@@ -8279,11 +8351,17 @@
     {
      "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
      "url": "https://visitokinawajapan.com/?p=1822"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: ナビービーチ (beach)",
+     "url": "https://www.openstreetmap.org/way/232021419"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡恩納村恩納419-4",
-   "web": "https://www.nabee.info/"
+   "web": "https://www.nabee.info/",
+   "lat": 26.5033304,
+   "lon": 127.8588741
   },
   {
    "id": "beach-kouri",
@@ -8310,10 +8388,16 @@
     {
      "label": "Rurubu - Okinawa beaches 2026 (north)",
      "url": "https://rurubu.jp/andmore/article/3325?page=2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 古宇利ビーチ (beach)",
+     "url": "https://www.openstreetmap.org/way/188840519"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡今帰仁村古宇利"
+   "address_ja": "沖縄県国頭郡今帰仁村古宇利",
+   "lat": 26.694528,
+   "lon": 128.0209461
   },
   {
    "id": "heiwa-dori",
@@ -8328,10 +8412,16 @@
     {
      "label": "GPSmyCity: Heiwadori",
      "url": "https://www.gpsmycity.com/attractions/heiwadori-62390.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 平和通り (pedestrian street)",
+     "url": "https://www.openstreetmap.org/way/48289716"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県那覇市（国際通りから入る）"
+   "address_ja": "沖縄県那覇市（国際通りから入る）",
+   "lat": 26.2149791,
+   "lon": 127.6887662
   },
   {
    "id": "sakaemachi-market",
@@ -8346,11 +8436,17 @@
     {
      "label": "Enjoy Okinawa (Cerulean Blue): Sakaemachi Market",
      "url": "https://enjoyokinawa.cerulean-blue.co.jp/en/tourism/39"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 栄町市場 (marketplace)",
+     "url": "https://www.openstreetmap.org/way/1485648863"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市安里",
-   "hours": "Varies by shop"
+   "hours": "Varies by shop",
+   "lat": 26.2172437,
+   "lon": 127.6970365
   },
   {
    "id": "depot-island",
@@ -8635,6 +8731,10 @@
     {
      "label": "Okinawa MICE Navi: Zuisen Distillery",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-131/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市首里崎山町一丁目３５番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E9%A6%96%E9%87%8C%E5%B4%8E%E5%B1%B1%E7%94%BA1-35"
     }
    ],
    "checked": "2026-12-21",
@@ -8642,7 +8742,9 @@
    "phone": "098-884-1968",
    "web": "http://www.zuisen.co.jp",
    "hours": "9:00-17:20; closed 2nd and 4th Saturdays, Sundays, public holidays",
-   "fax": "098-886-5969"
+   "fax": "098-886-5969",
+   "lat": 26.215097,
+   "lon": 127.720818
   },
   {
    "id": "masahiro-distillery",
@@ -8657,6 +8759,10 @@
     {
      "label": "Okinawa MICE Navi: Masahiro Distillery",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-132/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県糸満市西崎町五丁目８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%B3%B8%E6%BA%80%E5%B8%82%E8%A5%BF%E5%B4%8E%E7%94%BA5-8-7"
     }
    ],
    "checked": "2026-12-21",
@@ -8664,7 +8770,9 @@
    "phone": "098-994-8080",
    "web": "http://www.masahiro.co.jp/",
    "hours": "9:30-17:30, open daily",
-   "fax": "098-995-0800"
+   "fax": "098-995-0800",
+   "lat": 26.14323,
+   "lon": 127.65432
   },
   {
    "id": "chuko-distillery",
@@ -8679,6 +8787,10 @@
     {
      "label": "Okinawa MICE Navi: Chuko Shuzou",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-133/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県豊見城市伊良波５５６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E8%B1%8A%E8%A6%8B%E5%9F%8E%E5%B8%82%E4%BC%8A%E8%89%AF%E6%B3%A2556-2"
     }
    ],
    "checked": "2026-12-21",
@@ -8686,7 +8798,9 @@
    "phone": "098-851-8813",
    "web": "http://www.chuko-awamori.com/",
    "hours": "9:00-18:00",
-   "fax": "098-851-8814"
+   "fax": "098-851-8814",
+   "lat": 26.174126,
+   "lon": 127.666893
   },
   {
    "id": "kamimura-distillery",
@@ -8701,6 +8815,10 @@
     {
      "label": "Okinawa MICE Navi: Kamimura Distillery",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-134/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県うるま市石川嘉手苅５７０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E7%9F%B3%E5%B7%9D%E5%98%89%E6%89%8B%E8%8B%85570"
     }
    ],
    "checked": "2026-12-21",
@@ -8708,7 +8826,9 @@
    "phone": "098-964-7628",
    "web": "http://www.kamimura-shuzo.co.jp",
    "hours": "10:00-17:00, last tour 16:00",
-   "fax": "098-964-7627"
+   "fax": "098-964-7627",
+   "lat": 26.422653,
+   "lon": 127.809601
   },
   {
    "id": "sakiyama-distillery",
@@ -8748,6 +8868,10 @@
     {
      "label": "Okinawa Island Guide: Helios Distillery",
      "url": "https://www.oki-islandguide.com/attractions/helios-distillery-co-ltd"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県名護市許田４０５番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E8%A8%B1%E7%94%B0405"
     }
    ],
    "checked": "2026-12-21",
@@ -8755,7 +8879,9 @@
    "phone": "0980-50-9686",
    "web": "http://helios-syuzo.co.jp",
    "hours": "9:00-18:00",
-   "fax": "0980-52-0878"
+   "fax": "0980-52-0878",
+   "lat": 26.538204,
+   "lon": 127.962738
   },
   {
    "id": "yoneshima-distillery",
@@ -8770,6 +8896,10 @@
     {
      "label": "Okinawa MICE Navi: Yoneshima Shuzo",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-137/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 米島酒造 (brewery)",
+     "url": "https://www.openstreetmap.org/node/14067087538"
     }
    ],
    "checked": "2026-12-21",
@@ -8777,7 +8907,9 @@
    "phone": "098-985-2326",
    "web": "http://www.yonesima.jp",
    "hours": "9:00-17:00, closed Sundays",
-   "fax": "098-985-2328"
+   "fax": "098-985-2328",
+   "lat": 26.345546,
+   "lon": 126.7512613
   },
   {
    "id": "jacks-steak-house",
@@ -8796,11 +8928,17 @@
     {
      "label": "Gurunavi",
      "url": "https://gurunavi.com/en/f159100/rst"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市西一丁目７番３号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-7-3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市西1-7-3",
-   "hours": "11:00-22:00; closed Wednesday, last day of Okinawan Obon and New Year's Day"
+   "hours": "11:00-22:00; closed Wednesday, last day of Okinawan Obon and New Year's Day",
+   "lat": 26.212826,
+   "lon": 127.672546
   },
   {
    "id": "steak-house-88-tsuji",
@@ -8815,13 +8953,19 @@
     {
      "label": "Good Luck Trip (JA)",
      "url": "https://www.gltjp.com/ja/directory/item/13324/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県那覇市辻二丁目８番２１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%BE%BB2-8-21"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒900-0037 沖縄県那覇市辻2-8-21",
    "phone": "098-862-3553",
    "web": "http://s88.co.jp/tsuji.html",
-   "hours": "11:00-02:00 (last order 01:00); open daily"
+   "hours": "11:00-02:00 (last order 01:00); open daily",
+   "lat": 26.21772,
+   "lon": 127.6716
   },
   {
    "id": "seaside-drive-in",
@@ -8862,12 +9006,18 @@
     {
      "label": "Rurubu",
      "url": "https://rurubu.jp/andmore/spot/80042920"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県豊見城市田頭６６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E8%B1%8A%E8%A6%8B%E5%9F%8E%E5%B8%82%E7%94%B0%E9%A0%AD66-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県豊見城市田頭66-1",
    "phone": "098-856-1053",
-   "hours": "6:30-23:00; no regular closing day"
+   "hours": "6:30-23:00; no regular closing day",
+   "lat": 26.178864,
+   "lon": 127.660439
   },
   {
    "id": "ufuya",
@@ -8882,13 +9032,19 @@
     {
      "label": "Good Luck Trip (JA)",
      "url": "https://www.gltjp.com/ja/directory/item/13734/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県名護市中山９０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E4%B8%AD%E5%B1%B190"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒905-0004 沖縄県名護市中山90",
    "phone": "0980-53-0280",
    "web": "https://ufuya.com",
-   "hours": "Lunch 11:00-15:30, dinner 17:30-21:00; no regular closing day"
+   "hours": "Lunch 11:00-15:30, dinner 17:30-21:00; no regular closing day",
+   "lat": 26.621187,
+   "lon": 127.964134
   },
   {
    "id": "hamabe-no-chaya",
@@ -8903,13 +9059,19 @@
     {
      "label": "Good Luck Trip",
      "url": "https://www.gltjp.com/en/directory/item/18204/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市玉城玉城２番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E5%AD%97%E7%8E%89%E5%9F%8E2-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城字玉城2-1",
    "phone": "098-948-2073",
    "web": "https://sachibaru.jp/hamacha/",
-   "hours": "Mon-Fri 8:00-18:00 (food LO 17:00); Sat, Sun, holidays 8:00-19:00 (food LO 18:00); irregular holidays"
+   "hours": "Mon-Fri 8:00-18:00 (food LO 17:00); Sat, Sun, holidays 8:00-19:00 (food LO 18:00); irregular holidays",
+   "lat": 26.134945,
+   "lon": 127.781387
   },
   {
    "id": "tacos-ya-kokusai",
@@ -9231,11 +9393,17 @@
     {
      "label": "Okinawa Prefecture foreign-patient list (English)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市古波蔵四丁目１０番５５号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%8F%A4%E6%B3%A2%E8%94%B54-10-55"
     }
    ],
    "checked": "2026-12-21",
    "phone": "098-853-1200",
-   "web": "http://www.oki-kyo.jp"
+   "web": "http://www.oki-kyo.jp",
+   "lat": 26.196432,
+   "lon": 127.689613
   },
   {
    "id": "urasoe-general-hospital",
@@ -9250,11 +9418,17 @@
     {
      "label": "Okinawa Prefecture foreign-patient list (English)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県浦添市伊祖四丁目１６番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E4%BC%8A%E7%A5%964-16-1"
     }
    ],
    "checked": "2026-12-21",
    "phone": "098-878-0231",
-   "web": "https://jin-aikai.com/urasoe/"
+   "web": "https://jin-aikai.com/urasoe/",
+   "lat": 26.255072,
+   "lon": 127.723236
   },
   {
    "id": "chubu-tokushukai-hospital",
@@ -9319,11 +9493,17 @@
     {
      "label": "Okinawa Prefecture foreign-patient list (English)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県浦添市牧港１１９９番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E7%89%A7%E6%B8%AF1199"
     }
    ],
    "checked": "2026-12-21",
    "phone": "098-877-0575",
-   "web": "https://haku-ai.or.jp/en/"
+   "web": "https://haku-ai.or.jp/en/",
+   "lat": 26.267426,
+   "lon": 127.715851
   },
   {
    "id": "nakagami-hospital",
@@ -9363,11 +9543,17 @@
     {
      "label": "Okinawa Prefecture foreign-patient list (English)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県名護市宇茂佐１７１２番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E5%AE%87%E8%8C%82%E4%BD%901712-3"
     }
    ],
    "checked": "2026-12-21",
    "phone": "0980-54-1111",
-   "web": "http://www.hokubuishikai-hp.or.jp/"
+   "web": "http://www.hokubuishikai-hp.or.jp/",
+   "lat": 26.607536,
+   "lon": 127.966431
   },
   {
    "id": "oh-kent-isshinryu-karate-academy",
@@ -9522,7 +9708,7 @@
    "name_ja": "VFW（海外戦争復員兵協会）第9723支部 沖縄",
    "category": "military",
    "region": "okinawa",
-   "address": "OPC 556 Box 82, FPO AP 96386-9001 (U.S. military mailing address)",
+   "address": "OPC 556 Box 82, FPO AP 96386-9001",
    "about": "The Veterans of Foreign Wars post for Okinawa. Open to U.S. veterans who served overseas in combat or qualifying campaigns.",
    "about_ja": "沖縄にある米国の海外戦争復員兵協会（VFW）の支部です。海外の戦地や対象作戦で勤務した米国の退役軍人が入会できます。",
    "sources": [
@@ -10443,9 +10629,15 @@
     {
      "label": "MapQuest: One World Market Indianapolis",
      "url": "https://startpage.mapquest.com/us/indiana/one-world-market-261864902"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 8466 CASTLETON CORNER DR, INDIANAPOLIS, IN, 46250",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8466+Castleton+Corner+Dr%2C+Indianapolis%2C+IN+46250&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.910547861454,
+   "lon": -86.072517865832
   },
   {
    "id": "us-ebisu-pittsburgh",
@@ -10464,9 +10656,15 @@
     {
      "label": "MapQuest: Ebisu Pitt",
      "url": "https://startpage.mapquest.com/us/pennsylvania/ebisu-pitt-750130219"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 5846 FORBES AVE, PITTSBURGH, PA, 15217",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5846+Forbes+Ave%2C+Pittsburgh%2C+PA+15217&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.43798955642,
+   "lon": -79.921278190195
   },
   {
    "id": "oh-sora-cle",
@@ -10485,6 +10683,10 @@
     {
      "label": "Official site / ordering page",
      "url": "https://www.eatatsora.com/"
+    },
+    {
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
     }
    ],
    "checked": "2026-12-21",
@@ -11143,13 +11345,19 @@
     {
      "label": "Omiya Bonsai Art Museum: Access & Admission (official)",
      "url": "https://bonsai-art-museum.jp/en/access"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 大宮盆栽美術館, けやき通り, 盆栽町, 北区, さいたま市, 埼玉県, 331-0805, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%A4%A7%E5%AE%AE%E7%9B%86%E6%A0%BD%E7%BE%8E%E8%A1%93%E9%A4%A8&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒331-0804 埼玉県さいたま市北区土呂町2-24-3",
    "phone": "048-780-2091",
    "web": "https://bonsai-art-museum.jp/en/",
-   "hours": "9:00-16:30 (Mar-Oct), 9:00-16:00 (Nov-Feb); last entry 30 min before close. Closed Thursdays (except holidays) and Dec 29-Jan 3."
+   "hours": "9:00-16:30 (Mar-Oct), 9:00-16:00 (Nov-Feb); last entry 30 min before close. Closed Thursdays (except holidays) and Dec 29-Jan 3.",
+   "lat": 35.9285484,
+   "lon": 139.6335415
   },
   {
    "id": "railway-museum-saitama",
@@ -11286,10 +11494,16 @@
     {
      "label": "Jeepe: Ryukyu Hassha Sueyoshi-gu",
      "url": "https://www.jeepe.jp/en/articles/ryukyu-hassha-sueyoshi-gu-2304"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 末吉宮, 首里末吉町一丁目, 首里池端町, 那覇市, 沖縄県, 903-0801, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E6%9C%AB%E5%90%89%E5%AE%AE&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県那覇市首里末吉町 末吉公園内"
+   "address_ja": "沖縄県那覇市首里末吉町 末吉公園内",
+   "lat": 26.229356,
+   "lon": 127.7144617
   },
   {
    "id": "futenma-gu",
@@ -11327,11 +11541,17 @@
     {
      "label": "Tabi-mag: Urasoe Castle",
      "url": "https://tabi-mag.jp/on0202"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県浦添市仲間二丁目５３番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E4%BB%B2%E9%96%932-53-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県浦添市仲間2-53-1",
-   "phone": "098-876-1234 (Urasoe City Cultural Properties Division)"
+   "phone": "098-876-1234 (Urasoe City Cultural Properties Division)",
+   "lat": 26.249784,
+   "lon": 127.729645
   },
   {
    "id": "itokazu-gusuku",
@@ -11369,11 +11589,17 @@
     {
      "label": "NAVITIME Nanjo historic sites",
      "url": "https://www.navitime.co.jp/category/0705/47215/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 玉城城跡, グスクロード, 玉城仲村渠, 南城市, 沖縄県, 901-0602, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E7%8E%89%E5%9F%8E%E5%9F%8E%E8%B7%A1&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城",
-   "phone": "098-948-4660"
+   "phone": "098-948-4660",
+   "lat": 26.1442416,
+   "lon": 127.7806249
   },
   {
    "id": "chinen-gusuku",
@@ -11392,11 +11618,17 @@
     {
      "label": "Tabi-mag: Chinen Castle",
      "url": "https://tabi-mag.jp/on0236/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 知念城跡, 知念知念, 南城市, 沖縄県, 901-1501, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E7%9F%A5%E5%BF%B5%E5%9F%8E%E8%B7%A1&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市知念字知念1104-94",
-   "phone": "098-917-5374"
+   "phone": "098-917-5374",
+   "lat": 26.1604879,
+   "lon": 127.8120865
   },
   {
    "id": "gushikawa-gusuku-itoman",
@@ -11411,11 +11643,17 @@
     {
      "label": "Tabi-mag: Gushikawa Castle",
      "url": "https://tabi-mag.jp/on0034/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 具志川城跡, 県道3号線, 喜屋武, 糸満市, 沖縄県, 901-0354, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%85%B7%E5%BF%97%E5%B7%9D%E5%9F%8E%E8%B7%A1&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県糸満市喜屋武具志川",
-   "phone": "098-840-8111 (Itoman City Commerce and Tourism Division)"
+   "phone": "098-840-8111 (Itoman City Commerce and Tourism Division)",
+   "lat": 26.0803276,
+   "lon": 127.6645615
   },
   {
    "id": "agena-gusuku",
@@ -11430,11 +11668,17 @@
     {
      "label": "Rurubu: Agena Castle ruins",
      "url": "https://rurubu.jp/andmore/spot/80042943"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 安慶名城跡, 県道8号線, 安慶名三丁目, 安慶名, うるま市, 沖縄県, 904-2292, 日本",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%89%E6%85%B6%E5%90%8D%E5%9F%8E%E8%B7%A1&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市字安慶名（安慶名中央公園内）",
-   "phone": "098-923-7612 (Uruma City Tourism Promotion Division)"
+   "phone": "098-923-7612 (Uruma City Tourism Promotion Division)",
+   "lat": 26.3810118,
+   "lon": 127.850561
   },
   {
    "id": "oh-honda-marysville-auto",
@@ -11453,10 +11697,16 @@
     {
      "label": "Honda: Heritage Center (other facility tours not available)",
      "url": "https://corporate.honda.com/heritage-center"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Honda Marysville Auto Plant, Allen Township, Union County, Ohio, United States",
+     "url": "https://nominatim.openstreetmap.org/search?q=Honda+Marysville+Auto+Plant&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://manufacturing.honda.com/ohio/marysville-ohio/marysville-auto-plant/"
+   "web": "https://manufacturing.honda.com/ohio/marysville-ohio/marysville-auto-plant/",
+   "lat": 40.27945,
+   "lon": -83.5082946
   },
   {
    "id": "oh-honda-east-liberty",
@@ -11475,10 +11725,16 @@
     {
      "label": "Wikipedia: List of Honda facilities",
      "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Honda East Liberty Auto Plant, Perry Township, Logan County, Ohio, United States",
+     "url": "https://nominatim.openstreetmap.org/search?q=Honda+East+Liberty+Auto+Plant&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://ohio.honda.com/our-operations"
+   "web": "https://ohio.honda.com/our-operations",
+   "lat": 40.3263604,
+   "lon": -83.5443744
   },
   {
    "id": "oh-honda-anna-engine",
@@ -11493,10 +11749,16 @@
     {
      "label": "Honda Manufacturing: Anna Engine Plant",
      "url": "https://manufacturing.honda.com/ohio/anna-engine-plant/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Honda Anna Engine Plant, Franklin Township, Shelby County, Ohio, United States",
+     "url": "https://nominatim.openstreetmap.org/search?q=Honda+Anna+Engine+Plant&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://manufacturing.honda.com/ohio/anna-engine-plant/"
+   "web": "https://manufacturing.honda.com/ohio/anna-engine-plant/",
+   "lat": 40.3758687,
+   "lon": -84.1933507
   },
   {
    "id": "oh-honda-russells-point",
@@ -11537,10 +11799,16 @@
     {
      "label": "Wikipedia: List of Honda facilities",
      "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Performance Manufacturing Center, 2500, Honda Parkway, Pottersburg, Marysville, Allen Township, Union County, Ohio, 43040, United States",
+     "url": "https://nominatim.openstreetmap.org/search?q=Honda+Performance+Manufacturing+Center&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://ohio.honda.com/our-operations"
+   "web": "https://ohio.honda.com/our-operations",
+   "lat": 40.2797615,
+   "lon": -83.525528
   },
   {
    "id": "oh-honda-rd-raymond",
@@ -11559,10 +11827,16 @@
     {
      "label": "JobsOhio deck via JETRO",
      "url": "https://www.jetro.go.jp/ext_images/world/n_america/us/grassroots-seminar/pdf/JETRO-OHIO.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Honda R&D Americas Ohio Center;Honda PowerSports, 21001, State Route 739, Liberty Township, Union County, Ohio, 43067, United States",
+     "url": "https://nominatim.openstreetmap.org/search?q=Honda+R%26D+%28Raymond%29&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://ohio.honda.com/our-operations"
+   "web": "https://ohio.honda.com/our-operations",
+   "lat": 40.3020733,
+   "lon": -83.5302985
   },
   {
    "id": "oh-honda-jeffersonville-battery",
@@ -11577,9 +11851,15 @@
     {
      "label": "Wikipedia: List of Honda facilities",
      "url": "https://en.wikipedia.org/wiki/List_of_Honda_facilities"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: L-H Battery Company, 1, SR 729, Jeffersonville, Jefferson Township, Fayette County, Ohio, 43128, United States",
+     "url": "https://nominatim.openstreetmap.org/search?q=L-H+Battery+Company+Jeffersonville&format=json&limit=3"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.62504,
+   "lon": -83.5715604
   },
   {
    "id": "oh-yaskawa-motoman",
@@ -11598,11 +11878,17 @@
     {
      "label": "Motoman: May 2023 HQ expansion",
      "url": "https://www.motoman.com/en-us/about/media-center/news/may-2023/yaskawa-to-expand-robot-manufacturing-hq"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 100 AUTOMATION WAY, MIAMISBURG, OH, 45342",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=100+Automation+Way%2C+Miamisburg%2C+OH+45342&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "937-847-6200",
-   "web": "https://www.motoman.com/"
+   "web": "https://www.motoman.com/",
+   "lat": 39.59891016226,
+   "lon": -84.241979612661
   },
   {
    "id": "oh-fujitec-america",
@@ -11617,11 +11903,17 @@
     {
      "label": "ARCAT: Fujitec America",
      "url": "https://www.arcat.com/company/fujitec-america-inc-32644"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 7258 INNOVATION WAY, MASON, OH, 45040",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7258+Innovation+Way%2C+Mason%2C+OH+45040&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "513-932-8000",
-   "web": "https://www.fujitecamerica.com/"
+   "web": "https://www.fujitecamerica.com/",
+   "lat": 39.32873543045,
+   "lon": -84.289871313885
   },
   {
    "id": "tsushima-maru-memorial-museum",
@@ -12147,245 +12439,173 @@
    "lon": 139.483154
   },
   {
-   "id": "beach-chatan-sunset",
-   "name": "Chatan Park Sunset Beach",
-   "name_ja": "北谷公園サンセットビーチ",
-   "category": "nature",
-   "region": "okinawa",
-   "address": "2 Mihama, Chatan-cho, Nakagami-gun, Okinawa",
-   "about": "Man-made beach right behind Mihama American Village, known for sunsets over the East China Sea. Walk to shops and restaurants.",
-   "about_ja": "美浜アメリカンビレッジのすぐ裏にある人工ビーチ。東シナ海に沈む夕日で有名で、買い物や食事にも歩いて行けます。",
-   "sources": [
-    {
-     "label": "Visit Okinawa Japan (OCVB official guide): Chatan Park Sunset Beach",
-     "url": "https://visitokinawajapan.com/discover/beach-information/chatan-park-sunset-beach/"
-    },
-    {
-     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
-     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "沖縄県中頭郡北谷町美浜2",
-   "web": "https://dormy-hotels.com/resort/hotels/okinawa/sunsetbeach/"
-  },
-  {
-   "id": "beach-okuma",
-   "name": "Okuma Beach",
-   "name_ja": "オクマビーチ",
-   "category": "nature",
-   "region": "okinawa",
-   "address": "913 Okuma, Kunigami-son, Kunigami-gun, Okinawa",
-   "about": "White-sand resort beach in Kunigami in the Yanbaru north. Also home of the U.S. military's Okuma recreation area.",
-   "about_ja": "やんばる・国頭村にある白い砂浜のリゾートビーチ。ホテル宿泊者は入場無料です。",
-   "sources": [
-    {
-     "label": "Visit Okinawa Japan (OCVB official guide): Okuma Beach",
-     "url": "https://visitokinawajapan.com/discover/beach-information/okuma-beach/"
-    },
-    {
-     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
-     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡国頭村奥間913",
-   "web": "http://okuma-resort.com/"
-  },
-  {
-   "id": "beach-sesoko",
-   "name": "Sesoko Beach",
-   "name_ja": "瀬底ビーチ",
-   "category": "nature",
-   "region": "okinawa",
-   "address": "5583-1 Sesoko, Motobu-cho, Kunigami-gun, Okinawa",
-   "about": "Long natural beach on Sesoko Island, reached by bridge from Motobu; known for very clear water and sunsets.",
-   "about_ja": "本部町から橋で渡れる瀬底島の天然ビーチ。透明度の高い海と夕日で知られています。",
-   "sources": [
-    {
-     "label": "Visit Okinawa Japan (OCVB official guide): Sesoko Beach",
-     "url": "https://visitokinawajapan.com/discover/beach-information/sesoko-beach/"
-    },
-    {
-     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
-     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡本部町瀬底5583-1",
-   "web": "https://www.sesokobeach.jp/"
-  },
-  {
-   "id": "beach-manza",
-   "name": "Manza Beach",
-   "name_ja": "万座ビーチ",
-   "category": "nature",
-   "region": "okinawa",
-   "address": "2260 Seragaki, Onna-son, Kunigami-gun, Okinawa",
-   "about": "Resort beach at ANA InterContinental Manza in Onna, across the bay from Cape Manzamo.",
-   "about_ja": "恩納村のANAインターコンチネンタル万座ビーチリゾートのビーチ。万座毛の対岸にあります。",
-   "sources": [
-    {
-     "label": "Visit Okinawa Japan (OCVB official guide): Manza Beach",
-     "url": "https://visitokinawajapan.com/discover/beach-information/manza-beach/"
-    },
-    {
-     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
-     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡恩納村瀬良垣2260",
-   "web": "https://www.anaintercontinental-manza.jp/en/"
-  },
-  {
-   "id": "churaumi-aquarium",
-   "name": "Okinawa Churaumi Aquarium",
-   "name_ja": "沖縄美ら海水族館",
-   "category": "nature",
-   "region": "okinawa",
-   "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa 905-0206",
-   "about": "World-famous aquarium in Ocean Expo Park with whale sharks and manta rays in the giant Kuroshio Sea tank. Pairs well with a day of snorkeling at Sesoko or Minna Island nearby.",
-   "about_ja": "海洋博公園内の水族館。巨大水槽「黒潮の海」でジンベエザメやマンタを見られます。近くの瀬底島・水納島と組み合わせるのもおすすめ。",
-   "sources": [
-    {
-     "label": "Okinawa Churaumi Aquarium - Access",
-     "url": "https://churaumi.okinawa/en/guide/access/"
-    },
-    {
-     "label": "Coordinates: OpenStreetMap: 沖縄美ら海水族館, 石川, 本部町, 国頭郡, 沖縄県, 905-0206, 日本",
-     "url": "https://www.openstreetmap.org/way/378128429"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "〒905-0206 沖縄県国頭郡本部町石川424",
-   "phone": "0980-48-3748",
-   "web": "https://churaumi.okinawa/en/",
-   "lat": 26.6943689,
-   "lon": 127.878038
-  },
-  {
-   "id": "oh-jasco-japanese-learning",
-   "name": "Japan-America Society of Central Ohio (JASCO): Japanese Learning Program, Ohio Japan Bowl and Speech Contest",
-   "name_ja": "中央オハイオ日米協会（JASCO） 日本語習得プログラム・ジャパンボウル・スピーチコンテスト",
-   "category": "community",
-   "region": "ohio",
-   "address": "565 Metro Place S, Suite 300, Dublin, OH 43017",
-   "about": "Central Ohio's Japan-America Society. Runs a Japanese Learning Program, Language Meet-up conversation events, and two statewide contests every year: the Ohio Japan Bowl (high school Japan quiz; 2026 was held Feb. 14 at Marysville Early College High School) and the Ohio Japanese Language Speech Contest (2026 finals were at Ohio State, with awards for college, high school and best pronunciation). Watch the JASCO site for the next year's dates; applications have closed in February.",
-   "about_ja": "中央オハイオ日米協会。日本語プログラム、会話ミートアップ、高校生クイズ大会「オハイオ・ジャパンボウル」、日本語スピーチコンテストを毎年開催。",
-   "sources": [
-    {
-     "label": "JASCO home page",
-     "url": "https://www.jascentralohio.org"
-    },
-    {
-     "label": "OFLA list: 2026 Ohio Japan Bowl & Japanese Speech Contest",
-     "url": "https://groups.google.com/g/ofla/c/Zs5TBaFxKPc"
-    },
-    {
-     "label": "OSU EASC: 2026 Japanese Language Speech Contest",
-     "url": "https://easc.osu.edu/events/2026-japanese-language-speech-contest"
-    }
-   ],
-   "checked": "2026-12-21",
-   "web": "https://www.jascentralohio.org"
-  },
-  {
-   "id": "oh-jasgc-japanese-classes",
-   "name": "Japan America Society of Greater Cincinnati (JASGC) Japanese classes",
-   "name_ja": "シンシナティ日米協会 日本語クラス",
-   "category": "community",
-   "region": "ohio",
-   "address": "Pleasant Ridge Presbyterian Church, 5950 Montgomery Road, Cincinnati, OH 45213",
-   "about": "Multi-week adult Japanese classes by level. The 2022 Level 2 course met at this church (free parking) and cost $350 members / $450 non-members, with student rates of $175 / $225. Check jasgc.org for current classes, place and prices.",
-   "about_ja": "大人向けレベル別日本語クラス。最新の日程・会場・料金は協会サイトで確認。",
-   "sources": [
-    {
-     "label": "World Affairs Council of Cincinnati: Japanese Language Level 2 (2022 listing)",
-     "url": "https://globalcincinnati.org/event/japanese-language-level-2/"
-    }
-   ],
-   "checked": "2026-12-21",
-   "web": "https://jasgc.org/en/events/"
-  },
-  {
-   "id": "tacos-ya-chatan",
-   "name": "Tacos-ya (Chatan)",
-   "name_ja": "タコス屋 北谷店",
+   "id": "oh-oishi-cafe",
+   "name": "Oishi Cafe",
+   "name_ja": "おいしいカフェ",
    "category": "food",
-   "region": "okinawa",
-   "address": "1-5 Miyagi, Chatan, Okinawa",
-   "about": "Chatan branch of the taco and taco rice shop, near the American Village area.",
-   "about_ja": "タコスとタコライスの店の北谷店。",
+   "region": "ohio",
+   "address": "1541 E. 38th St., Cleveland, OH",
+   "about": "Quiet, intimate AsiaTown spot with made-to-order sushi.",
+   "about_ja": "アジアタウンにある静かな店。注文を受けてから握る寿司。",
    "sources": [
     {
-     "label": "Okinawa Island Guide",
-     "url": "https://www.oki-islandguide.com/food_and_drink/tacos-ya-2"
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県中頭郡北谷町宮城1-5",
-   "phone": "098-936-6866",
-   "hours": "11:30-22:00 (LO 21:45), open daily",
-   "lat": 26.32339775538643,
-   "lon": 127.75012073780647
+   "phone": "216-327-9671",
+   "web": "https://oishicafecleveland.com"
   },
   {
-   "id": "vfw-post-1054",
-   "name": "VFW Post 1054 (John C. Parker Memorial Post), Japan",
-   "name_ja": "VFW 第1054支部（ジョン・C・パーカー記念支部）",
-   "category": "military",
-   "region": "okinawa",
-   "address": "PSC 473 Box 262, FPO AP 96349 (U.S. military mailing address; Yokosuka area by FPO code, not stated by source)",
-   "about": "VFW post in mainland Japan listed by VFW national.",
-   "about_ja": "VFW本部が掲載している日本本土の支部です。",
+   "id": "oh-sushi-by-bou",
+   "name": "Sushi by Bou (Ritz-Carlton Cleveland)",
+   "name_ja": "スシ・バイ・ボウ",
+   "category": "food",
+   "region": "ohio",
+   "address": "1515 W. 3rd St., Cleveland, OH",
+   "about": "Omakase counter inside the Ritz-Carlton with several tasting options.",
+   "about_ja": "リッツ・カールトン内のおまかせ寿司カウンター。コースは複数あり。",
    "sources": [
     {
-     "label": "VFW Find a Post: Foreign Posts",
-     "url": "https://oms.vfw.org/findapost/foreign.aspx"
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "PSC 473 Box 262, FPO AP 96349（米軍郵便住所）",
-   "web": "https://www.facebook.com/VFWPOST1054/"
+   "phone": "216-902-5255",
+   "web": "https://sushibybou.com"
   },
   {
-   "id": "vfw-post-9555",
-   "name": "VFW Post 9555 (General Claire L. Chennault Post), Japan",
-   "name_ja": "VFW 第9555支部（クレア・L・シェンノート将軍支部）",
-   "category": "military",
-   "region": "okinawa",
-   "address": "374 FSS/FSRPO, Unit 5119/Building 316, APO AP 96328 (374th is Yokota Air Base's wing)",
-   "about": "VFW post in mainland Japan listed by VFW national.",
-   "about_ja": "VFW本部が掲載している日本本土の支部です。",
+   "id": "oh-sushi-en-downtown",
+   "name": "Sushi En Downtown",
+   "name_ja": "鮨えん ダウンタウン",
+   "category": "food",
+   "region": "ohio",
+   "address": "1507 Euclid Ave., Cleveland, OH",
+   "about": "Contemporary Japanese food near Playhouse Square.",
+   "about_ja": "プレイハウス・スクエア近くの創作和食・寿司。",
    "sources": [
     {
-     "label": "VFW Find a Post: Foreign Posts",
-     "url": "https://oms.vfw.org/findapost/foreign.aspx"
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "374 FSS/FSRPO, Unit 5119/Building 316, APO AP 96328（米軍郵便住所）",
-   "web": "https://www.facebook.com/groups/1455317508988330"
+   "phone": "216-716-8654",
+   "web": "https://sushiendowntown.com"
   },
   {
-   "id": "vfw-post-9612",
-   "name": "VFW Post 9612 (Millard F. Nixon Post), Japan",
-   "name_ja": "VFW 第9612支部（ミラード・F・ニクソン支部）",
-   "category": "military",
-   "region": "okinawa",
-   "address": "GDS Box 52, APO AP 96338-0019 (U.S. military mailing address)",
-   "about": "VFW post in mainland Japan listed by VFW national.",
-   "about_ja": "VFW本部が掲載している日本本土の支部です。",
+   "id": "oh-sushi-kuwahata",
+   "name": "Sushi Kuwahata",
+   "name_ja": "鮨 桑畑",
+   "category": "food",
+   "region": "ohio",
+   "address": "2054 Fulton Road, 2nd floor, Cleveland, OH",
+   "about": "Tokyo-style omakase, about 15 to 16 courses at dinner.",
+   "about_ja": "東京スタイルのおまかせ。夜は15〜16品のコース。",
    "sources": [
     {
-     "label": "VFW Find a Post: Foreign Posts",
-     "url": "https://oms.vfw.org/findapost/foreign.aspx"
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "GDS Box 52, APO AP 96338-0019（米軍郵便住所）",
-   "phone": "81 046 407 4445 (as listed by VFW: 810464074445)"
+   "web": "https://www.instagram.com/sushi.kuwahata"
+  },
+  {
+   "id": "oh-sushi-hako",
+   "name": "Sushi Hako",
+   "name_ja": "寿司箱",
+   "category": "food",
+   "region": "ohio",
+   "address": "13603 Madison Ave., Lakewood, OH",
+   "about": "Small, casual shop specializing in hakozushi (pressed box sushi); takeout available.",
+   "about_ja": "箱寿司（押し寿司）専門の小さなカジュアル店。持ち帰り可。",
+   "sources": [
+    {
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "216-339-9163",
+   "web": "https://sushihako.com"
+  },
+  {
+   "id": "oh-shuhei",
+   "name": "Shuhei Restaurant",
+   "name_ja": "修平",
+   "category": "food",
+   "region": "ohio",
+   "address": "23360 Chagrin Blvd., Beachwood, OH",
+   "about": "Long-running traditional Japanese restaurant with a sushi bar; staff in kimono.",
+   "about_ja": "着物姿のスタッフが迎える老舗の和食店。寿司カウンターあり。",
+   "sources": [
+    {
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "216-464-1720",
+   "web": "https://shuheirestaurant.com"
+  },
+  {
+   "id": "oh-watami",
+   "name": "Watami Revolving Sushi Bar",
+   "name_ja": "ワタミ回転寿司",
+   "category": "food",
+   "region": "ohio",
+   "address": "7426 Broadview Road, Parma, OH",
+   "about": "Conveyor-belt sushi with color-coded plates.",
+   "about_ja": "色分けされた皿で値段がわかる回転寿司。",
+   "sources": [
+    {
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "216-232-1161",
+   "web": "https://watamioh.com"
+  },
+  {
+   "id": "oh-omizu",
+   "name": "Omizu Japanese Restaurant",
+   "name_ja": "お水（オミズ）",
+   "category": "food",
+   "region": "ohio",
+   "address": "6843 Ridge Road, Parma, OH",
+   "about": "Large Japanese menu in a striking dining room.",
+   "about_ja": "印象的な店内で、品数豊富な日本料理。",
+   "sources": [
+    {
+     "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
+     "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "440-340-0888",
+   "web": "https://omizuparma.com"
+  },
+  {
+   "id": "oh-issho-ni-ramen",
+   "name": "Issho Ni Ramen",
+   "name_ja": "一緒にラーメン",
+   "category": "food",
+   "region": "ohio",
+   "address": "34302 Euclid Ave., Unit 1-2, Willoughby, OH",
+   "about": "Ramen such as spicy tonkotsu, plus a sushi bar.",
+   "about_ja": "辛い豚骨などのラーメンと寿司カウンター。",
+   "sources": [
+    {
+     "label": "Cleveland Magazine, Issho Ni Ramen (Apr 25, 2024)",
+     "url": "https://clevelandmagazine.com/food-drink/issho-ni-ramen-offers-one-of-the-best-ramen-and-sushi-experience-in-cleveland-best-restaurants"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://isshoniramen.com"
   }
  ]
 }
