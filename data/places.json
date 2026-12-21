@@ -6324,26 +6324,6 @@
    "serves": "Southern California / North America"
   },
   {
-   "id": "churaumi-aquarium",
-   "name": "Okinawa Churaumi Aquarium",
-   "name_ja": "沖縄美ら海水族館",
-   "category": "nature",
-   "region": "okinawa",
-   "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa 905-0206",
-   "about": "World-famous aquarium in Ocean Expo Park with whale sharks and manta rays in the giant Kuroshio Sea tank. Pairs well with a day of snorkeling at Sesoko or Minna Island nearby.",
-   "about_ja": "海洋博公園内の水族館。巨大水槽「黒潮の海」でジンベエザメやマンタを見られます。近くの瀬底島・水納島と組み合わせるのもおすすめ。",
-   "sources": [
-    {
-     "label": "Okinawa Churaumi Aquarium - Access",
-     "url": "https://churaumi.okinawa/en/guide/access/"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "〒905-0206 沖縄県国頭郡本部町石川424",
-   "phone": "0980-48-3748",
-   "web": "https://churaumi.okinawa/en/"
-  },
-  {
    "id": "okinawa-karate-information-center",
    "name": "Okinawa Karate Information Center (OKIC)",
    "name_ja": "沖縄空手案内センター",
