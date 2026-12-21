@@ -3,7 +3,7 @@ import json, html, re, pathlib, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / 'data/places.json').read_text(encoding='utf-8'))
 GC = '<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
-NAV = [('ohio.html', 'Ohio &amp; Japan', 'オハイオと日本'), ('okinawa.html', 'Okinawa', '沖縄'),
+NAV = [('ohio.html', 'Ohio &amp; Japan', 'オハイオと日本'), ('okinawa.html', 'Okinawa', '沖縄'), ('military.html', 'Military families', '米軍関係者'),
        ('isshinryu.html', 'Isshin-ryū', '一心流'), ('directory.html', 'Directory', 'ディレクトリ'),
        ('know.html', 'Know before you go', '渡航前に')]
 CAT = {'community': ('🤝', 'Community groups', '交流団体'), 'school': ('🏫', 'Schools and language', '学校・日本語'),
