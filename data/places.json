@@ -26,9 +26,15 @@
     {
      "label": "Columbus Makes Art",
      "url": "https://www.columbusmakesart.com/organization/519-japan-america-society-of-central-ohio"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Dot The i Creative, 565, Metro Place South, Dublin, Washington Township, Franklin County, Ohio, 43017, United States",
+     "url": "https://www.openstreetmap.org/node/6105116353"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.0931996,
+   "lon": -83.1340962
   },
   {
    "id": "jasgc",
@@ -46,9 +52,15 @@
     {
      "label": "Consulate-General of Japan in Detroit: Japan-related organizations",
      "url": "https://www.detroit.us.emb-japan.go.jp/itpr_en/links.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Chase, 441, Vine Street, Main Street Historic District, Central Business District, Cincinnati, Hamilton County, Ohio, 45",
+     "url": "https://www.openstreetmap.org/node/7055686175"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.1010521,
+   "lon": -84.5131459
   },
   {
    "id": "jat",
@@ -66,9 +78,15 @@
     {
      "label": "Consulate-General of Japan in Detroit: Japan-related organizations",
      "url": "https://www.detroit.us.emb-japan.go.jp/itpr_en/links.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 5271, West Alexis Road, Franklin Park, Sylvania, Sylvania Township, Lucas County, Ohio, 43560, United States",
+     "url": "https://www.openstreetmap.org/way/203907291"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.717174,
+   "lon": -83.670566
   },
   {
    "id": "cjls",
@@ -120,9 +138,15 @@
     {
      "label": "Logan County Chamber of Commerce",
      "url": "https://members.logancountyohio.com/list/member/honda-heritage-center-museum-9485"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Honda Heritage Center, 24025, Honda Parkway, Pottersburg, Marysville, Allen Township, Union County, Ohio, 43040, United ",
+     "url": "https://www.openstreetmap.org/way/1057033366"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.2717267,
+   "lon": -83.5040497
   },
   {
    "id": "cgj-detroit",
@@ -144,9 +168,15 @@
     {
      "label": "Embassy of Japan: consulate guide",
      "url": "https://www.us.emb-japan.go.jp/jicc/consulate-guide.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Texas De Brazil, 1000, Woodward Avenue, Detroit, Wayne County, Michigan, 48226, United States",
+     "url": "https://www.openstreetmap.org/node/4661181827"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 42.3324368,
+   "lon": -83.0471077
   },
   {
    "id": "dojo-westshore",
@@ -163,9 +193,15 @@
     {
      "label": "ZoomInfo company listing",
      "url": "https://www.zoominfo.com/c/westshoreisshinryukaratecom/538977050"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 2010, Recreation Lane, Avon, Lorain County, Ohio, 44011, United States",
+     "url": "https://www.openstreetmap.org/way/610046368"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.461619,
+   "lon": -82.0614518
   },
   {
    "id": "dojo-cuyahoga",
@@ -185,9 +221,15 @@
     {
      "label": "WellnessLiving listing",
      "url": "https://www.wellnessliving.com/explore/locations/martial-arts/us-oh-cuyahoga_falls/cuyahogakarateisshinryudojo/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 1923, Bailey Road, East Village, Cuyahoga Falls, Summit County, Ohio, 44221, United States",
+     "url": "https://www.openstreetmap.org/way/321532753"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.1325884,
+   "lon": -81.4655906
   },
   {
    "id": "dojo-pittak",
@@ -211,9 +253,15 @@
     {
      "label": "Pittak's Isshinryu Karate",
      "url": "http://pittakskarate.cmasdirect.com/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 4990, Hudson Drive, Metz, Stow, Summit County, Ohio, 44224, United States",
+     "url": "https://www.openstreetmap.org/way/653232588"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.200244,
+   "lon": -81.456031
   },
   {
    "id": "dojo-powers",
@@ -278,9 +326,15 @@
     {
      "label": "ANA Japan Travel Planner",
      "url": "https://www.ana.co.jp/en/gb/japan-travel-planner/okinawa/0000003.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap way 沖縄空手会館 (amenity=dojo), Tomigusuku",
+     "url": "https://www.openstreetmap.org/way/977512051"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.1870358,
+   "lon": 127.6829094
   },
   {
    "id": "shurijo",
@@ -324,9 +378,15 @@
     {
      "label": "Yui Rail: Ryukyu culture guide",
      "url": "https://www.yui-rail.co.jp/navi/en/?p=1483"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 沖縄県立博物館・美術館",
+     "url": "https://www.openstreetmap.org/way/104013354"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.2271587,
+   "lon": 127.6937179
   },
   {
    "id": "peace-museum",
@@ -379,9 +439,15 @@
     {
      "label": "Okinawa Labo: war history sites",
      "url": "https://okinawa-labo.com/en/okinawa-war-history-sites-71073"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 平和祈念公園 (park polygon)",
+     "url": "https://www.openstreetmap.org/way/420670062"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.0956012,
+   "lon": 127.7237268
   },
   {
    "id": "himeyuri",
@@ -402,9 +468,15 @@
     {
      "label": "Wikipedia: Himeyuri Peace Museum",
      "url": "https://en.wikipedia.org/wiki/Himeyuri_Peace_Museum"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap node ひめゆり平和祈念資料館 (tourism=museum), Ihara, Itoman",
+     "url": "https://www.openstreetmap.org/node/602895164"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.0964986,
+   "lon": 127.6903396
   },
   {
    "id": "navy-hq",
@@ -425,9 +497,15 @@
     {
      "label": "CNN Travel: Okinawa's WWII history",
      "url": "https://www.cnn.com/travel/article/okinawa-world-war-ii-travel/index.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 旧海軍司令部壕",
+     "url": "https://www.openstreetmap.org/node/1079092630"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.1861915,
+   "lon": 127.6767141
   },
   {
    "id": "churaumi",
@@ -451,9 +529,15 @@
     {
      "label": "Okinawa Convention & Visitors Bureau (MICE)",
      "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-260/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap way 沖縄美ら海水族館 (tourism=aquarium), Ishikawa, Motobu",
+     "url": "https://www.openstreetmap.org/way/378128429"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.6943689,
+   "lon": 127.878038
   },
   {
    "id": "cbg-japanese-garden",
@@ -474,9 +558,15 @@
     {
      "label": "Cleveland Botanical Garden",
      "url": "http://www.cbgarden.org/come-visit/collection-gardens/japanese-garden.aspx"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 11030, East Boulevard, Uptown, University Circle, Cleveland, Cuyahoga County, Ohio, 44106, United States",
+     "url": "https://www.openstreetmap.org/way/99194518"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.5088313,
+   "lon": -81.6107132
   },
   {
    "id": "dawes-japanese-garden",
@@ -496,9 +586,15 @@
     {
      "label": "Ohio Traveler",
      "url": "https://www.ohiotraveler.com/ohio-art-museums-and-botanical-gardens/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Japanese Garden Trail, The Dawes Arboretum (feature location; address point not mapped)",
+     "url": "https://www.openstreetmap.org/way/1114752343"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.9793488,
+   "lon": -82.415671
   },
   {
    "id": "stan-hywet",
@@ -515,9 +611,15 @@
     {
      "label": "Waterfront Botanical Gardens: Ohio botanical tourism",
      "url": "https://waterfrontgardens.org/ohio-a-hot-spot-for-botanical-tourism/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Stan Hywet Hall & Gardens, 714, North Portage Path, Merriman Hills, Akron, Summit County, Ohio, 44303, United States",
+     "url": "https://www.openstreetmap.org/way/470099376"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.1196155,
+   "lon": -81.5502915
   },
   {
    "id": "wegerzyn",
@@ -532,9 +634,15 @@
     {
      "label": "What Should We Do Today Columbus: Ohio gardens",
      "url": "https://whatshouldwedotodaycolumbus.com/botanical-gardens-and-arboretums-in-ohio/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Wegerzyn Gardens MetroPark (park feature; house number not mapped)",
+     "url": "https://www.openstreetmap.org/way/271886062"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.8022742,
+   "lon": -84.2042768
   },
   {
    "id": "franklin-park",
@@ -554,9 +662,15 @@
     {
      "label": "Columbus Navigator",
      "url": "https://www.columbusnavigator.com/best-public-gardens-columbus/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 1777, East Broad Street, Columbus, Franklin County, Ohio, 43203, United States",
+     "url": "https://www.openstreetmap.org/way/1331869953"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.9675144,
+   "lon": -82.953581
   },
   {
    "id": "us-simply",
@@ -571,10 +685,16 @@
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
      "url": "https://oikka.com/schools/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 47705, West Road, Wixom, Oakland County, Michigan, 48393, United States",
+     "url": "https://www.openstreetmap.org/way/531947688"
     }
    ],
    "checked": "2026-12-21",
-   "instructor": "Sensei Kim Sveska"
+   "instructor": "Sensei Kim Sveska",
+   "lat": 42.5086989,
+   "lon": -83.5184259
   },
   {
    "id": "us-holloway",
@@ -589,12 +709,18 @@
     {
      "label": "World United Isshin-Ryu Karate Association: dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 3833, Elizabeth Lake Road, Waterford Township, Oakland County, Michigan, 48328, United States",
+     "url": "https://www.openstreetmap.org/way/504938551"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Dan Holloway",
    "phone": "248-505-4698",
-   "web": "https://hollowaysisshinryu.com"
+   "web": "https://hollowaysisshinryu.com",
+   "lat": 42.6390381,
+   "lon": -83.3616478
   },
   {
    "id": "us-hershey",
@@ -628,11 +754,17 @@
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
      "url": "https://oikka.com/schools/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 970, Isabel Drive, North Cornwall Township, Lebanon County, Pennsylvania, 17042, United States",
+     "url": "https://www.openstreetmap.org/way/12295158"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Hanshi John Devine",
-   "phone": "717-272-9890"
+   "phone": "717-272-9890",
+   "lat": 40.3146542,
+   "lon": -76.4204472
   },
   {
    "id": "us-lehigh",
@@ -647,11 +779,17 @@
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
      "url": "https://oikka.com/schools/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Todd's Martial Arts & Fitness, 767, Front Street, Catasauqua, Lehigh County, Pennsylvania, 18032, United States",
+     "url": "https://www.openstreetmap.org/way/1157249066"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Sensei Rebecca Pizzolatto",
-   "phone": "610-443-5107"
+   "phone": "610-443-5107",
+   "lat": 40.6564369,
+   "lon": -75.4782133
   },
   {
    "id": "us-usapro",
@@ -666,11 +804,17 @@
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
      "url": "https://oikka.com/schools/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 2345, Murray Avenue, Squirrel Hill South, Pittsburgh, Allegheny County, Pennsylvania, 15217, United States",
+     "url": "https://www.openstreetmap.org/way/309851309"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Sensei George Mowod",
-   "phone": "412-521-1676"
+   "phone": "412-521-1676",
+   "lat": 40.4306748,
+   "lon": -79.9230983
   },
   {
    "id": "us-ika-pgh",
@@ -689,12 +833,18 @@
     {
      "label": "ISJA / IWKA dojo list",
      "url": "http://www.isja.com/iwka-2012/IWKA_Web_Page/Dojo.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 600, Greentree Road, Westwood, Pittsburgh, Allegheny County, Pennsylvania, 15220, United States",
+     "url": "https://www.openstreetmap.org/way/294921127"
     }
    ],
    "checked": "2026-12-21",
    "phone": "412-928-8460",
    "email": "info@ikapgh.com",
-   "web": "https://ikapgh.com"
+   "web": "https://ikapgh.com",
+   "lat": 40.433513,
+   "lon": -80.03799
   },
   {
    "id": "us-emma",
@@ -709,10 +859,16 @@
     {
      "label": "American Isshinryu: dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 415, Sargon Way, Babylon Business Campus, Prospectville, Horsham, Horsham Township, Montgomery County, Pennsylvania, 190",
+     "url": "https://www.openstreetmap.org/way/12337526"
     }
    ],
    "checked": "2026-12-21",
-   "phone": "215-654-1991"
+   "phone": "215-654-1991",
+   "lat": 40.2026475,
+   "lon": -75.1721584
   },
   {
    "id": "us-toki",
@@ -727,10 +883,16 @@
     {
      "label": "American Isshinryu: dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Studio Zio, 527, East Gay Street, West Chester, Chester County, Pennsylvania, 19383, United States",
+     "url": "https://www.openstreetmap.org/node/13294919098"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://tokarate.com/"
+   "web": "https://tokarate.com/",
+   "lat": 39.9645641,
+   "lon": -75.598233
   },
   {
    "id": "us-wkua",
@@ -745,9 +907,15 @@
     {
      "label": "American Isshinryu: dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Greater Shiloh Church North Campus, 831, Ann Street, Stroudsburg, Monroe County, Pennsylvania, 18360, United States",
+     "url": "https://www.openstreetmap.org/way/633531368"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.982105,
+   "lon": -75.1970608
   },
   {
    "id": "us-ingargiola",
@@ -762,11 +930,17 @@
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
      "url": "https://oikka.com/schools/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1 Valley Drive, The Commons Market Place at Valley Park, Hurricane WV (OSM names the street Valley Drive)",
+     "url": "https://www.openstreetmap.org/way/1059489626"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Sensei Bob Ingargiola",
-   "phone": "304-562-3045"
+   "phone": "304-562-3045",
+   "lat": 38.443681,
+   "lon": -81.994657
   },
   {
    "id": "us-iikf",
@@ -781,12 +955,18 @@
     {
      "label": "IIKF",
      "url": "https://www.iikf.org"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 1512, Spencerport Road, North Gates, City of Rochester, Town of Gates, Monroe County, New York, 14606, United States",
+     "url": "https://www.openstreetmap.org/way/1203314415"
     }
    ],
    "checked": "2026-12-21",
    "phone": "585-429-6340",
    "email": "info@iikf.org",
-   "web": "https://www.iikf.org"
+   "web": "https://www.iikf.org",
+   "lat": 43.1754356,
+   "lon": -77.7307088
   },
   {
    "id": "tamaudun",
@@ -802,9 +982,15 @@
     {
      "label": "Yui Rail: History & Culture area",
      "url": "https://yui-rail.co.jp/navi/en/?p=1470"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 玉陵",
+     "url": "https://www.openstreetmap.org/way/53763966"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.2181266,
+   "lon": 127.714654
   },
   {
    "id": "sonohyan",
@@ -821,9 +1007,15 @@
     {
      "label": "Yui Rail: History & Culture area",
      "url": "https://yui-rail.co.jp/navi/en/?p=1470"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 園比屋武御嶽",
+     "url": "https://www.openstreetmap.org/way/168580057"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.2180954,
+   "lon": 127.7173263
   },
   {
    "id": "iwka-hq",
@@ -867,9 +1059,15 @@
     {
      "label": "Wikipedia: H.I.S.",
      "url": "https://en.wikipedia.org/wiki/H.I.S._(travel_agency)"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Sawtelle Place, 2130, Sawtelle Boulevard, Sawtelle Japantown, Sawtelle, Los Angeles, Los Angeles County, California, 900",
+     "url": "https://www.openstreetmap.org/way/424953588"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 34.0391566,
+   "lon": -118.441508
   },
   {
    "id": "his-ny",
@@ -888,9 +1086,15 @@
     {
      "label": "Japan National Tourism Organization USA: tour companies",
      "url": "https://www.japan.travel/en/us/tour-companies/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: building 535 5th Avenue, Manhattan 10017",
+     "url": "https://www.openstreetmap.org/way/266010335"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.7548465,
+   "lon": -73.9793989
   },
   {
    "id": "iace-torrance",
@@ -913,9 +1117,15 @@
     {
      "label": "Japan Rail Pass: North America agents",
      "url": "https://japanrailpass.net/en/area/04.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: 3655, Torrance Boulevard, Del Amo, Southwood, Torrance, Los Angeles County, California, 90503, United States",
+     "url": "https://www.openstreetmap.org/way/286205449"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 33.8383276,
+   "lon": -118.3505806
   },
   {
    "id": "iace-ny",
@@ -932,9 +1142,15 @@
     {
      "label": "Japan Rail Pass: North America agents",
      "url": "https://japanrailpass.net/en/area/04.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap (Nominatim) address match: Metropolitan Tower, 142, West 57th Street, Midtown East, Manhattan Community Board 5, Manhattan, New York County, New Yo",
+     "url": "https://www.openstreetmap.org/way/265148534"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.7648071,
+   "lon": -73.9792438
   },
   {
    "id": "kadena-amc",
@@ -950,102 +1166,15 @@
     {
      "label": "Air Mobility Command: Kadena AB terminal",
      "url": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Kadena-AB-Passenger-Terminal"
-    }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "coco-hamby",
-   "name": "CoCo Ichibanya Curry House, Chatan Hamby",
-   "name_ja": "カレーハウスCoCo壱番屋 沖縄北谷ハンビー店",
-   "category": "food",
-   "region": "okinawa",
-   "address": "10-3 Kitamae 1-chome, Chatan, Nakagami-gun, Okinawa 904-0117, Japan",
-   "about": "Japan's biggest curry chain, a Marine favorite, near Camp Foster and the Hamby area. Pick your spice level and toppings.",
-   "about_ja": "日本最大のカレーチェーン。辛さとトッピングを選べる。",
-   "sources": [
-    {
-     "label": "CoCo Ichibanya store page 1557 (via Apple Maps)",
-     "url": "https://maps.apple.com/place?place-id=I6292897924D76507"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "〒904-0117 沖縄県中頭郡北谷町北前1-10-3",
-   "phone": "098-926-2371",
-   "web": "https://tenpo.ichibanya.co.jp/map/1557"
-  },
-  {
-   "id": "coco-kokutai",
-   "name": "CoCo Ichibanya Curry House, Chatan Kokutai Road",
-   "name_ja": "CoCo壱番屋 沖縄北谷国体道路店",
-   "category": "food",
-   "region": "okinawa",
-   "address": "844-1 Kamisedo, Chatan, Nakagami-gun, Okinawa 904-0101, Japan",
-   "about": "CoCo Ichibanya on Kokutai Road in Chatan.",
-   "about_ja": "北谷・国体道路沿いのCoCo壱番屋。",
-   "sources": [
-    {
-     "label": "Tripadvisor",
-     "url": "https://www.tripadvisor.com/ShowUserReviews-g1025634-d6071334-r556833361-Coco_Ichibanya_Okinawa_Chatan_Kokutai_Road-Chatan_cho_Nakagami_gun_Okinawa_Pref.html"
     },
     {
-     "label": "TripTap",
-     "url": "https://triptap.com/places/jp/okinawa/chatan/coco-ichibanya-t000bfda"
+     "label": "Coordinates: OpenStreetMap way 'AMC Terminal' (aeroway=terminal), Douglas Blvd, Kadena AB",
+     "url": "https://www.openstreetmap.org/way/501379439"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "〒904-0101 沖縄県中頭郡北谷町字上勢頭844-1"
-  },
-  {
-   "id": "coco-ameku",
-   "name": "CoCo Ichibanya Curry House, Naha Ameku",
-   "name_ja": "CoCo壱番屋 那覇天久",
-   "category": "food",
-   "region": "okinawa",
-   "address": "1-28 Ameku, Naha, Okinawa 900-0005, Japan",
-   "about": "CoCo Ichibanya in Naha's Ameku area, open late.",
-   "about_ja": "那覇・天久のCoCo壱番屋。",
-   "sources": [
-    {
-     "label": "Wanderlog",
-     "url": "https://wanderlog.com/place/details/3698528/coco-ichibanya"
-    }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "coco-haebaru",
-   "name": "CoCo Ichibanya Curry House, Haebaru",
-   "name_ja": "CoCo壱番屋 南風原",
-   "category": "food",
-   "region": "okinawa",
-   "address": "552 Kanegusuku, Haebaru, Shimajiri-gun, Okinawa 901-1111, Japan",
-   "about": "CoCo Ichibanya in Haebaru, south of Naha.",
-   "about_ja": "南風原のCoCo壱番屋。",
-   "sources": [
-    {
-     "label": "Wanderlog",
-     "url": "https://wanderlog.com/place/details/3204103/coco-ichibanya"
-    }
-   ],
-   "checked": "2026-12-21"
-  },
-  {
-   "id": "coco-itoman",
-   "name": "CoCo Ichibanya Curry House, Itoman",
-   "name_ja": "CoCo壱番屋 糸満",
-   "category": "food",
-   "region": "okinawa",
-   "address": "770-1 Shiohira, Itoman, Okinawa 901-0302, Japan",
-   "about": "Newer CoCo Ichibanya in Itoman, handy on the way to the southern peace memorials.",
-   "about_ja": "糸満のCoCo壱番屋。南部戦跡めぐりの途中に。",
-   "sources": [
-    {
-     "label": "Wanderlog",
-     "url": "https://wanderlog.com/place/details/2988140/coco-ichibanya"
-    }
-   ],
-   "checked": "2026-12-21"
+   "lat": 26.349155,
+   "lon": 127.7698382
   },
   {
    "id": "american-village",
@@ -1068,11 +1197,17 @@
     {
      "label": "Japan Travel Planning: things to do in Okinawa",
      "url": "https://japantravelplanning.com/things-to-do-in-okinawa/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap node 'アメリカンビレッジ' (tourism=attraction), Mihama 2-chome, Chatan",
+     "url": "https://www.openstreetmap.org/node/4443303792"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜",
-   "web": "https://www.okinawa-americanvillage.com/en/"
+   "web": "https://www.okinawa-americanvillage.com/en/",
+   "lat": 26.3165214,
+   "lon": 127.7573637
   },
   {
    "id": "makishi",
@@ -1091,10 +1226,16 @@
     {
      "label": "MATCHA",
      "url": "https://matcha-jp.com/en/11504"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 第一牧志公設市場",
+     "url": "https://www.openstreetmap.org/way/533600878"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県那覇市松尾2-10-1"
+   "address_ja": "沖縄県那覇市松尾2-10-1",
+   "lat": 26.2145462,
+   "lon": 127.6882881
   },
   {
    "id": "naminoue",
@@ -1113,11 +1254,17 @@
     {
      "label": "MATCHA",
      "url": "https://matcha-jp.com/en/11504"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 波上宮",
+     "url": "https://www.openstreetmap.org/way/1337981786"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒900-0031 沖縄県那覇市若狭1-25-11",
-   "phone": "098-868-3697"
+   "phone": "098-868-3697",
+   "lat": 26.2205598,
+   "lon": 127.6711359
   },
   {
    "id": "okinawa-world",
@@ -1136,10 +1283,16 @@
     {
      "label": "MATCHA",
      "url": "https://matcha-jp.com/en/11504"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: おきなわワールド (theme park)",
+     "url": "https://www.openstreetmap.org/way/1417147676"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "〒901-0616 沖縄県南城市玉城前川1336"
+   "address_ja": "〒901-0616 沖縄県南城市玉城前川1336",
+   "lat": 26.1394397,
+   "lon": 127.7504286
   },
   {
    "id": "ryukyu-mura",
@@ -1158,10 +1311,16 @@
     {
      "label": "Trip.com guide",
      "url": "https://us.trip.com/travel-guide/destination/okinawa-prefecture-292/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 琉球村, 1130 Yamada",
+     "url": "https://www.openstreetmap.org/way/396210563"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡恩納村山田1130"
+   "address_ja": "沖縄県国頭郡恩納村山田1130",
+   "lat": 26.4296258,
+   "lon": 127.7753141
   },
   {
    "id": "manzamo",
@@ -1180,10 +1339,16 @@
     {
      "label": "Japan Travel Planning: things to do in Okinawa",
      "url": "https://japantravelplanning.com/things-to-do-in-okinawa/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 万座毛 (cape)",
+     "url": "https://www.openstreetmap.org/node/2004524873"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "〒904-0411 沖縄県国頭郡恩納村恩納"
+   "address_ja": "〒904-0411 沖縄県国頭郡恩納村恩納",
+   "lat": 26.5053825,
+   "lon": 127.8503534
   },
   {
    "id": "kouri",
@@ -1206,10 +1371,16 @@
     {
      "label": "iTravelZhi",
      "url": "https://en.itravelblog.net/must-visit-places-in-okinawa/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 古宇利大橋 (Kouri Bridge)",
+     "url": "https://www.openstreetmap.org/way/64181932"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡今帰仁村古宇利"
+   "address_ja": "沖縄県国頭郡今帰仁村古宇利",
+   "lat": 26.6866353,
+   "lon": 128.0173202
   },
   {
    "id": "camp-foster",
@@ -1362,6 +1533,1612 @@
    "checked": "2026-12-21",
    "lat": 26.385201,
    "lon": 127.739248
+  },
+  {
+   "id": "coco-1280",
+   "name": "CoCo Ichibanya Okinawa Chatan Kokutai-doro",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄北谷国体道路店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "844-1 Kamisedo, Chatan-cho, Nakagami-gun, Okinawa 904-0101",
+   "address_ja": "〒904-0101 沖縄県中頭郡北谷町字上勢頭844-1",
+   "phone": "098-926-1851",
+   "hours": "11:00–3:00 (last order 3:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/1280/",
+   "lat": 26.32639378,
+   "lon": 127.7663352,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–3:00 (last order 3:00). 63 seats, parking for 26 cars, drive-through.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～3:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/1280/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-1557",
+   "name": "CoCo Ichibanya Okinawa Chatan Hamby",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄北谷ハンビー店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-10-3 Kitamae, Chatan-cho, Nakagami-gun, Okinawa 904-0117",
+   "address_ja": "〒904-0117 沖縄県中頭郡北谷町北前一丁目10番3",
+   "phone": "098-926-2371",
+   "hours": "11:00–24:00 (last order 24:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/1557/",
+   "lat": 26.29895946,
+   "lon": 127.7607513,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–24:00 (last order 24:00). 40 seats, parking for 16 cars, drive-through.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～24:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/1557/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-1602",
+   "name": "CoCo Ichibanya Okinawa Misato",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄美里店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4-2-5 Mihara, Okinawa City, Okinawa 904-2155",
+   "address_ja": "〒904-2155 沖縄県沖縄市美原四丁目2-5",
+   "phone": "098-983-4550",
+   "hours": "10:45–24:00 (last order 24:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/1602/",
+   "lat": 26.35038265,
+   "lon": 127.8182793,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 10:45–24:00 (last order 24:00). 50 seats, parking for 22 cars, drive-through.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：10:45～24:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/1602/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-1639",
+   "name": "CoCo Ichibanya Okinawa Ishikawa",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄石川店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-4-1-8 Ishikawa Higashiyamamoto-cho, Uruma City, Okinawa 904-1101",
+   "address_ja": "〒904-1101 沖縄県うるま市石川東山本町二丁目4番1-8",
+   "phone": "098-982-5510",
+   "hours": "10:45–22:00 (last order 22:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/1639/",
+   "lat": 26.43515534,
+   "lon": 127.8357855,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 10:45–22:00 (last order 22:00). 45 seats, parking for 共同 cars, drive-through.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：10:45～22:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/1639/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-1815",
+   "name": "CoCo Ichibanya Naha Ameku",
+   "name_ja": "カレーハウスCoCo壱番屋 那覇天久店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-28 Ameku, Naha City, Okinawa 900-0005",
+   "address_ja": "〒900-0005 沖縄県那覇市天久一丁目28番",
+   "phone": "098-941-7400",
+   "hours": "11:00–23:00 (last order 23:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/1815/",
+   "lat": 26.23331007,
+   "lon": 127.693008,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–23:00 (last order 23:00). 49 seats, parking for 17 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～23:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/1815/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-1877",
+   "name": "CoCo Ichibanya Itoman Shiohira",
+   "name_ja": "カレーハウスCoCo壱番屋 糸満潮平店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "770-1 Shiohira, Itoman City, Okinawa 901-0302",
+   "address_ja": "〒901-0302 沖縄県糸満市潮平770-1",
+   "phone": "098-840-8444",
+   "hours": "11:00–23:00 (last order 23:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/1877/",
+   "lat": 26.14943368,
+   "lon": 127.6724884,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–23:00 (last order 23:00). 45 seats, parking for 19 cars, drive-through.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～23:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/1877/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-1961",
+   "name": "CoCo Ichibanya Okinawa Nago",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄名護店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4558-20 Aza Nago, Nago City, Okinawa 905-0012",
+   "address_ja": "〒905-0012 沖縄県名護市字名護4558-20",
+   "phone": "0980-50-9739",
+   "hours": "11:00–22:00 (last order 22:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/1961/",
+   "lat": 26.60807454,
+   "lon": 127.9904193,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–22:00 (last order 22:00). 45 seats, parking for 共同 cars, drive-through.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～22:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/1961/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-2134",
+   "name": "CoCo Ichibanya Urazoe BARCLAYS COURT",
+   "name_ja": "カレーハウスCoCo壱番屋 浦添バークレーズコート店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-2-8-6 Toyama, Urasoe City, Okinawa 901-2104 (Barclays Court)",
+   "address_ja": "〒901-2104 沖縄県浦添市当山二丁目2番8-6号",
+   "phone": "098-879-4200",
+   "hours": "11:00–22:00 (last order 22:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/2134/",
+   "lat": 26.25240819,
+   "lon": 127.7381423,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–22:00 (last order 22:00). 38 seats, parking for 共同 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～22:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/2134/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-2217",
+   "name": "CoCo Ichibanya Okinawa Kadena",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄嘉手納店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "314-2 Aza Mizugama, Kadena-cho, Nakagami-gun, Okinawa 904-0204",
+   "address_ja": "〒904-0204 沖縄県中頭郡嘉手納町字水釜314番2",
+   "phone": "098-982-8066",
+   "hours": "10:45–22:00 (last order 22:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/2217/",
+   "lat": 26.35762112,
+   "lon": 127.7461601,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 10:45–22:00 (last order 22:00). 40 seats, parking for 16 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：10:45～22:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/2217/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-2377",
+   "name": "CoCo Ichibanya Round1 Ginowan",
+   "name_ja": "カレーハウスCoCo壱番屋 ラウンドワン宜野湾店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "3-28-8 Mashiki, Ginowan City, Okinawa 901-2224 (inside Round1)",
+   "address_ja": "〒901-2224 沖縄県宜野湾市真志喜三丁目28番8号",
+   "phone": "098-898-2428",
+   "hours": "11:00–23:00 (last order 23:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/2377/",
+   "lat": 26.27596818,
+   "lon": 127.7310653,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–23:00 (last order 23:00). 42 seats, parking for 共同 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～23:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/2377/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    },
+    {
+     "label": "Mapion phonebook, Okinawa CoCo list (cross-check)",
+     "url": "https://www.mapion.co.jp/phonebook/M01011CD08/47/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-2387",
+   "name": "CoCo Ichibanya Round1 Haebaru",
+   "name_ja": "カレーハウスCoCo壱番屋 ラウンドワン南風原店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "552 Aza Kanegusuku, Haebaru-cho, Shimajiri-gun, Okinawa 901-1111 (inside Round1)",
+   "address_ja": "〒901-1111 沖縄県島尻郡南風原町字兼城552番地",
+   "phone": "098-882-6551",
+   "hours": "11:00–24:00 (last order 24:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/2387/",
+   "lat": 26.19525226,
+   "lon": 127.7210776,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–24:00 (last order 24:00). 35 seats, parking for 共同 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～24:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/2387/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    },
+    {
+     "label": "Mapion phonebook, Okinawa CoCo list (cross-check)",
+     "url": "https://www.mapion.co.jp/phonebook/M01011CD08/47/"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-2481",
+   "name": "CoCo Ichibanya Naha Kanagusuku",
+   "name_ja": "カレーハウスCoCo壱番屋 那覇金城店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Wa Bldg 1F #102, 5-1-1 Kanagusuku, Naha City, Okinawa 901-0155",
+   "address_ja": "〒901-0155 沖縄県那覇市金城五丁目1-1　Ｗａ １階102号",
+   "phone": "098-891-8277",
+   "hours": "11:00–23:00 (last order 23:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/2481/",
+   "lat": 26.19828033,
+   "lon": 127.6687405,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–23:00 (last order 23:00). 30 seats, parking for 共同 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～23:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/2481/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-2604",
+   "name": "CoCo Ichibanya Okinawa-Minami Interchange",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄南インター店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4-20-6 Uechi, Okinawa City, Okinawa 904-0031",
+   "address_ja": "〒904-0031 沖縄県沖縄市上地四丁目20-6",
+   "phone": "098-931-9266",
+   "hours": "10:45–23:00 (last order 23:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/2604/",
+   "lat": 26.33584853,
+   "lon": 127.7915202,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 10:45–23:00 (last order 23:00). 42 seats, parking for 13 cars, drive-through.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：10:45～23:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/2604/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-2880",
+   "name": "CoCo Ichibanya Okinawa Ishigaki",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄石垣店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "549-1 Aza Maezato, Ishigaki City, Okinawa 907-0002",
+   "address_ja": "〒907-0002 沖縄県石垣市字真栄里549番1",
+   "phone": "0980-87-6100",
+   "hours": "11:00–23:00 (last order 23:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/2880/",
+   "lat": 24.33814845,
+   "lon": 124.1792764,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–23:00 (last order 23:00). 42 seats, parking for 共同 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～23:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/2880/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-3241",
+   "name": "CoCo Ichibanya Okinawa Chatan Mihama",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄北谷美浜店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-3-7 Mihama, Chatan-cho, Nakagami-gun, Okinawa 904-0115",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜一丁目3番地7",
+   "phone": "098-989-0451",
+   "hours": "11:00–24:00 (last order 24:00); closed: なし",
+   "web": "https://tenpo.ichibanya.co.jp/map/3241/",
+   "lat": 26.311935,
+   "lon": 127.761823,
+   "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–24:00 (last order 24:00). 64 seats, parking for 共同 cars.",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～24:00（ラストオーダー）",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/map/3241/"
+    },
+    {
+     "label": "Official store API, Okinawa query (checked 2026-12-21)",
+     "url": "https://tenpo.ichibanya.co.jp/api/point/?text=%E6%B2%96%E7%B8%84%E7%9C%8C"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "ca-zen-martial-arts-center",
+   "name": "Zen Martial Arts Center",
+   "name_ja": "Zen Martial Arts Center",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "4819 J Street, Sacramento, CA 95819",
+   "about": "Isshin-ryū school listed by the Okinawa Isshinryu Karate Kobudo Association (OIKKA).",
+   "about_ja": "Isshin-ryū school listed by the Okinawa Isshinryu Karate Kobudo Association (OIKKA).",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "916-678-0565",
+   "instructor": "Sensei Mike Oliver",
+   "state": "CA"
+  },
+  {
+   "id": "de-adcox-isshinryu-karate",
+   "name": "Adcox Isshinryu Karate",
+   "name_ja": "Adcox Isshinryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "5735 Forrest Ave., Dover, DE 19901",
+   "about": "Isshin-ryū school listed by the OIKKA. OIKKA lists the phone as 302-242-887, one digit short; confirm before publishing a number.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA. OIKKA lists the phone as 302-242-887, one digit short; confirm before publishing a number.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Sensei Faye Adcox",
+   "state": "DE"
+  },
+  {
+   "id": "de-delaware-bushido-academy",
+   "name": "Delaware Bushido Academy",
+   "name_ja": "Delaware Bushido Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "139 Pier Head Blvd., Smyrna, DE 19977",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "302-632-3359",
+   "instructor": "Kyoshi Howard Steele",
+   "state": "DE"
+  },
+  {
+   "id": "fl-reeves-academy-of-isshinryu-karate",
+   "name": "Reeves Academy of Isshinryu Karate",
+   "name_ja": "Reeves Academy of Isshinryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "241 N Hunt Club Blvd. #117, Longwood, FL 32779",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "407-310-0819",
+   "instructor": "Sensei Mike Reeves",
+   "state": "FL"
+  },
+  {
+   "id": "fl-zeidler-s-isshinryu-karate-club",
+   "name": "Zeidler's Isshinryu Karate Club",
+   "name_ja": "Zeidler's Isshinryu Karate Club",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "5401 Land O' Lakes Blvd., Land O' Lakes, FL 34639",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "813-995-0027",
+   "instructor": "Sensei Dana and Patricia Zeidler",
+   "state": "FL"
+  },
+  {
+   "id": "ga-eishinkan",
+   "name": "Eishinkan",
+   "name_ja": "Eishinkan",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "980 Redwine Rd., Fayetteville, GA 30214",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "770-356-1026",
+   "instructor": "Kyoshi Bill Strong",
+   "state": "GA"
+  },
+  {
+   "id": "ma-townsend-isshinryu-karate-club",
+   "name": "Townsend Isshinryu Karate Club",
+   "name_ja": "Townsend Isshinryu Karate Club",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "233 Main Street, Townsend, MA 01469",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "978-597-2339",
+   "instructor": "Sensei Timothy C. McNabb",
+   "state": "MA"
+  },
+  {
+   "id": "nh-vertical-fist-martial-arts-academy",
+   "name": "Vertical Fist Martial Arts Academy",
+   "name_ja": "Vertical Fist Martial Arts Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "195 Greenleaf Avenue, Portsmouth, NH 03801",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "207-752-6946",
+   "instructor": "Sensei Justin Mason",
+   "state": "NH"
+  },
+  {
+   "id": "nj-okinawan-isshinryu-karate-llc",
+   "name": "Okinawan Isshinryu Karate LLC",
+   "name_ja": "Okinawan Isshinryu Karate LLC",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "305 Manchester Ave., Lanoka Harbor, NJ 08734",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "609-208-8434",
+   "instructor": "Kyoshi Daniel Patten",
+   "state": "NJ"
+  },
+  {
+   "id": "nj-tnt-karate-school-jersey-bushido-kai",
+   "name": "TNT Karate School - Jersey Bushido Kai",
+   "name_ja": "TNT Karate School - Jersey Bushido Kai",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "118 Mountain View Rd., Asbury, NJ 08802",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "908-689-1722",
+   "instructor": "Sensei Shawna Tabert",
+   "state": "NJ"
+  },
+  {
+   "id": "ny-chase-karate-academy",
+   "name": "Chase Karate Academy",
+   "name_ja": "Chase Karate Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1671 Penfield Rd., Rochester, NY 14625",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "585-455-5739",
+   "instructor": "Hanshi Chris Chase",
+   "state": "NY"
+  },
+  {
+   "id": "oh-powers-martial-arts",
+   "name": "Powers Martial Arts",
+   "name_ja": "Powers Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "28951 Lorain Road, North Olmsted, OH 44070",
+   "about": "Isshin-ryū school listed by the OIKKA. Existing list has Powers Isshinryu Karate at 34425 Lorain Road, North Ridgeville; OIKKA gives this North Olmsted address. May be a second location or a move; check before merging.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA. Existing list has Powers Isshinryu Karate at 34425 Lorain Road, North Ridgeville; OIKKA gives this North Olmsted address. May be a second location or a move; check before merging.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "440-327-3688",
+   "instructor": "Kyoshi Ed Powers",
+   "state": "OH"
+  },
+  {
+   "id": "va-dahlgren-isshinryu-karate",
+   "name": "Dahlgren Isshinryu Karate",
+   "name_ja": "Dahlgren Isshinryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "13328 Millbank Rd., King George, VA 22485",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "540-775-5328",
+   "instructor": "Sensei George Durling",
+   "state": "VA"
+  },
+  {
+   "id": "va-isshin-ryu-karate-do-at-king-george-ymca",
+   "name": "Isshin-Ryu Karate-Do at King George YMCA",
+   "name_ja": "Isshin-Ryu Karate-Do at King George YMCA",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "10545 Kings Highway, King George, VA 22405",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "804-224-2500",
+   "instructor": "Sensei Nga Pham",
+   "state": "VA"
+  },
+  {
+   "id": "va-spencer-s-isshinryu-karate",
+   "name": "Spencer's Isshinryu Karate",
+   "name_ja": "Spencer's Isshinryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1130 International Parkway #109, Fredericksburg, VA 22406",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "540-642-1182",
+   "instructor": "Master Angie Spencer",
+   "state": "VA"
+  },
+  {
+   "id": "dc-isshinryu-at-fort-davis-recreation-center",
+   "name": "Isshinryu at Fort Davis Recreation Center",
+   "name_ja": "Isshinryu at Fort Davis Recreation Center",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1400 41st St. SE, Washington, DC 20019",
+   "about": "Isshin-ryū school listed by the OIKKA.",
+   "about_ja": "Isshin-ryū school listed by the OIKKA.",
+   "sources": [
+    {
+     "label": "OIKKA member schools",
+     "url": "https://www.oikka.com/schools"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "240-988-6095",
+   "instructor": "Sensei Eanonn Knights",
+   "state": "DC"
+  },
+  {
+   "id": "fl-impact-karate-center",
+   "name": "Impact Karate Center",
+   "name_ja": "Impact Karate Center",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "35316 State Rd 54, Zephyrhills, FL",
+   "about": "Isshin-ryū school listed by WUIKA USA. Source gives no ZIP.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA. Source gives no ZIP.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "813-779-6199",
+   "web": "https://impactkaratecenter.com",
+   "instructor": "Ronnie Marcellini",
+   "state": "FL"
+  },
+  {
+   "id": "fl-ingram-s-okinawan-karate",
+   "name": "Ingram's Okinawan Karate",
+   "name_ja": "Ingram's Okinawan Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "14751 State Road 52, Suite A-106, Hays Road Town Center, Hudson, FL 34669",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "727-856-4150",
+   "web": "https://ingramsokinawankarate.com",
+   "instructor": "John and Cindy Ingram",
+   "state": "FL"
+  },
+  {
+   "id": "fl-ingram-s-pro-karate-new-port-richey",
+   "name": "Ingram's Pro Karate (New Port Richey)",
+   "name_ja": "Ingram's Pro Karate (New Port Richey)",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "4116 Little Road, New Port Richey, FL 34655",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "727-372-7673",
+   "web": "https://ingramskarate.com",
+   "instructor": "Jennifer Davenport",
+   "state": "FL"
+  },
+  {
+   "id": "fl-ingram-s-pro-karate-tampa",
+   "name": "Ingram's Pro Karate (Tampa)",
+   "name_ja": "Ingram's Pro Karate (Tampa)",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "14457 Dale Mabry Rd, Tampa, FL 33618",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "813-969-4777",
+   "web": "https://ingramskarate.com",
+   "instructor": "Sheri Angwin",
+   "state": "FL"
+  },
+  {
+   "id": "fl-pro-karate-center",
+   "name": "Pro Karate Center",
+   "name_ja": "Pro Karate Center",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "843 County Road 1, Palm Harbor, FL 34683",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "727-734-9659",
+   "web": "https://prokaratecenter.com",
+   "instructor": "Dena Gray, James Gray, Meghan Fortune",
+   "state": "FL"
+  },
+  {
+   "id": "fl-west-coast-karate",
+   "name": "West Coast Karate",
+   "name_ja": "West Coast Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "23604 St Rd 54, Lutz, FL 33559",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "813-469-8549",
+   "web": "https://westcoastkaratedojo.com",
+   "instructor": "James Stevens",
+   "state": "FL"
+  },
+  {
+   "id": "mi-okinawa-budo-kai-school-of-karate-and-kobudo",
+   "name": "Okinawa Budo Kai School of Karate and Kobudo",
+   "name_ja": "Okinawa Budo Kai School of Karate and Kobudo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "33666 Five Mile Road, Livonia, MI 48154",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "734-762-7420",
+   "web": "https://okinawabudokai.us",
+   "instructor": "Jeff Perkins",
+   "state": "MI"
+  },
+  {
+   "id": "mi-the-forge-martial-arts-academy",
+   "name": "The Forge Martial Arts Academy",
+   "name_ja": "The Forge Martial Arts Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "3259 Oakgrove, Highland, MI 48356",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "248-807-8991",
+   "web": "https://forgemartialartsacademy.com",
+   "instructor": "Coy D Hall Jr.",
+   "state": "MI"
+  },
+  {
+   "id": "mt-bozeman-karate",
+   "name": "Bozeman Karate",
+   "name_ja": "Bozeman Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "96 Laura Louise Lane #12, Bozeman, MT 59718",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "406-994-9194",
+   "web": "https://bozemankarate.com",
+   "instructor": "Aaron and Erin Boyd",
+   "state": "MT"
+  },
+  {
+   "id": "mo-terry-creamer-s-all-star-karate",
+   "name": "Terry Creamer's All Star Karate",
+   "name_ja": "Terry Creamer's All Star Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "235 Jungermann Rd #101, St Peters, MO 63376",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "636-279-3730",
+   "web": "https://allstarkarate.com",
+   "instructor": "Terry Creamer",
+   "state": "MO"
+  },
+  {
+   "id": "ny-seibukan-dojo",
+   "name": "Seibukan Dojo",
+   "name_ja": "Seibukan Dojo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "103-12 Metropolitan Ave., Forest Hills, NY 11375",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "718-268-9300",
+   "web": "https://theseibukandojo.com",
+   "instructor": "Bill Williams",
+   "state": "NY"
+  },
+  {
+   "id": "nc-cape-fear-isshinryu-karate",
+   "name": "Cape Fear Isshinryu Karate",
+   "name_ja": "Cape Fear Isshinryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "2704 Exchange Drive, Wilmington, NC 28405",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(910) 392-3703",
+   "web": "https://capefearisshinryu.com",
+   "state": "NC"
+  },
+  {
+   "id": "nj-don-nagle-s-school-of-isshinryu-karate",
+   "name": "Don Nagle's School of Isshinryu Karate",
+   "name_ja": "Don Nagle's School of Isshinryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "371 Central Avenue, Jersey City, NJ 07307",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(201) 945-8922",
+   "web": "https://www.donnaglesisshinryujc.com",
+   "state": "NJ"
+  },
+  {
+   "id": "nj-edison-karate",
+   "name": "Edison Karate",
+   "name_ja": "Edison Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "55 Parsonage Rd, Edison, NJ 08837",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(908) 507-2285",
+   "web": "https://www.edisonkarate.com",
+   "state": "NJ"
+  },
+  {
+   "id": "md-elkton-dojo",
+   "name": "Elkton Dojo",
+   "name_ja": "Elkton Dojo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "955 Blue Ball Road, Elkton, MD 21921",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(410) 441-0724",
+   "web": "https://m.facebook.com/p/Elkton-Dojo-100083044761299/",
+   "state": "MD"
+  },
+  {
+   "id": "nj-golden-rule-karate-fitness",
+   "name": "Golden Rule Karate & Fitness",
+   "name_ja": "Golden Rule Karate & Fitness",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "26 Wall Street, Oxford, NJ 07863",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(908) 453-2129",
+   "email": "info@goldenrulekaratefitness.com",
+   "state": "NJ"
+  },
+  {
+   "id": "nj-jersey-judo-karate-academy",
+   "name": "Jersey Judo Karate Academy",
+   "name_ja": "Jersey Judo Karate Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "501 Rt 46 at the corner of Dell Ave, Kenvil, NJ 07847",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(973) 328-0595",
+   "web": "https://www.jerseyjudo.com",
+   "state": "NJ"
+  },
+  {
+   "id": "nj-new-jersey-martial-arts-academy",
+   "name": "New Jersey Martial Arts Academy",
+   "name_ja": "New Jersey Martial Arts Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "142 Lakeside Blvd., Landing, NJ 07850",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(973) 770-4555",
+   "web": "https://www.njmartialart.com/",
+   "state": "NJ"
+  },
+  {
+   "id": "ny-new-paltz-karate-academy",
+   "name": "New Paltz Karate Academy",
+   "name_ja": "New Paltz Karate Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "2 North Front Street, New Paltz, NY 12561",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(845) 255-4523",
+   "web": "https://tokarate.com/",
+   "state": "NY"
+  },
+  {
+   "id": "md-ocean-pines-martial-arts",
+   "name": "Ocean Pines Martial Arts",
+   "name_ja": "Ocean Pines Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "10441 Racetrack Rd #5, Berlin, MD 21811",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(410) 390-2032",
+   "web": "https://oceanpinesmartialarts.com",
+   "state": "MD"
+  },
+  {
+   "id": "nj-pure-karate",
+   "name": "Pure Karate",
+   "name_ja": "Pure Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "41 Pine St Unit #12, Rockaway, NJ 07866",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(973) 784-3777",
+   "web": "https://puremixedmartialarts.com/",
+   "state": "NJ"
+  },
+  {
+   "id": "nj-thaxton-martial-arts",
+   "name": "Thaxton Martial Arts",
+   "name_ja": "Thaxton Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1780 W. 7th Street, Piscataway, NJ 08854",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(908) 444-0805",
+   "web": "https://www.thaxtonmartialarts.com",
+   "state": "NJ"
+  },
+  {
+   "id": "tx-ushi-dojo",
+   "name": "Ushi Dojo",
+   "name_ja": "Ushi Dojo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "20510 Atascocita Shores Drive, Humble, TX 77346",
+   "about": "Isshin-ryū school listed by American Isshinryu.",
+   "about_ja": "Isshin-ryū school listed by American Isshinryu.",
+   "sources": [
+    {
+     "label": "American Isshinryu dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "state": "TX"
+  },
+  {
+   "id": "al-andalusia-isshin-ryu-karate",
+   "name": "Andalusia Isshin-ryu Karate",
+   "name_ja": "Andalusia Isshin-ryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "2457 Easley Dr, Andalusia, AL 36420",
+   "about": "Isshin-ryū school listed by the International Isshin-ryu Karate Association (IIKA). Opened 1995.",
+   "about_ja": "Isshin-ryū school listed by the International Isshin-ryu Karate Association (IIKA). Opened 1995.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Mark Rudd",
+   "state": "AL"
+  },
+  {
+   "id": "tn-crossville-isshin-ryu-karate-academy",
+   "name": "Crossville Isshin-ryu Karate Academy",
+   "name_ja": "Crossville Isshin-ryu Karate Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1222 Dayton Ave, Crossville, TN 38555",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Marty Robbins",
+   "state": "TN"
+  },
+  {
+   "id": "ky-boone-trail-isshin-ryu-karate-school",
+   "name": "Boone Trail Isshin-ryu Karate School",
+   "name_ja": "Boone Trail Isshin-ryu Karate School",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "129 S 20th St, Middlesboro, KY 40965",
+   "about": "Isshin-ryū school listed by the IIKA and WUIKA USA. Phone and Facebook from WUIKA; street address from IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA and WUIKA USA. Phone and Facebook from WUIKA; street address from IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "606-248-8855",
+   "web": "https://facebook.com/BooneTrailSchoolOfIsshinryuKarate",
+   "instructor": "Master Michael Taylor (IIKA); Danny Smith (WUIKA)",
+   "state": "KY"
+  },
+  {
+   "id": "tn-bryan-college-martial-arts",
+   "name": "Bryan College Martial Arts",
+   "name_ja": "Bryan College Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "721 Bryan Dr, Dayton, TN 37321",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master David Holcomb",
+   "state": "TN"
+  },
+  {
+   "id": "tn-cc-isshin-ryu-karate-school",
+   "name": "CC Isshin-ryu Karate School",
+   "name_ja": "CC Isshin-ryu Karate School",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1357 Dolly Parton Pkwy, Sevierville, TN 37862",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Freddie Cantrell",
+   "state": "TN"
+  },
+  {
+   "id": "tn-cleveland-school-of-isshin-ryu-karate",
+   "name": "Cleveland School of Isshin-ryu Karate",
+   "name_ja": "Cleveland School of Isshin-ryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "6392 Dalton Pike, Cleveland, TN 37323",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Breck Helms",
+   "state": "TN"
+  },
+  {
+   "id": "al-grandview-isshin-ryu",
+   "name": "Grandview Isshin-ryu",
+   "name_ja": "Grandview Isshin-ryu",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "4700 Camp Grandview Road, Prattville, AL 36006",
+   "about": "Isshin-ryū school listed by the IIKA. IIKA spells the city 'Pratville'.",
+   "about_ja": "Isshin-ryū school listed by the IIKA. IIKA spells the city 'Pratville'.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master April Bickhaus",
+   "state": "AL"
+  },
+  {
+   "id": "tn-karate-five-dojo",
+   "name": "Karate Five Dojo",
+   "name_ja": "Karate Five Dojo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "3816 Oakland Dr, Knoxville, TN 37918",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Willie Wilson",
+   "state": "TN"
+  },
+  {
+   "id": "tn-kelly-s-heroes",
+   "name": "Kelly's Heroes",
+   "name_ja": "Kelly's Heroes",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "200 E Main St, Rogersville, TN 37857",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Kelly Markham",
+   "state": "TN"
+  },
+  {
+   "id": "tn-lewis-school-of-isshin-ryu-karate",
+   "name": "Lewis School of Isshin-ryu Karate",
+   "name_ja": "Lewis School of Isshin-ryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "8215 Foxworth Trail, Powell, TN 37849",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Jerry M. Lewis",
+   "state": "TN"
+  },
+  {
+   "id": "tn-maryville-isshin-ryu-karate-school",
+   "name": "Maryville Isshin-ryu Karate School",
+   "name_ja": "Maryville Isshin-ryu Karate School",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1537 Dalton St., Alcoa, TN 37701",
+   "about": "Isshin-ryū school listed by the IIKA. Opened 1967.",
+   "about_ja": "Isshin-ryū school listed by the IIKA. Opened 1967.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Pete Simmons",
+   "state": "TN"
+  },
+  {
+   "id": "tn-maryville-martial-arts",
+   "name": "Maryville Martial Arts",
+   "name_ja": "Maryville Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "600 Tarpley St, Maryville, TN 37804",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Mike Caldwell",
+   "state": "TN"
+  },
+  {
+   "id": "tn-nashville-dojo",
+   "name": "Nashville Dojo",
+   "name_ja": "Nashville Dojo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "13260B Lebanon Pike, Mount Juliet, TN 37122",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Mr. John Viall",
+   "state": "TN"
+  },
+  {
+   "id": "sc-northern-shaolin-school-of-martial-arts",
+   "name": "Northern Shaolin School of Martial Arts",
+   "name_ja": "Northern Shaolin School of Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "2354 Ebenezer Rd Suite B, Rock Hill, SC 29732",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Mr. Delmar Minor",
+   "state": "SC"
+  },
+  {
+   "id": "tn-oak-ridge-atomic-city-martial-arts",
+   "name": "Oak Ridge Atomic City Martial Arts",
+   "name_ja": "Oak Ridge Atomic City Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "109 Towne Road, Oak Ridge, TN 37830",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Bill Duncan",
+   "state": "TN"
+  },
+  {
+   "id": "tn-oneheart-dojo",
+   "name": "Oneheart Dojo",
+   "name_ja": "Oneheart Dojo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1211 Apache St, Athens, TN 37303",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Dennis Thomas",
+   "state": "TN"
+  },
+  {
+   "id": "tn-park-s-isshin-ryu-karate",
+   "name": "Park's Isshin-ryu Karate",
+   "name_ja": "Park's Isshin-ryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "285 Main St, Dayton, TN 37321",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Steve Fisher",
+   "state": "TN"
+  },
+  {
+   "id": "tn-roane-school-of-isshin-ryu-karate",
+   "name": "Roane School of Isshin-ryu Karate",
+   "name_ja": "Roane School of Isshin-ryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "318 Trenton St, Harriman, TN 37748",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Tommy True",
+   "state": "TN"
+  },
+  {
+   "id": "tn-scarborough-s-academy-of-isshin-ryu",
+   "name": "Scarborough's Academy of Isshin-ryu",
+   "name_ja": "Scarborough's Academy of Isshin-ryu",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "653 Laurel Bluff Rd, Kingston, TN 37763",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Randy Scarborough",
+   "state": "TN"
+  },
+  {
+   "id": "tn-the-lebanon-dojo",
+   "name": "The Lebanon Dojo",
+   "name_ja": "The Lebanon Dojo",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "108 Webster Lane, Lebanon, TN 37803",
+   "about": "Isshin-ryū school listed by the IIKA. IIKA gives ZIP 37803, which is a Maryville-area ZIP; Lebanon, TN is usually 37087/37090. Verify before pinning.",
+   "about_ja": "Isshin-ryū school listed by the IIKA. IIKA gives ZIP 37803, which is a Maryville-area ZIP; Lebanon, TN is usually 37087/37090. Verify before pinning.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Tony Williams",
+   "state": "TN"
+  },
+  {
+   "id": "tn-volunteer-school-of-isshin-ryu-karate",
+   "name": "Volunteer School of Isshin-ryu Karate",
+   "name_ja": "Volunteer School of Isshin-ryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "500 W Main St, Rogersville, TN 37857",
+   "about": "Isshin-ryū school listed by the IIKA.",
+   "about_ja": "Isshin-ryū school listed by the IIKA.",
+   "sources": [
+    {
+     "label": "IIKA dojo directory",
+     "url": "https://www.iika.org/iika-dojo-directory/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Gary Varnell",
+   "state": "TN"
   }
  ]
 }

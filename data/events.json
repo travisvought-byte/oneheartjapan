@@ -1,0 +1,285 @@
+{
+ "note": "Recurring annual events only; no specific dates. Checked 2026-12-21.",
+ "events": [
+  {
+   "id": "naha-otsunahiki",
+   "name": "Naha Great Tug-of-War (Naha Otsunahiki)",
+   "name_ja": "那覇大綱挽",
+   "when": "October, usually the weekend of Japan's Sports Day holiday (second Monday of October). Part of the wider Naha Festival.",
+   "when_ja": "10月（例年スポーツの日の連休頃）。那覇まつりの一環。",
+   "where": "Kumoji intersection on National Route 58, central Naha, near Kokusai-dori",
+   "about": "A huge straw rope, about 200 m long and around 40 tons, is pulled by thousands of people split into East and West teams. It holds a Guinness record as the world's largest rope tug-of-war made of rice straw. Anyone can join the pull; afterward people cut pieces of the rope to take home for good luck. U.S. service members take part every year.",
+   "about_ja": "全長約200m、重さ約40トンの大綱を東西に分かれた数千人が引き合う、ギネス認定の世界一の藁綱引き。誰でも参加でき、終了後は縁起物として綱の一部を持ち帰る人も多い。",
+   "web": "https://visitokinawajapan.com/?p=489",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau)",
+     "url": "https://visitokinawajapan.com/?p=489"
+    },
+    {
+     "label": "MCIPAC (Marine Corps Installations Pacific)",
+     "url": "https://www.mcipac.marines.mil/Media-Room/News/Article/531538/largest-tug-of-war-battle-offers-great-competition-glance-into-local-history"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Naha_Tug-of-war"
+    }
+   ]
+  },
+  {
+   "id": "okinawa-zento-eisa",
+   "name": "Okinawa Zento Eisa Festival",
+   "name_ja": "沖縄全島エイサーまつり",
+   "when": "Late August or September, on the weekend after Obon (lunar calendar), so the date moves each year. Three days.",
+   "when_ja": "旧盆明けの週末（8月下旬〜9月、毎年変動）。3日間開催。",
+   "where": "Okinawa City (Koza): Michijunee street parade near Goya crossroads and Gate 2 Street; main shows at Koza Sports Park athletic stadium",
+   "about": "Okinawa's biggest Eisa event. Eisa is the drum dance young people perform at Obon to send off ancestors' spirits. Top troupes from around the island perform with taiko drums, sanshin and chanting. Day one is a street parade; the main days fill the stadium. Ticketed seating plus free areas.",
+   "about_ja": "旧盆に祖先を送るエイサーの最大の祭典。県内各地の青年会が太鼓・三線・囃子で演舞。初日は道ジュネー（パレード）、2・3日目はコザ運動公園で本番。",
+   "web": "https://www.zentoeisa.com/en/info.html",
+   "sources": [
+    {
+     "label": "Official site (Zento Eisa Executive Committee)",
+     "url": "https://www.zentoeisa.com/en/info.html"
+    },
+    {
+     "label": "Kozaweb (Okinawa City local guide)",
+     "url": "https://en.kozaweb.jp/categoryPages/28"
+    },
+    {
+     "label": "Government of Japan, Highlighting Japan",
+     "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201908/201908_12_en.html"
+    }
+   ]
+  },
+  {
+   "id": "obon-eisa-season",
+   "name": "Obon (Kyu Bon) and neighborhood Eisa",
+   "name_ja": "旧盆とエイサー",
+   "when": "Days 13-15 of the 7th lunar month, which falls in August or early September. Dates change every year.",
+   "when_ja": "旧暦7月13日〜15日（8月〜9月上旬、毎年変動）。",
+   "where": "Island-wide, in neighborhoods and family homes",
+   "about": "Okinawans observe Obon by the old lunar calendar. Families welcome ancestors home (Unkee), gather for three days, and send them off on the last night (Ukui). Local youth groups dance Eisa through the streets at night, going house to house. Expect traffic, closed family businesses, and lots of drumming in the evenings.",
+   "about_ja": "沖縄の盆は旧暦で行う。ウンケーで祖先を迎え、ウークイで送る。夜には各地域の青年会が道ジュネーでエイサーを踊り歩く。",
+   "web": "",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan, Eisa",
+     "url": "https://visitokinawajapan.com/?p=635"
+    },
+    {
+     "label": "Kadena Air Base news",
+     "url": "https://www.kadena.af.mil/News/Article/770857/okinawa-community-shares-eisa-festival/"
+    }
+   ]
+  },
+  {
+   "id": "shurijo-castle-festival",
+   "name": "Shurijo Castle Festival",
+   "name_ja": "首里城祭",
+   "when": "Late October to early November (several days; exact dates vary).",
+   "when_ja": "10月下旬〜11月上旬（毎年変動）。",
+   "where": "Shurijo Castle Park, Naha; Ryukyu Dynasty Procession along Kokusai-dori",
+   "about": "Recreates Ryukyu Kingdom court life: the king and queen procession, the ceremony receiving Chinese envoys, and traditional dance and music. The costumed Ryukyu Dynasty Procession on Kokusai-dori is the best free view. The main hall burned in 2019 and is being rebuilt, so the festival program around the castle has changed in recent years; check the current year's plan.",
+   "about_ja": "琉球王朝の儀式を再現する祭り。国際通りの琉球王朝絵巻行列、冊封儀式、古典芸能など。2019年の火災後、正殿は復元工事中で内容が変わる場合あり。",
+   "web": "https://visitokinawajapan.com/discover/events/shurijo-castle-festival",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan",
+     "url": "https://visitokinawajapan.com/discover/events/shurijo-castle-festival"
+    },
+    {
+     "label": "Ryukyu Shimpo (English)",
+     "url": "https://english.ryukyushimpo.jp/2015/11/08/23966/"
+    }
+   ]
+  },
+  {
+   "id": "naha-hari",
+   "name": "Naha Hari Dragon Boat Races",
+   "name_ja": "那覇ハーリー",
+   "when": "May 3-5, during Japan's Golden Week holidays.",
+   "when_ja": "5月3日〜5日（ゴールデンウィーク）。",
+   "where": "Naha Port area (Naha New Port wharf), Naha",
+   "about": "Okinawa's largest dragon boat race, praying for safe seas and good fishing. Huge dragon-shaped boats race in the main event, and company, community and U.S. military teams enter the open races. Food stalls, concerts and fireworks run alongside.",
+   "about_ja": "航海安全と豊漁を祈る県内最大のハーリー。大型の爬竜船の本バーリーのほか、企業や米軍チームも参加する一般レース、屋台、ステージ、花火がある。",
+   "web": "https://visitokinawajapan.com/travel-inspiration/hari-okinawa-maritime-festivals/",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan, Hari maritime festivals",
+     "url": "https://visitokinawajapan.com/travel-inspiration/hari-okinawa-maritime-festivals/"
+    },
+    {
+     "label": "Kadena Air Base, 2026 Naha Hari",
+     "url": "https://www.kadena.af.mil/News/Display/Article/4479540/dragons-on-the-water-kadena-air-base-teams-take-on-the-2026-naha-hari/"
+    },
+    {
+     "label": "U.S. Army",
+     "url": "https://www.army.mil/article/292215"
+    }
+   ]
+  },
+  {
+   "id": "itoman-hare",
+   "name": "Itoman Hare (Itoman Harley)",
+   "name_ja": "糸満ハーレー",
+   "when": "The 4th day of the 5th lunar month (Yukkanuhi), which lands in late May or June. Date changes every year.",
+   "when_ja": "旧暦5月4日（ユッカヌヒー、5月下旬〜6月頃、毎年変動）。",
+   "where": "Itoman fishing port, Itoman (south Okinawa)",
+   "about": "The most traditional of the island's boat races, held by fishing communities for centuries. A bell rings to start. A highlight is the capsize race, where crews flip their boat mid-race, right it, bail it out and keep rowing. Held on the traditional day even on weekdays.",
+   "about_ja": "漁師町・糸満で古くから続く伝統のハーレー。鐘の合図でスタートし、途中でわざと船を転覆させ起こして漕ぎ続ける「クンヌカセー（転覆競漕）」が見どころ。",
+   "web": "",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan, Hari maritime festivals",
+     "url": "https://visitokinawajapan.com/travel-inspiration/hari-okinawa-maritime-festivals/"
+    },
+    {
+     "label": "Ryukyu Shimpo (English)",
+     "url": "https://english.ryukyushimpo.jp/2016/06/14/25238/"
+    },
+    {
+     "label": "Stars and Stripes Okinawa",
+     "url": "https://okinawa.stripes.com/travel/more-dragon-boat-races-okinawa.html"
+    }
+   ]
+  },
+  {
+   "id": "nago-cherry-blossom-festival",
+   "name": "Nago Cherry Blossom Festival",
+   "name_ja": "名護さくら祭り",
+   "when": "Late January (usually the last weekend). Okinawa's cherry trees bloom earliest in Japan, from mid-January to February.",
+   "when_ja": "1月下旬（例年最終週末頃）。開花は1月中旬〜2月。",
+   "where": "Nago Central Park (Nago Castle Ruins), Nago, northern Okinawa",
+   "about": "One of Japan's first cherry blossom festivals of the year. Okinawa's deep-pink Kanhi-zakura trees line the slope up to the old castle ruins, listed among Japan's top 100 cherry blossom spots. Parades, stage shows and food stalls downtown.",
+   "about_ja": "日本で最も早い桜まつりの一つ。濃いピンクの寒緋桜が名護城跡へ続く坂を彩る。日本さくら名所100選。パレードや屋台も。",
+   "web": "https://visitokinawajapan.com/discover/events/nago-cherry-blossom-festival/",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan",
+     "url": "https://visitokinawajapan.com/discover/events/nago-cherry-blossom-festival/"
+    },
+    {
+     "label": "Nippon.com, Japan's Top 100 Blossoms: Nago Castle Park",
+     "url": "https://www.nippon.com/en/guide-to-japan/sakura00147001/"
+    }
+   ]
+  },
+  {
+   "id": "motobu-yaedake-cherry-blossom-festival",
+   "name": "Motobu Yaedake Cherry Blossom Festival",
+   "name_ja": "本部八重岳桜まつり",
+   "when": "Late January to early February (roughly two weeks; dates vary with bloom).",
+   "when_ja": "1月下旬〜2月上旬（開花状況により変動）。",
+   "where": "Mount Yae (Yaedake), Motobu Town, northern Okinawa",
+   "about": "The road up Mount Yae is lined with thousands of Kanhi-zakura trees, often called the earliest cherry blossoms in Japan. Drive or walk the 4 km road to the top; festival stalls and events at the base. Weekends get crowded.",
+   "about_ja": "八重岳の山道約4kmに数千本の寒緋桜が咲く、日本一早い桜の名所の一つ。ふもとで祭りの催しや屋台。週末は混雑。",
+   "web": "",
+   "sources": [
+    {
+     "label": "Government of Japan, Highlighting Japan (Apr 2024)",
+     "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/202404/202404_06_en.html"
+    },
+    {
+     "label": "Japan Travel",
+     "url": "https://en.japantravel.com/okinawa/motobu-yaedake-cherry-blossom-festival/69484"
+    }
+   ]
+  },
+  {
+   "id": "okinawa-marathon",
+   "name": "Okinawa Marathon",
+   "name_ja": "おきなわマラソン",
+   "when": "February, usually the third Sunday. Entry opens months ahead.",
+   "when_ja": "2月（例年第3日曜日頃）。エントリーは数か月前から。",
+   "where": "Starts and finishes at Okinawa Comprehensive Athletic Park, Okinawa City; course runs through central Okinawa towns",
+   "about": "A full marathon of about 12,000 runners, known for crowds handing out local snacks and drinks along the route. There is also a 10 km race, and a mini marathon the day before. Overseas entries go through the international entry page.",
+   "about_ja": "約1万2千人が走るフルマラソン。沿道の私設エイドや応援が名物。10kmの部、前日のミニマラソンもある。",
+   "web": "https://www.sportsentry.ne.jp/event/t/97137",
+   "sources": [
+    {
+     "label": "Official entry page (Sports Entry)",
+     "url": "https://www.sportsentry.ne.jp/event/t/97137"
+    },
+    {
+     "label": "Kozaweb (Okinawa City)",
+     "url": "https://en.kozaweb.jp/events/show/25235"
+    },
+    {
+     "label": "Ryukyu Shimpo (English)",
+     "url": "https://english.ryukyushimpo.jp/2018/03/15/28587/"
+    }
+   ]
+  },
+  {
+   "id": "okinawa-memorial-day",
+   "name": "Okinawa Memorial Day (Irei no Hi)",
+   "name_ja": "慰霊の日",
+   "when": "June 23 every year (Okinawa's own public holiday; schools and prefectural offices close).",
+   "when_ja": "毎年6月23日（沖縄県の休日）。",
+   "where": "Okinawa Peace Memorial Park, Mabuni, Itoman; observances island-wide",
+   "about": "Marks the end of organized fighting in the 1945 Battle of Okinawa, in which more than 200,000 people died, about half of them Okinawan civilians. The prefecture holds a memorial ceremony at the Peace Memorial Park, with a moment of silence at noon. The Cornerstone of Peace there lists the names of the dead of every nationality, including Americans. U.S. bases hold their own ceremonies. A respectful, solemn day.",
+   "about_ja": "1945年の沖縄戦で組織的戦闘が終結した日。糸満市摩文仁の平和祈念公園で沖縄全戦没者追悼式が行われ、正午に黙とう。平和の礎には国籍を問わず戦没者の名が刻まれている。",
+   "web": "",
+   "sources": [
+    {
+     "label": "Prime Minister's Office of Japan, 2025 memorial ceremony",
+     "url": "https://japan.kantei.go.jp/103/actions/202506/23okinawa.html"
+    },
+    {
+     "label": "Kadena Air Base news",
+     "url": "https://www.kadena.af.mil/News/Display/Article/4528549/kadena-honors-battle-of-okinawa-legacy-during-memorial-day-ceremony/"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Okinawa_Memorial_Day"
+    }
+   ]
+  },
+  {
+   "id": "kadena-america-fest",
+   "name": "America Fest (Kadena Air Base open house)",
+   "name_ja": "アメリカフェスト（嘉手納基地）",
+   "when": "Varies by year. Recent years have been in spring (March or April); earlier years were in summer. Watch Kadena's official page.",
+   "when_ja": "毎年変動（近年は3〜4月の春開催、以前は夏）。基地公式ページで確認。",
+   "where": "Kadena Air Base (Kadena Town / Okinawa City), public gates announced each year",
+   "about": "Kadena opens to the public for a weekend: aircraft static displays, flyovers, American food, live music and family activities. Japanese visitors come in large numbers. Bring photo ID; bag rules and prohibited items are posted before the event.",
+   "about_ja": "嘉手納基地が一般開放される週末イベント。航空機展示、アメリカンフード、ライブなど。身分証が必要、持ち込み制限あり。",
+   "web": "https://www.kadena.af.mil/America-Fest",
+   "sources": [
+    {
+     "label": "Kadena Air Base, official America Fest page",
+     "url": "https://www.kadena.af.mil/America-Fest"
+    },
+    {
+     "label": "Kadena Air Base, AmFest 25",
+     "url": "https://www.kadena.af.mil/News/Display/Article/4133656/amfest-25-kadena-opens-doors-to-community/"
+    }
+   ]
+  },
+  {
+   "id": "camp-foster-festival",
+   "name": "Camp Foster Festival (Foster Fest)",
+   "name_ja": "キャンプ・フォスター フェスティバル",
+   "when": "Early July, around U.S. Independence Day (a weekend; dates announced each year).",
+   "when_ja": "7月上旬（米国独立記念日前後の週末、毎年発表）。",
+   "where": "Camp Foster (Marine Corps Base Camp Butler), Ginowan / Chatan / Kitanakagusuku area",
+   "about": "A Marine Corps base festival open to the local community, with concerts, carnival rides, American and Okinawan food, and fireworks. Check entry gates and ID rules on MCB Camp Butler's official channels before going.",
+   "about_ja": "地域住民に開放される海兵隊基地の祭り。コンサート、乗り物、屋台、花火。入場ゲートと身分証の条件は公式発表を確認。",
+   "web": "",
+   "sources": [
+    {
+     "label": "MCB Camp Butler (official)",
+     "url": "https://www.mcbbutler.marines.mil/Media-Room/News/Article/Article/3850990/local-communities-military-members-gather-for-camp-foster-festival-2024"
+    },
+    {
+     "label": "MCIPAC, Foster Fest news tag",
+     "url": "https://www.mcipac.marines.mil/Media-Room/News/Tag/280048/foster-fest/"
+    },
+    {
+     "label": "Stars and Stripes Okinawa",
+     "url": "https://okinawa.stripes.com/travel/get-ready-to-enjoy-foster-festival-on-july-5-and-6-in-okinawa.html"
+    }
+   ]
+  }
+ ]
+}

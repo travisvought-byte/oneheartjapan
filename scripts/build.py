@@ -28,10 +28,10 @@ def shell(fn, title, body):
 <body data-l="en"><a class="skip" href="#main">Skip to content / 本文へ</a>
 <header><a class="brand" href="index.html"><span aria-hidden="true">●</span> One Heart Japan</a>
 <nav aria-label="Main">{nav}</nav>
-<button class="lang" id="lang" type="button" aria-label="Switch language / 言語切替">日本語</button></header>
+<button class="lang" id="lang" type="button" lang="ja">日本語</button></header>
 <main id="main">
 {body}
-<p><a class="share" id="line" href="#">LINE<span class="en"> share</span><span class="ja">で送る</span></a></p>
+<p><a class="share" id="line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Foneheartjapan.com%2F' + fn + '">LINE<span class="en"> share</span><span class="ja">で送る</span></a></p>
 </main>
 <footer><p class="en">One Heart Japan, from Ohio, the Heart of America, to the Heart of Japan. Built by Travis Vought, a U.S. Marine veteran who lived in Japan. Every listing links its sources and the date checked. Corrections or a place to add: travis@vethomeguard.org</p>
 <p class="ja">One Heart Japan：アメリカのハート・オハイオ州から日本のハートへ。日本在住経験のある米海兵隊退役軍人トラビス・ヴォートが運営。掲載情報はすべて出典と確認日付き。訂正・掲載のご連絡：travis@vethomeguard.org</p>
@@ -80,6 +80,19 @@ def generated():
 
 
 
+def events_html():
+    ev = json.loads((ROOT / 'data/events.json').read_text(encoding='utf-8'))['events']
+    out = []
+    for x in ev:
+        src = ' · '.join(f'<a href="{e(s["url"])}">{e(s["label"])}</a>' for s in x['sources'])
+        out.append(f'''<article class="card listing" id="ev-{x["id"]}"><p class="tag"><span aria-hidden="true">🎉</span> <span class="en">{e(x.get("when",""))}</span><span class="ja">{e(x.get("when_ja") or x.get("when",""))}</span></p>
+<h3><span class="en">{e(x["name"])}</span><span class="ja">{e(x.get("name_ja") or x["name"])}</span></h3>
+<p class="en">{e(x.get("about",""))}</p><p class="ja">{e(x.get("about_ja") or "")}</p>
+{f'<p>📍 {e(x["where"])}</p>' if x.get("where") else ''}
+<p class="src"><span class="en">Sources</span><span class="ja">出典</span>: {src}</p></article>''')
+    return '<div class="cards">' + ''.join(out) + '</div>'
+
+
 def map_page():
     pts = [{'id': p['id'], 'n': p['name'], 'nj': p['name_ja'], 'a': p['address'], 'c': CAT[p['category']][0] + ' ' + CAT[p['category']][1], 'lat': p['lat'], 'lon': p['lon']} for p in DATA['places'] if 'lat' in p]
     total = len(DATA['places'])
@@ -93,7 +106,10 @@ def map_page():
 var P={json.dumps(pts, ensure_ascii=False)};
 var m=L.map('map').setView([26.33,127.8],9);
 L.tileLayer('https://{{s}}.tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}}).addTo(m);
-var g=[];P.forEach(function(p){{var ja=document.body.getAttribute('data-l')==='ja';var mk=L.marker([p.lat,p.lon],{{title:p.n}}).addTo(m).bindPopup('<strong>'+(ja?p.nj:p.n)+'</strong><br>'+p.c+'<br>'+p.a+'<br><a href="directory.html#'+p.id+'">Details</a>');g.push([p.lat,p.lon]);}});
+var g=[];P.forEach(function(p){{L.marker([p.lat,p.lon],{{title:p.n}}).addTo(m).bindPopup(function(){{var ja=document.body.getAttribute('data-l')==='ja';var d=document.createElement('div');var s=document.createElement('strong');s.textContent=ja?p.nj:p.n;d.appendChild(s);d.appendChild(document.createElement('br'));d.appendChild(document.createTextNode(p.c+' · '+p.a));d.appendChild(document.createElement('br'));var a=document.createElement('a');a.href='directory.html#'+p.id;a.textContent=ja?'詳細':'Details';d.appendChild(a);return d;}});g.push([p.lat,p.lon]);}});
+var ok=g.filter(function(x){{return x[1]>100;}});if(ok.length)m.fitBounds(ok,{{padding:[30,30]}});
+var btn=document.createElement('p');btn.innerHTML='<button type="button" class="lang" id="ohio-view">Show Ohio / オハイオを表示</button> <button type="button" class="lang" id="oki-view">Show Okinawa / 沖縄を表示</button>';document.getElementById('map').before(btn);
+document.getElementById('ohio-view').onclick=function(){{var o=g.filter(function(x){{return x[1]<0;}});if(o.length)m.fitBounds(o,{{padding:[30,30]}});}};document.getElementById('oki-view').onclick=function(){{if(ok.length)m.fitBounds(ok,{{padding:[30,30]}});}};
 </script>
 <h2><span class="en">Pinned places</span><span class="ja">ピン留めした場所</span></h2>
 <ul>""" + ''.join(f'<li><a href="directory.html#{p["id"]}">{e(p["n"])}</a> ({e(p["c"])})</li>' for p in pts) + '</ul>'
@@ -108,6 +124,7 @@ def main():
         body = re.sub(r'^<!--.*?-->\n', '', t)
         # {{list:region:category}} expands to listing cards
         body = re.sub(r'\{\{list:(\w+):(\w+)\}\}', lambda m: listing([p for p in DATA['places'] if p['region'] == m.group(1) and (m.group(2) == 'all' or p['category'] == m.group(2))]), body)
+        body = body.replace('{{events}}', events_html())
         pages[f.name] = (title, body)
     pages.update(generated())
     pages['map.html'] = ('Map', map_page())
