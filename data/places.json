@@ -9593,6 +9593,362 @@
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜2 サンセットビーチ内",
    "web": "https://www.asoview.com/base/4179/"
+  },
+  {
+   "id": "reef-encounters-chatan",
+   "name": "Reef Encounters",
+   "name_ja": "リーフ・エンカウンターズ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1-493 Miyagi, Chatan, Okinawa",
+   "about": "Long-running English-speaking dive shop in Chatan near the Sunabe Seawall, offering shore and boat dives and courses.",
+   "about_ja": "北谷町の砂辺護岸近くにある、英語対応の老舗ダイビングショップ。ビーチ・ボートダイビングや講習を行っています。",
+   "sources": [
+    {
+     "label": "Okinawa Island Guide: Reef Encounters",
+     "url": "https://www.oki-islandguide.com/attractions/reef-encounters"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町宮城1-493",
+   "phone": "098-995-9414",
+   "lat": 26.325734,
+   "lon": 127.748299
+  },
+  {
+   "id": "piranha-divers-onna",
+   "name": "Piranha Divers Okinawa",
+   "name_ja": "ピラニアダイバーズ沖縄",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2288-532 Aza-Nakama, Onna Village, Okinawa 904-0401",
+   "about": "English- and German-friendly dive center in Onna Village on the west coast, running guided dives and courses.",
+   "about_ja": "西海岸の恩納村にある、英語・ドイツ語対応のダイビングセンター。ガイドダイビングや講習を行っています。",
+   "sources": [
+    {
+     "label": "taucher.net: Piranha Divers Okinawa",
+     "url": "https://taucher.net/tauchbasis-piranha_divers_okinawa-faz10809"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0401 沖縄県国頭郡恩納村字仲間2288-532",
+   "phone": "080-4277-1155",
+   "web": "http://www.piranha-divers.jp"
+  },
+  {
+   "id": "nuchi-masu-salt-factory",
+   "name": "Nuchi Masu Salt Factory (Nuchi-Una)",
+   "name_ja": "ぬちまーす 製塩ファクトリー（ぬちうなー）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "2768 Miyagi, Yonashiro, Uruma City, Okinawa 904-2423",
+   "about": "Sea salt factory on Miyagi Island, reached by bridges from the Kaichu Doro sea road. Free tour of the salt-making process, a salt cafe and shop, and an ocean lookout.",
+   "about_ja": "海中道路から橋でつながる宮城島の製塩工場。塩づくりの見学は無料で、塩カフェ、売店、海を望む展望スポットがあります。",
+   "sources": [
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE)",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-140"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-2423 沖縄県うるま市与那城宮城2768",
+   "phone": "098-983-1140",
+   "web": "http://www.nutima-su.jp",
+   "hours": "9:00-17:30"
+  },
+  {
+   "id": "gifu-castle",
+   "name": "Gifu Castle",
+   "name_ja": "岐阜城",
+   "category": "culture",
+   "region": "japan",
+   "address": "18 Tenshukaku, Gifu, Gifu Prefecture",
+   "about": "Hilltop castle on Mt. Kinka, long tied to Oda Nobunaga, in Gifu, sister city of Cincinnati, Ohio.",
+   "about_ja": "金華山の山頂に建つ城で、織田信長ゆかりの地。岐阜市はオハイオ州シンシナティの姉妹都市です。",
+   "sources": [
+    {
+     "label": "Gifu Prefecture Tourism (kankou-gifu.jp)",
+     "url": "https://www.kankou-gifu.jp/spot/912/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "岐阜県岐阜市天守閣18",
+   "phone": "058-263-4853"
+  },
+  {
+   "id": "suzuka-circuit",
+   "name": "Suzuka Circuit",
+   "name_ja": "鈴鹿サーキット",
+   "category": "culture",
+   "region": "japan",
+   "address": "7992 Inou-cho, Suzuka, Mie 510-0295",
+   "about": "Honda-built racing circuit, home of the Japanese Grand Prix, in Suzuka, sister city of Bellefontaine, Ohio (near Honda's Ohio plants).",
+   "about_ja": "ホンダが建設したF1日本グランプリの舞台。鈴鹿市はオハイオ州ベルフォンテーンの姉妹都市です。",
+   "sources": [
+    {
+     "label": "Mie Prefecture Tourism (kankomie.or.jp)",
+     "url": "https://www.kankomie.or.jp/spot/3100"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒510-0295 三重県鈴鹿市稲生町7992",
+   "phone": "059-378-1111",
+   "web": "https://www.suzukacircuit.jp/",
+   "lat": 34.849963,
+   "lon": 136.541191
+  },
+  {
+   "id": "iwashimizu-hachimangu",
+   "name": "Iwashimizu Hachimangu Shrine",
+   "name_ja": "石清水八幡宮",
+   "category": "culture",
+   "region": "japan",
+   "address": "30 Yawata Takabo, Yawata, Kyoto",
+   "about": "One of Japan's leading Hachiman shrines, on Mt. Otokoyama, in Yawata, sister city of Milan, Ohio. Its grounds hold a monument to Thomas Edison, whose first bulbs used local bamboo; Edison was born in Milan.",
+   "about_ja": "男山に鎮座する八幡宮の代表的な神社。八幡市はエジソンの生誕地、オハイオ州ミラノの姉妹都市です。",
+   "sources": [
+    {
+     "label": "Rurubu &more.",
+     "url": "https://rurubu.jp/andmore/spot/80027614"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "京都府八幡市八幡高坊30",
+   "phone": "075-981-3001"
+  },
+  {
+   "id": "bitchu-matsuyama-castle",
+   "name": "Bitchu Matsuyama Castle",
+   "name_ja": "備中松山城",
+   "category": "culture",
+   "region": "japan",
+   "address": "1 Uchisange, Takahashi, Okayama",
+   "about": "Japan's highest original-keep mountain castle, often seen above a sea of clouds, in Takahashi, sister city of Troy, Ohio. Phone is the Takahashi tourism association.",
+   "about_ja": "現存天守を持つ山城で最も高い所にあり、雲海に浮かぶ姿で有名。高梁市はオハイオ州トロイの姉妹都市です(電話は高梁市観光協会)。",
+   "sources": [
+    {
+     "label": "Rurubu &more.",
+     "url": "https://rurubu.jp/andmore/spot/80033940"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "岡山県高梁市内山下1",
+   "phone": "0866-21-0461"
+  },
+  {
+   "id": "ryukyu-onsen-ryujin-no-yu",
+   "name": "Ryukyu Onsen Ryujin no Yu (Senagajima Hotel)",
+   "name_ja": "琉球温泉 龍神の湯（瀬長島ホテル）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "174-5 Senaga, Tomigusuku City, Okinawa 901-0233",
+   "about": "Natural hot spring on Senagajima, minutes from Naha Airport, with ocean and sunset views. Open 6:00-24:00 (last entry 23:00), no regular holiday. Day use: adults (junior high and up) 2,000 yen, elementary 1,000 yen, infants free, hotel guests free (bath tax included). Tattoo policy not stated; call ahead. Checked 2026-12-21.",
+   "about_ja": "那覇空港から近い瀬長島の天然温泉。海と夕日を眺められます。営業6:00〜24:00（最終入館23:00）、定休日なし。日帰り料金：中学生以上2,000円、小学生1,000円、幼児無料、宿泊者無料（入湯税込み）。タトゥーの可否は記載なし、事前に電話でご確認ください。",
+   "sources": [
+    {
+     "label": "Ryukyu Onsen Senagajima Hotel, hot spring page (checked 2026-12-21)",
+     "url": "https://resorts.co.jp/senaga/en/ryujinhotspring"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-0233 沖縄県豊見城市瀬長174-5",
+   "phone": "098-851-7167",
+   "web": "https://resorts.co.jp/senaga/en/ryujinhotspring"
+  },
+  {
+   "id": "terme-villa-chula-u",
+   "name": "Terme VILLA Chula-u (The Beach Tower Okinawa)",
+   "name_ja": "Terme VILLA ちゅら～ゆ",
+   "category": "family",
+   "region": "okinawa",
+   "address": "2 Mihama, Chatan Town, Okinawa",
+   "about": "Hot spring bath and pool complex in Chatan's American Village area next to Sunset Beach. Indoor facilities 7:00-23:00 (last entry 22:00), outdoor 10:00-22:00, open daily. Fees and tattoo policy not stated in source; call ahead. Checked 2026-12-21.",
+   "about_ja": "北谷町アメリカンビレッジ、サンセットビーチ隣の温泉・プール施設。屋内7:00〜23:00（最終入館22:00）、屋外10:00〜22:00、年中無休。料金とタトゥーの可否は出典に記載なし、事前にお問い合わせください。",
+   "sources": [
+    {
+     "label": "Okinawa Island Guide, Terme Villa Chula-U (checked 2026-12-21)",
+     "url": "https://www.oki-islandguide.com/attractions/terme-villa-chula-u"
+    },
+    {
+     "label": "Rurubu spot page",
+     "url": "https://rurubu.jp/andmore/spot/80043308"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町美浜2",
+   "phone": "098-926-2611"
+  },
+  {
+   "id": "hyatt-regency-seragaki",
+   "name": "Hyatt Regency Seragaki Island, Okinawa",
+   "name_ja": "ハイアット リージェンシー 瀬良垣アイランド 沖縄",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "1108 Seragaki, Onna-son, Kunigami-gun, Okinawa",
+   "about": "343-room beachfront resort on small Seragaki Island in Onna, with six restaurants, a lagoon, infinity pool and marine activities.",
+   "about_ja": "恩納村の瀬良垣島にある343室のビーチリゾート。レストラン6店、ラグーン、インフィニティプール、マリンアクティビティがあります。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB)",
+     "url": "https://visitokinawajapan.com/?p=16845"
+    },
+    {
+     "label": "Okinawa MICE venue page",
+     "url": "https://mice.okinawastory.jp/en/en-venue/venue-all/v-761/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村瀬良垣1108",
+   "phone": "+81-98-960-4321",
+   "web": "https://www.hyatt.com/hyatt-regency/en-US/okaro-hyatt-regency-seragaki-island-okinawa"
+  },
+  {
+   "id": "halekulani-okinawa",
+   "name": "Halekulani Okinawa",
+   "name_ja": "ハレクラニ沖縄",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "1967-1 Nakama, Onna-son, Kunigami-gun, Okinawa 904-0401",
+   "about": "Luxury beach resort in Onna Village, the first Halekulani outside Hawaii.",
+   "about_ja": "恩納村のラグジュアリービーチリゾート。ハワイ以外で初めてのハレクラニです。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB)",
+     "url": "https://visitokinawajapan.com/?p=11774"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0401 沖縄県国頭郡恩納村名嘉真1967-1",
+   "phone": "+81-98-953-8600",
+   "web": "https://www.okinawa.halekulani.com/en/"
+  },
+  {
+   "id": "busena-terrace",
+   "name": "The Busena Terrace",
+   "name_ja": "ザ・ブセナテラス",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "1808 Kise, Nago, Okinawa 905-0026",
+   "about": "Resort on Cape Busena in Nago with spacious rooms, butler service, spa and marine activities; host venue of the 2000 G8 summit.",
+   "about_ja": "名護市の部瀬名岬に建つリゾート。広い客室、バトラーサービス、スパ、マリンアクティビティがあります。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB)",
+     "url": "https://visitokinawajapan.com/plan-your-trip/accommodations/the-busena-terrace/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0026 沖縄県名護市喜瀬1808",
+   "phone": "+81-980-51-1333",
+   "web": "https://www.terrace.co.jp/en/busena/"
+  },
+  {
+   "id": "hilton-okinawa-chatan",
+   "name": "Hilton Okinawa Chatan Resort",
+   "name_ja": "ヒルトン沖縄北谷リゾート",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "40-1 Mihama, Chatan-cho, Nakagami-gun, Okinawa 904-0115",
+   "about": "Family-friendly resort on the East China Sea next to American Village, with pools, kids' waterslides and a spa. Close to Camp Foster and Kadena.",
+   "about_ja": "アメリカンビレッジ近く、東シナ海を望むファミリー向けリゾート。プール、子ども用ウォータースライダー、スパがあります。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB)",
+     "url": "https://visitokinawajapan.com/plan-your-trip/accommodations/hilton-okinawa-chatan-resort/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜40-1",
+   "phone": "+81-98-901-1111",
+   "web": "https://www.hilton.com/en/hotels/okaochi-hilton-okinawa-chatan-resort/"
+  },
+  {
+   "id": "vessel-campana-okinawa",
+   "name": "Vessel Hotel Campana Okinawa",
+   "name_ja": "ベッセルホテルカンパーナ沖縄",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "9-22 Mihama, Chatan-cho, Nakagami-gun, Okinawa 904-0115",
+   "about": "Mid-range, all non-smoking hotel inside Depot Island in Chatan's American Village, with a 10th-floor view bath, a short walk to Sunset Beach.",
+   "about_ja": "北谷町美浜のデポアイランド内にある全室禁煙のホテル。10階に展望大浴場があり、サンセットビーチまで歩いてすぐです。",
+   "sources": [
+    {
+     "label": "Vessel Hotel Campana Okinawa (official)",
+     "url": "https://www.vessel-hotel.jp/campana/okinawa/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜9番地22",
+   "phone": "098-926-1188",
+   "web": "https://www.vessel-hotel.jp/campana/okinawa/"
+  },
+  {
+   "id": "okuma-private-beach-resort",
+   "name": "Okuma Private Beach & Resort",
+   "name_ja": "オクマ プライベートビーチ & リゾート",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "913 Okuma, Kunigami-son, Kunigami-gun, Okinawa",
+   "about": "Beachfront resort with cottages and villas in Yanbaru, northern Okinawa. The adjoining Okuma Beach recreation area is run by Kadena's 18th Force Support Squadron for ID cardholders; book that side through kadenafss.com.",
+   "about_ja": "沖縄本島北部やんばるのビーチリゾート。コテージやヴィラが点在します。隣接する米軍のオクマ・ビーチ保養施設は嘉手納基地が運営し、IDカード保持者向けです。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB)",
+     "url": "https://visitokinawajapan.com/plan-your-trip/accommodations/okuma-private-beach-resort/"
+    },
+    {
+     "label": "Kadena FSS Okuma Beach",
+     "url": "https://kadenafss.com/okumabeach"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡国頭村奥間913",
+   "phone": "+81-980-41-2222",
+   "web": "http://okuma-resort.com/"
+  },
+  {
+   "id": "shogun-inn-kadena",
+   "name": "Shogun Inn (Kadena Air Base lodging)",
+   "name_ja": "ショーグン・イン(嘉手納基地内宿泊施設)",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "Bldg 332, Beeson Avenue, Kadena Air Base, Okinawa (APO 96368-5134)",
+   "about": "On-base Air Force lodging for military ID holders: family TLF units and VQ rooms, 32 pet-friendly rooms. PCS and TDY have priority; others space-available, booked up to 90 days out. Award-winning Air Force inn.",
+   "about_ja": "米軍IDカード保持者向けの嘉手納基地内宿泊施設。家族用TLFとVQ客室、ペット可の部屋32室。PCS・TDYが優先で、それ以外は空き状況次第(90日前から予約可)。",
+   "sources": [
+    {
+     "label": "Military OneSource, Kadena AB temporary housing",
+     "url": "https://installations.militaryonesource.mil/military-installation/kadena-ab/housing/temporary-housing"
+    },
+    {
+     "label": "Military OneSource, Marine Corps camps temporary housing",
+     "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/housing/temporary-housing"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "嘉手納空軍基地内 ビーソン通り 332号棟(基地内住所)",
+   "phone": "098-962-1100 (reservations); 098-962-1010 (24-hour front desk); DSN 315-632-1100",
+   "web": "https://kadenafss.com/travel/shogun-inn"
+  },
+  {
+   "id": "westpac-inn-camp-foster",
+   "name": "Westpac Inn and Lodge (Inns of the Corps, Camp Foster)",
+   "name_ja": "ウェストパック・イン(キャンプ・フォスター)",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "Camp Foster (Camp Zukeran), Okinawa; building not listed by source",
+   "about": "Marine Corps Community Services lodging on Camp Foster for military ID holders; PCS families and TDY have priority, others space-available. MCCS also runs lodges at Camp Courtney (098-954-9578) and Camp Hansen (098-969-4511, no children).",
+   "about_ja": "キャンプ・フォスター内の海兵隊(MCCS)宿泊施設。米軍IDカード保持者向けで、PCS家族とTDYが優先です。",
+   "sources": [
+    {
+     "label": "Military OneSource, Marine Corps camps temporary housing",
+     "url": "https://installations.militaryonesource.mil/military-installation/camp-s-d-butler-camp-foster-kinser-courtney-hansen-schwab-and-mcas-futenma/housing/temporary-housing"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "キャンプ・フォスター(キャンプ瑞慶覧)基地内",
+   "phone": "098-970-2455 (commercial); DSN 315-645-2455",
+   "web": "https://okinawa.usmc-mccs.org/about/camp-foster/inns-of-the-corps-camp-foster"
   }
  ]
 }
