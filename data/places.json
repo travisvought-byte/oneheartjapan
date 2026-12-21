@@ -6349,13 +6349,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: OSM Nominatim: Clark Hall (building=university), Bellerive, Saint Louis County, MO 63121",
+     "url": "https://nominatim.openstreetmap.org/search?q=Clark+Hall+St.+Louis&format=json&limit=4"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(314) 516-5754",
    "email": "cmeyer@jasstl.org",
    "web": "https://jasstl.org",
-   "serves": "St. Louis / Missouri"
+   "serves": "St. Louis / Missouri",
+   "lat": 38.7108437,
+   "lon": -90.3105816
   },
   {
    "id": "us-heart-of-america-jas",
@@ -14703,6 +14709,260 @@
    "hours": "10:00-18:00, irregular holidays; 8 min walk from Yui Rail Miebashi Station; credit cards accepted",
    "lat": 26.223114,
    "lon": 127.68309
+  },
+  {
+   "id": "lafra-uruma",
+   "name": "Oyatsu no Mi Lafra",
+   "name_ja": "おやつの実Lafra（ラフラ）",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "201-8 Miyazato, Uruma, Okinawa",
+   "about": "Small sweets shop using Okinawan brown sugar and Hamahiga Island salt; good for gifts.",
+   "about_ja": "沖縄産の黒糖や浜比嘉島の塩を使った小さなおやつのお店。お土産にぴったり。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/082lafra/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市宮里201-8",
+   "phone": "098-911-3590",
+   "web": "https://tsuku2.jp/lafra",
+   "hours": "10:30-18:00; closed Tue, Sun and holidays"
+  },
+  {
+   "id": "bakery-ademok-uruma",
+   "name": "Bakery Ademok Uruma",
+   "name_ja": "BAKERY ADEMOK うるま店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "4-8-15 Midorimachi, Uruma, Okinawa",
+   "about": "Bakery run by Komeda (the name is Komeda spelled backwards).",
+   "about_ja": "コメダが運営するベーカリー。店名は「KOMEDA」を逆から読んだもの。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/bakery-ademok-uruma/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市みどり町4-8-15",
+   "phone": "098-923-3066",
+   "web": "https://www.komeda.co.jp/shop/detail.html?id=7002",
+   "hours": "7:00-19:00; open daily"
+  },
+  {
+   "id": "gucchon-jerk-chicken",
+   "name": "Gucchon's Jerk Chicken",
+   "name_ja": "ぐっちょんのジャークチキン",
+   "category": "food",
+   "region": "okinawa",
+   "address": "20-1 Kyan, Uruma, Okinawa",
+   "about": "Takeout jerk chicken with an original mild spice blend; pick your heat with house hot sauces.",
+   "about_ja": "オリジナル配合スパイスのジャークチキン。辛さはオリジナルソースで選べます。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/jerk-chicken-shop-guccion/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市喜屋武20-1",
+   "phone": "070-8454-8087",
+   "web": "https://gucchonchicken.com",
+   "hours": "11:00-19:00; irregular closing days"
+  },
+  {
+   "id": "kagayaki-shoku-koubou",
+   "name": "Kagayaki Shoku Koubou",
+   "name_ja": "輝食工房",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1447-1 Katsuren Haebaru, Uruma, Okinawa",
+   "about": "Additive-free Okinawan sauces, tsukudani and jams made with brown sugar and awamori (try the Unai Sauce).",
+   "about_ja": "黒砂糖や泡盛を使った無添加の調味料。「うないソース」がおすすめ。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/kagayakishokukoubou/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市勝連南風原1447-1",
+   "phone": "098-979-9752",
+   "email": "kagayakuunai@gmail.com",
+   "hours": "9:00-17:00; closed Sun"
+  },
+  {
+   "id": "kojagwa-store",
+   "name": "Koja Gwa Store",
+   "name_ja": "古謝ぐゎー商店",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "788 Kaneku, Uruma, Okinawa",
+   "about": "Farm-made hot condiments from home-grown Okinawan island chili (shima togarashi).",
+   "about_ja": "農家が自家栽培の島とうがらしで作る辛味調味料のお店。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/kojagwa-store/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市兼箇段788",
+   "phone": "098-962-0439",
+   "web": "https://www.instagram.com/kojagwa_store/",
+   "hours": "12:00-18:00; closed Mon and Wed (extra closures in farm busy season)"
+  },
+  {
+   "id": "parlor-palpunte",
+   "name": "Parlor Palpunte",
+   "name_ja": "パーラーパルプンテ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "738-1 Yonashiro Nishihara, Uruma, Okinawa (former Yamashiro Store)",
+   "about": "Takeout kebab and snack stand known for its shutter art; house-blended spices.",
+   "about_ja": "シャッターアートが目印のケバブと軽食のテイクアウト専門店。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/parlorpalpunte/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市与那城西原738-1 旧山城ストア",
+   "phone": "090-7477-5768",
+   "web": "https://www.instagram.com/parlor_palpunte2/",
+   "hours": "12:00-19:00 (until sold out); closed Sun and holidays"
+  },
+  {
+   "id": "peri-peri-chicken-uruma",
+   "name": "Peri Peri Chicken Uruma",
+   "name_ja": "ペリペリチキン うるま店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1838-1 Taba, Uruma, Okinawa",
+   "about": "Local Okinawan-American favorite: flame-grilled chicken with a dozen-plus spices.",
+   "about_ja": "地元で愛される沖縄アメリカンの直火焼きスパイスチキン。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/periperichicken_uruma/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市田場1838-1",
+   "phone": "098-975-8660",
+   "web": "https://periperi-chicken-okinawa.com/",
+   "hours": "11:00-20:00; closed 1st Wed of each month"
+  },
+  {
+   "id": "shimaguni-brewery",
+   "name": "Shimaguni Brewery Okinawa",
+   "name_ja": "島国ブルワリーOKINAWA",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1050-3 Takaesu, Uruma, Okinawa",
+   "about": "Craft beer made by an Okinawan bartender and a New Zealand brewer.",
+   "about_ja": "沖縄出身のバーテンダーとニュージーランド人醸造家が造るクラフトビール。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/shimaguni-brewery-okinawa/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市高江洲1050-3",
+   "phone": "098-943-4092",
+   "web": "https://www.shimaguni-brewery.com/about",
+   "hours": "13:00-20:00; irregular closing days"
+  },
+  {
+   "id": "shinzato-shuzo-suzaki",
+   "name": "Shinzato Shuzo (Suzaki Distillery)",
+   "name_ja": "新里酒造株式会社 州崎工場",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "12-17 Suzaki, Uruma, Okinawa",
+   "about": "Oldest existing awamori distillery, founded 1846 in Shuri; developed the foamless No. 101 yeast now used by most distilleries.",
+   "about_ja": "1846年創業、現存最古の泡盛蔵元。泡なし酵母（101号酵母）を実用化。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/shinzatoshuzou_suzakikoujou/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市州崎12-17",
+   "phone": "098-939-5050",
+   "email": "info@shinzato.co.jp",
+   "web": "https://shinzato-shuzo.co.jp",
+   "hours": "9:00-17:00; closed weekends, holidays, New Year and Obon"
+  },
+  {
+   "id": "gaishokuya-kujira-uruma",
+   "name": "Gaishokuya Kujira Uruma",
+   "name_ja": "外食家くじら うるま店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "5-1-1 Midorimachi, Uruma, Okinawa",
+   "about": "Family-friendly Italian restaurant, easy with small children.",
+   "about_ja": "小さなお子様連れでもゆっくり過ごせるイタリアンレストラン。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/gaishokuyakujira_urumaten/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市みどり町5-1-1",
+   "phone": "098-989-3495",
+   "email": "info@gaishokuya-kujira.com",
+   "web": "https://gaishokuya-kujira.com/",
+   "hours": "10:00-23:00 (L.O. 22:00); lunch 11:00-17:00; irregular closing days"
+  },
+  {
+   "id": "bistro-crinn",
+   "name": "Bistro CRinn",
+   "name_ja": "Bistro CRinn",
+   "category": "food",
+   "region": "okinawa",
+   "address": "618-5 Katsuren Higa, Uruma, Okinawa (Hamahiga Island)",
+   "about": "Quiet bistro filled with antiques on Hamahiga Island.",
+   "about_ja": "浜比嘉島、アンティークに囲まれた静かなビストロ。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/bistro-crinn/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市勝連比嘉618-5",
+   "phone": "090-3793-8603",
+   "web": "https://www.instagram.com/crinn.hamahiga/",
+   "hours": "Lunch 11:00-14:30 (L.O. 14:00); dinner 18:00-22:00 by reservation; closed Wed"
+  },
+  {
+   "id": "sakana-bouzu",
+   "name": "Sakana Bouzu",
+   "name_ja": "魚と魚のお店 魚坊主",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-1-19 Ishikawa, Uruma, Okinawa",
+   "about": "Seafood izakaya; the owner buys fish at port auctions himself.",
+   "about_ja": "店主自ら競りで仕入れた魚が自慢の海鮮居酒屋。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp)",
+     "url": "https://uruma-ru.jp/member/sakana-bouzu/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市石川1丁目1-19",
+   "phone": "098-956-3937",
+   "web": "https://www.instagram.com/sakanabouzu1208/",
+   "hours": "18:00-23:30 (L.O. 22:30); closed Sun and Mon"
   }
  ]
 }
