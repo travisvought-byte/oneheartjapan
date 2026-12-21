@@ -16361,6 +16361,187 @@
    "phone": "098-968-2443",
    "web": "https://www.town.kin.okinawa.jp/shisetsuosagasu/684.html",
    "hours": "8:00-22:00"
+  },
+  {
+   "id": "irabu-ohashi-umi-no-eki",
+   "name": "Irabu Ohashi Umi no Eki (Irabu Bridge Sea Station)",
+   "name_ja": "いらぶ大橋 海の駅",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1092-1 Ikemazoe, Irabu, Miyakojima City, Okinawa",
+   "about": "Shop and food stop at the Irabu end of Irabu Bridge, with sea views for shopping and a meal.",
+   "about_ja": "伊良部大橋のたもとにある海の駅。海を眺めながら買い物や食事が楽しめます。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-2959/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市伊良部字池間添1092番地1",
+   "phone": "0980-78-3778",
+   "web": "https://irabu-sta.jp/",
+   "hours": "9:00-18:00, open every day"
+  },
+  {
+   "id": "makiyama-observatory",
+   "name": "Makiyama Observatory",
+   "name_ja": "牧山展望台",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "White lookout shaped like the sashiba hawk, a migratory bird, on Irabu's highest point. Views to Miyako, Ikema and Kurima. About 45 min by car from Miyako Airport.",
+   "about_ja": "渡り鳥サシバをかたどった白い展望台。伊良部島でいちばん高い場所にあり、宮古本島や池間島、来間島まで見渡せます。宮古空港から車で約45分。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-874/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.817783,
+   "lon": 125.21783
+  },
+  {
+   "id": "tooriike-ponds",
+   "name": "Tooriike Ponds",
+   "name_ja": "通り池",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "Two linked sinkhole ponds on Shimoji Island (75 m and 55 m across, 45 m and 25 m deep), joined underwater and open to the sea. Okinawa Prefecture natural monument with a mermaid legend; famous dive site.",
+   "about_ja": "人魚伝説が残る神秘的な池で、県の天然記念物。直径75mと55mの2つの池は水中でつながり、外海とも通じています。ダイビングスポットとしても有名です。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-877/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.824327,
+   "lon": 125.136377
+  },
+  {
+   "id": "ryugujo-observatory",
+   "name": "Ryugujo Observatory (Kurima Island)",
+   "name_ja": "竜宮城展望台",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "Three-storey lookout on Kurima Island built to look like the Dragon Palace of folk tales. Faces Maehama Beach with Irabu and Kurima Bridge on either side. About 25 min from the airport.",
+   "about_ja": "来間島の高台にある竜宮城をイメージした3階建ての展望台。正面に前浜ビーチ、左右に伊良部島と来間大橋が広がります。宮古空港から車で約25分。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-858/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.72593,
+   "lon": 125.25137
+  },
+  {
+   "id": "sunayama-beach",
+   "name": "Sunayama Beach",
+   "name_ja": "砂山ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "Climb a small sand hill to a white beach with a coral-rock arch. Waves build in west winds and there are sudden deep spots offshore, so stay close in. About 20 min from the airport.",
+   "about_ja": "小さな砂山を越えると、隆起サンゴの洞門と白い砂浜が広がる宮古島を代表するビーチ。西寄りの風で波が立ち、沖には急な深みがあるので沖に出ないでください。宮古空港から車で約20分。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-804/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.839541,
+   "lon": 125.280693
+  },
+  {
+   "id": "shigira-beach",
+   "name": "Shigira Beach",
+   "name_ja": "シギラビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "Calm beach beside the Shigira Bay resort hotels, with toilets, showers and a shop. Free parking. About 20 min from the airport.",
+   "about_ja": "シギラのリゾートホテルに面した、プライベートビーチのようにくつろげるビーチ。トイレ、シャワー、売店あり。駐車場無料。宮古空港から車で約20分。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-835/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.720231,
+   "lon": 125.340884
+  },
+  {
+   "id": "irabu-bridge",
+   "name": "Irabu Bridge",
+   "name_ja": "伊良部大橋",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "3,540 m bridge to Irabu Island, opened January 2015; the longest toll-free bridge in Japan. No parking on the bridge. About 15 min from the airport.",
+   "about_ja": "宮古本島と伊良部島を結ぶ全長3540mの橋。2015年1月開通、無料で渡れる橋として日本一の長さです。宮古空港から車で約15分。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-840/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.794986,
+   "lon": 125.256406
+  },
+  {
+   "id": "ikema-bridge",
+   "name": "Ikema Bridge",
+   "name_ja": "池間大橋",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "1,425 m bridge to Ikema Island, opened February 1992, over strikingly clear water. Shop and rest area on the Ikema side. About 35 min from the airport.",
+   "about_ja": "宮古本島と池間島を結ぶ全長1425mの橋。1992年2月開通。橋から見る海の色は格別です。池間島側に売店・休憩所あり。宮古空港から車で約35分。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-893/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.913723,
+   "lon": 125.267898
+  },
+  {
+   "id": "kurima-bridge",
+   "name": "Kurima Bridge",
+   "name_ja": "来間大橋",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyakojima City, Okinawa (no street address; map point from the official guide)",
+   "about": "1,690 m bridge to Kurima Island, opened March 1995, with views down to Maehama Beach. A favorite short drive. About 15 min from the airport.",
+   "about_ja": "宮古本島と来間島を結ぶ全長1690mの橋。1995年3月開通。橋から前浜の砂浜が見える人気のドライブコースです。宮古空港から車で約15分。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
+     "url": "https://miyako-guide.net/spots/spots-881/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市",
+   "lat": 24.721198,
+   "lon": 125.257565
   }
  ]
 }
