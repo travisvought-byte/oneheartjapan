@@ -42,11 +42,11 @@
    "name_ja": "グレーター・シンシナティ日米協会",
    "category": "community",
    "region": "ohio",
-   "address": "300 Carew Tower, 441 Vine Street, Cincinnati, OH 45202",
+   "address": "3 East 4th Street, Cincinnati, OH 45202-3744",
    "phone": "513-579-3114",
    "fax": "513-579-3101",
-   "web": "http://www.jasgc.org/",
-   "about": "501(c)(3) nonprofit promoting understanding and cultural awareness between Japan and the Cincinnati region.",
+   "web": "https://www.jasgc.org",
+   "about": "501(c)(3) nonprofit promoting understanding and cultural awareness between Japan and the Cincinnati region. The consulate's list still shows the older Carew Tower address.",
    "about_ja": "日本とシンシナティ地域の相互理解と文化交流を進める非営利団体。",
    "sources": [
     {
@@ -56,11 +56,16 @@
     {
      "label": "Coordinates: OpenStreetMap (Nominatim) address match: Chase, 441, Vine Street, Main Street Historic District, Central Business District, Cincinnati, Hamilton County, Ohio, 45",
      "url": "https://www.openstreetmap.org/node/7055686175"
+    },
+    {
+     "label": "ProPublica Nonprofit Explorer (IRS record)",
+     "url": "https://projects.propublica.org/nonprofits/organizations/311242176"
     }
    ],
    "checked": "2026-12-21",
    "lat": 39.1010521,
-   "lon": -84.5131459
+   "lon": -84.5131459,
+   "ein": "31-1242176"
   },
   {
    "id": "jat",
@@ -72,7 +77,7 @@
    "phone": "419-882-3313",
    "fax": "419-882-5343",
    "contact": "Tak Kawasaki",
-   "about": "Promotes Japanese culture in the Toledo area and shares ideas and culture between America and Japan. Meets at the address listed by the consulate.",
+   "about": "Promotes Japanese culture in the Toledo area and shares ideas and culture between America and Japan. Meets at the address listed by the consulate. No website or recent activity found; a separately registered Japanese Association of Toledo (EIN 34-1456351, PO Box 891, Findlay) files annually.",
    "about_ja": "トレド地域で日本文化を紹介し、日米の文化交流を進める団体。",
    "sources": [
     {
@@ -82,6 +87,10 @@
     {
      "label": "Coordinates: OpenStreetMap (Nominatim) address match: 5271, West Alexis Road, Franklin Park, Sylvania, Sylvania Township, Lucas County, Ohio, 43560, United States",
      "url": "https://www.openstreetmap.org/way/203907291"
+    },
+    {
+     "label": "ProPublica: Japanese Association of Toledo",
+     "url": "https://projects.propublica.org/nonprofits/organizations/341456351"
     }
    ],
    "checked": "2026-12-21",
@@ -176,7 +185,8 @@
    ],
    "checked": "2026-12-21",
    "lat": 42.3324368,
-   "lon": -83.0471077
+   "lon": -83.0471077,
+   "hours": "Mon–Fri 9:00–17:00, closed on consulate holidays"
   },
   {
    "id": "dojo-westshore",
@@ -348,8 +358,8 @@
    "web": "https://oki-park.jp/shurijo/en/",
    "lat": 26.2170306,
    "lon": 127.719475,
-   "about": "Palace of the Ryukyu Kingdom from 1429 to 1879 and a UNESCO World Heritage site since 2000. Nearly destroyed in the 1945 Battle of Okinawa, rebuilt, then burned again in October 2019; restoration is under way and visitors can watch it. Yui Rail monorail to Shuri Station, then a 15-minute walk or buses 7 and 8.",
-   "about_ja": "1429〜1879年の琉球王国の王城。2000年に世界遺産登録。2019年10月の火災後、復元工事中で見学可能。ゆいレール首里駅から徒歩15分。",
+   "about": "Palace of the Ryukyu Kingdom from 1429 to 1879 and a UNESCO World Heritage site since 2000. Nearly destroyed in the 1945 Battle of Okinawa and rebuilt, it burned again in October 2019. The rebuilt main hall (Seiden) was completed with a ceremony on November 22, 2026 and opened to the public on November 23. Yui Rail monorail to Shuri Station, then a 15-minute walk or buses 7 and 8.",
+   "about_ja": "1429〜1879年の琉球王国の王城。2000年に世界遺産登録。2019年10月の火災から7年、再建された正殿が2026年11月22日に完成し、23日から一般公開。ゆいレール首里駅から徒歩15分。",
    "sources": [
     {
      "label": "Yui Rail: History & Culture area",
@@ -358,6 +368,10 @@
     {
      "label": "Wikipedia: Shuri Castle",
      "url": "https://en.wikipedia.org/wiki/Shuri_Castle"
+    },
+    {
+     "label": "Ryukyu Shimpo: Shuri Castle main hall completed (Nov 2026)",
+     "url": "https://ryukyushimpo.jp/national/entry-5611645.html"
     }
    ],
    "checked": "2026-12-21"
@@ -1215,8 +1229,8 @@
    "name_ja": "第一牧志公設市場",
    "category": "food",
    "region": "okinawa",
-   "address": "2-10-1 Matsuo, Naha, Okinawa, Japan",
-   "about": "Naha's market off Kokusai-dōri: buy fresh seafood downstairs and have it cooked upstairs. Another guide lists 2-7-10 Matsuo; the market was rebuilt, so confirm before going.",
+   "address": "2-10-1 Matsuo, Naha, Okinawa 900-0014, Japan",
+   "about": "Naha's market off Kokusai-dōri, back on its original site after rebuilding: buy fresh seafood downstairs and have it cooked upstairs. (2-7-10 Matsuo was the temporary market during the rebuild.)",
    "about_ja": "国際通り近くの市場。1階で魚を買い2階で調理してもらえる。",
    "sources": [
     {
@@ -1230,12 +1244,17 @@
     {
      "label": "Coordinates: OpenStreetMap: 第一牧志公設市場",
      "url": "https://www.openstreetmap.org/way/533600878"
+    },
+    {
+     "label": "GLT Japan directory",
+     "url": "https://www.gltjp.com/ja/directory/item/13361/"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県那覇市松尾2-10-1",
+   "address_ja": "〒900-0014 沖縄県那覇市松尾2-10-1",
    "lat": 26.2145462,
-   "lon": 127.6882881
+   "lon": 127.6882881,
+   "phone": "098-867-6560"
   },
   {
    "id": "naminoue",
@@ -1287,12 +1306,17 @@
     {
      "label": "Coordinates: OpenStreetMap: おきなわワールド (theme park)",
      "url": "https://www.openstreetmap.org/way/1417147676"
+    },
+    {
+     "label": "Walkerplus",
+     "url": "https://www.walkerplus.com/spot/ar1047s383235/map.html"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0616 沖縄県南城市玉城前川1336",
    "lat": 26.1394397,
-   "lon": 127.7504286
+   "lon": 127.7504286,
+   "phone": "098-949-7421"
   },
   {
    "id": "ryukyu-mura",
@@ -1300,7 +1324,7 @@
    "name_ja": "琉球村",
    "category": "culture",
    "region": "okinawa",
-   "address": "1130 Yamada, Onna, Kunigami-gun, Okinawa, Japan",
+   "address": "1130 Yamada, Onna-son, Kunigami-gun, Okinawa 904-0416, Japan",
    "about": "Living-history village of restored Ryukyu houses with sanshin, eisa and hands-on crafts.",
    "about_ja": "古民家を移築した体験型施設。三線、エイサー、工芸体験。",
    "sources": [
@@ -1315,12 +1339,17 @@
     {
      "label": "Coordinates: OpenStreetMap: 琉球村, 1130 Yamada",
      "url": "https://www.openstreetmap.org/way/396210563"
+    },
+    {
+     "label": "GLT Japan directory",
+     "url": "https://www.gltjp.com/ja/directory/item/15410/"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡恩納村山田1130",
+   "address_ja": "〒904-0416 沖縄県国頭郡恩納村山田1130",
    "lat": 26.4296258,
-   "lon": 127.7753141
+   "lon": 127.7753141,
+   "phone": "098-965-1234"
   },
   {
    "id": "manzamo",
@@ -1343,12 +1372,17 @@
     {
      "label": "Coordinates: OpenStreetMap: 万座毛 (cape)",
      "url": "https://www.openstreetmap.org/node/2004524873"
+    },
+    {
+     "label": "GLT Japan directory",
+     "url": "https://www.gltjp.com/ja/directory/item/15041/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0411 沖縄県国頭郡恩納村恩納",
    "lat": 26.5053825,
-   "lon": 127.8503534
+   "lon": 127.8503534,
+   "phone": "098-966-8080"
   },
   {
    "id": "kouri",
@@ -1356,8 +1390,8 @@
    "name_ja": "古宇利大橋・古宇利島",
    "category": "nature",
    "region": "okinawa",
-   "address": "Kouri, Nakijin, Kunigami-gun, Okinawa, Japan",
-   "about": "The 1,960-meter bridge from Yagaji Island to Kouri Island, with beaches and Heart Rock, near Churaumi Aquarium. One guide lists the address as 2525 Kouri.",
+   "address": "Kouri, Nakijin-son, Kunigami-gun, Okinawa 905-0406, Japan",
+   "about": "The 1,960-meter bridge from Yagaji Island to Kouri Island, with beaches and Heart Rock, near Churaumi Aquarium.",
    "about_ja": "全長1,960mの橋で結ばれた島。ハートロック。",
    "sources": [
     {
@@ -1375,10 +1409,14 @@
     {
      "label": "Coordinates: OpenStreetMap: 古宇利大橋 (Kouri Bridge)",
      "url": "https://www.openstreetmap.org/way/64181932"
+    },
+    {
+     "label": "GLT Japan directory",
+     "url": "https://www.gltjp.com/ja/directory/item/14862/"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡今帰仁村古宇利",
+   "address_ja": "〒905-0406 沖縄県国頭郡今帰仁村古宇利",
    "lat": 26.6866353,
    "lon": 128.0173202
   },
@@ -3307,30 +3345,6 @@
    "hours": "11:00-17:30; closed Wednesdays",
    "lat": 26.657204,
    "lon": 127.911039
-  },
-  {
-   "id": "makishi-public-market",
-   "name": "Naha City First Makishi Public Market",
-   "name_ja": "那覇市第一牧志公設市場",
-   "category": "food",
-   "region": "okinawa",
-   "address": "2-10-1 Matsuo, Naha City, Okinawa 900-0014",
-   "about": "Naha's 'kitchen', just off Kokusai-dori. City market since December 1950, rebuilt and reopened in March 2023: about 75 stalls of fish, pork, island vegetables and souvenirs downstairs, restaurants upstairs. Use the mochiage service (since 1990): buy fish below and have a 2nd-floor restaurant cook it for a separate fee.",
-   "about_ja": "国際通りからすぐの「那覇の台所」。1950年12月に市営市場となり、2023年3月に元の場所で新しく再開。1階に鮮魚・豚肉・島野菜など約75店、2階に食堂。1階で買った魚を2階の食堂で調理してもらえる「持ち上げ」(1990年開始、調理代は別)が名物です。",
-   "sources": [
-    {
-     "label": "GLTJP: Naha City First Makishi Public Market",
-     "url": "https://gltjp.com/en/directory/item/13361"
-    },
-    {
-     "label": "Highlighting Japan (Government of Japan), Nov 2025: Makishi Public Market",
-     "url": "https://www.gov-online.go.jp/hlj/en/november_2025/november_2025-07.html"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "沖縄県那覇市松尾2-10-1",
-   "phone": "098-867-6560",
-   "hours": "8:00-21:00; closed 4th Sunday (except December), New Year's Day, Lunar New Year, Lunar Obon and other days"
   },
   {
    "id": "oh-tensuke-market",
