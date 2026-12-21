@@ -12,9 +12,10 @@ CAT = {'community': ('🤝', 'Community groups', '交流団体'), 'school': ('�
        'culture': ('🏯', 'Culture and sights', '文化・名所'), 'nature': ('🌊', 'Nature and views', '自然・絶景'),
        'family': ('🐠', 'Family fun', '家族で楽しむ'), 'food': ('🍛', 'Food (yes, CoCo Ichibanya)', 'グルメ：CoCo壱番屋と市場'),
        'shopping': ('🛍️', 'Shopping and nightlife', 'ショッピング・夜遊び'), 'military': ('🎖️', 'U.S. bases', '米軍基地'),
+       'medical': ('🏥', 'Medical care and emergencies', '医療・緊急時'),
        'travel': ('✈️', 'Getting there', '渡航・旅行会社'),
        'isshinryu': ('🥋', 'Isshin-ryū and karate', '一心流・空手')}
-REGION = {'ohio': ('Ohio, the Heart of America', 'オハイオ州（アメリカのハート）'), 'usa': ('Across the United States', '全米'), 'okinawa': ('Okinawa', '沖縄')}
+REGION = {'japan': ('Mainland Japan', '本州など'), 'ohio': ('Ohio, the Heart of America', 'オハイオ州（アメリカのハート）'), 'usa': ('Across the United States', '全米'), 'okinawa': ('Okinawa', '沖縄')}
 e = html.escape
 
 

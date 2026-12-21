@@ -2027,11 +2027,17 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 5735 FORREST AVE, DOVER, DE, 19904",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5735%20Forrest%20Ave.%2C%20Dover%2C%20DE%2019901&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Sensei Faye Adcox",
-   "state": "DE"
+   "state": "DE",
+   "lat": 39.154461228621,
+   "lon": -75.646095047641
   },
   {
    "id": "de-delaware-bushido-academy",
@@ -2046,12 +2052,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 139 PIER HEAD BLVD, SMYRNA, DE, 19977",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=139%20Pier%20Head%20Blvd.%2C%20Smyrna%2C%20DE%2019977&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "302-632-3359",
    "instructor": "Kyoshi Howard Steele",
-   "state": "DE"
+   "state": "DE",
+   "lat": 39.269000594954,
+   "lon": -75.586627574046
   },
   {
    "id": "fl-reeves-academy-of-isshinryu-karate",
@@ -2066,12 +2078,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 241 HUNT CLUB BLVD, LONGWOOD, FL, 32779",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=241%20N%20Hunt%20Club%20Blvd.%20%23117%2C%20Longwood%2C%20FL%2032779&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "407-310-0819",
    "instructor": "Sensei Mike Reeves",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.685062114124,
+   "lon": -81.449676226862
   },
   {
    "id": "fl-zeidler-s-isshinryu-karate-club",
@@ -2190,12 +2208,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 305 MANCHESTER AVE, LANOKA HARBOR, NJ, 08734",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=305%20Manchester%20Ave.%2C%20Lanoka%20Harbor%2C%20NJ%2008734&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "609-208-8434",
    "instructor": "Kyoshi Daniel Patten",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 39.866756890464,
+   "lon": -74.181894451822
   },
   {
    "id": "nj-tnt-karate-school-jersey-bushido-kai",
@@ -2210,12 +2234,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 118 MOUNTAIN VIEW RD E, ASBURY, NJ, 08802",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=118%20Mountain%20View%20Rd.%2C%20Asbury%2C%20NJ%2008802&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "908-689-1722",
    "instructor": "Sensei Shawna Tabert",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.722173778624,
+   "lon": -75.012864507513
   },
   {
    "id": "ny-chase-karate-academy",
@@ -2334,12 +2364,18 @@
     {
      "label": "OIKKA member schools",
      "url": "https://www.oikka.com/schools"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 1130 INTERNATIONAL PKWY, FREDERICKSBURG, VA, 22406",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1130%20International%20Parkway%20%23109%2C%20Fredericksburg%2C%20VA%2022406&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "540-642-1182",
    "instructor": "Master Angie Spencer",
-   "state": "VA"
+   "state": "VA",
+   "lat": 38.360761531031,
+   "lon": -77.515181808887
   },
   {
    "id": "dc-isshinryu-at-fort-davis-recreation-center",
@@ -2380,13 +2416,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 35316 STATE RD 54, ZEPHYRHILLS, FL, 33541",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=35316%20State%20Rd%2054%2C%20Zephyrhills%2C%20FL&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "813-779-6199",
    "web": "https://impactkaratecenter.com",
    "instructor": "Ronnie Marcellini",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.224901013117,
+   "lon": -82.233006121205
   },
   {
    "id": "fl-ingram-s-okinawan-karate",
@@ -2428,13 +2470,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 4116 LITTLE RD, NEW PORT RICHEY, FL, 34655",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4116%20Little%20Road%2C%20New%20Port%20Richey%2C%20FL%2034655&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "727-372-7673",
    "web": "https://ingramskarate.com",
    "instructor": "Jennifer Davenport",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.218729377715,
+   "lon": -82.665887855236
   },
   {
    "id": "fl-pro-karate-center",
@@ -2449,13 +2497,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 843 CO RD 1, PALM HARBOR, FL, 34683",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=843%20County%20Road%201%2C%20Palm%20Harbor%2C%20FL%2034683&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "727-734-9659",
    "web": "https://prokaratecenter.com",
    "instructor": "Dena Gray, James Gray, Meghan Fortune",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.05548872305,
+   "lon": -82.763853978511
   },
   {
    "id": "fl-west-coast-karate",
@@ -2470,13 +2524,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 23604 STATE HWY 54, LUTZ, FL, 33559",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=23604%20St%20Rd%2054%2C%20Lutz%2C%20FL%2033559&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "813-469-8549",
    "web": "https://westcoastkaratedojo.com",
    "instructor": "James Stevens",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.185757672838,
+   "lon": -82.426139520692
   },
   {
    "id": "mi-okinawa-budo-kai-school-of-karate-and-kobudo",
@@ -2491,13 +2551,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 33666 5 MILE RD, LIVONIA, MI, 48154",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=33666%20Five%20Mile%20Road%2C%20Livonia%2C%20MI%2048154&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "734-762-7420",
    "web": "https://okinawabudokai.us",
    "instructor": "Jeff Perkins",
-   "state": "MI"
+   "state": "MI",
+   "lat": 42.397281455436,
+   "lon": -83.377086954245
   },
   {
    "id": "mi-the-forge-martial-arts-academy",
@@ -2539,13 +2605,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 96 LAURA LOUISE LN, BOZEMAN, MT, 59718",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=96%20Laura%20Louise%20Lane%20%2312%2C%20Bozeman%2C%20MT%2059718&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "406-994-9194",
    "web": "https://bozemankarate.com",
    "instructor": "Aaron and Erin Boyd",
-   "state": "MT"
+   "state": "MT",
+   "lat": 45.701515376456,
+   "lon": -111.186905243789
   },
   {
    "id": "mo-terry-creamer-s-all-star-karate",
@@ -2614,12 +2686,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 2704 EXCHANGE DR, WILMINGTON, NC, 28405",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2704%20Exchange%20Drive%2C%20Wilmington%2C%20NC%2028405&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(910) 392-3703",
    "web": "https://capefearisshinryu.com",
-   "state": "NC"
+   "state": "NC",
+   "lat": 34.287696895657,
+   "lon": -77.871983170105
   },
   {
    "id": "nj-don-nagle-s-school-of-isshinryu-karate",
@@ -2738,12 +2816,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 501 US HWY 46, KENVIL, NJ, 07847",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=501%20Rt%2046%2C%20Kenvil%2C%20NJ%2007847&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(973) 328-0595",
    "web": "https://www.jerseyjudo.com",
-   "state": "NJ"
+   "state": "NJ",
+   "lat": 40.879677899414,
+   "lon": -74.61861861374
   },
   {
    "id": "nj-new-jersey-martial-arts-academy",
@@ -2784,12 +2868,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 2 N FRONT ST, NEW PALTZ, NY, 12561",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2%20North%20Front%20Street%2C%20New%20Paltz%2C%20NY%2012561&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(845) 255-4523",
    "web": "https://tokarate.com/",
-   "state": "NY"
+   "state": "NY",
+   "lat": 41.748216954942,
+   "lon": -74.084926234111
   },
   {
    "id": "md-ocean-pines-martial-arts",
@@ -2804,12 +2894,18 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 10441 RACETRACK RD, BERLIN, MD, 21811",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10441%20Racetrack%20Rd%20%235%2C%20Berlin%2C%20MD%2021811&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(410) 390-2032",
    "web": "https://oceanpinesmartialarts.com",
-   "state": "MD"
+   "state": "MD",
+   "lat": 38.359359177552,
+   "lon": -75.168970710325
   },
   {
    "id": "nj-pure-karate",
@@ -2876,10 +2972,16 @@
     {
      "label": "American Isshinryu dojo members",
      "url": "https://www.americanisshinryu.com/about-5-2"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 20510 ATASCOCITA SHORES DR, HUMBLE, TX, 77346",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=20510%20Atascocita%20Shores%20Drive%2C%20Humble%2C%20TX%2077346&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
-   "state": "TX"
+   "state": "TX",
+   "lat": 30.018173318735,
+   "lon": -95.152700455112
   },
   {
    "id": "al-andalusia-isshin-ryu-karate",
@@ -3025,11 +3127,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 6392 DALTON PIKE, CLEVELAND, TN, 37323",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6392%20Dalton%20Pike%2C%20Cleveland%2C%20TN%2037323&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Breck Helms",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.043171083157,
+   "lon": -84.903973860626
   },
   {
    "id": "al-grandview-isshin-ryu",
@@ -3163,11 +3271,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 600 TARPLEY ST, MARYVILLE, TN, 37804",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600%20Tarpley%20St%2C%20Maryville%2C%20TN%2037804&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Mike Caldwell",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.792604910677,
+   "lon": -83.934424611557
   },
   {
    "id": "tn-nashville-dojo",
@@ -3332,11 +3446,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 653 LAUREL BLUFF RD, KINGSTON, TN, 37763",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=653%20Laurel%20Bluff%20Rd%2C%20Kingston%2C%20TN%2037763&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Randy Scarborough",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.799007972337,
+   "lon": -84.525048644554
   },
   {
    "id": "tn-the-lebanon-dojo",
@@ -4884,13 +5004,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 14457 N DALE MABRY HWY, TAMPA, FL, 33618",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=14457%20Dale%20Mabry%20Rd%2C%20Tampa%2C%20FL%2033618&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "813-969-4777",
    "web": "https://ingramskarate.com",
    "instructor": "Sheri Angwin",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.078874406274,
+   "lon": -82.506925309711
   },
   {
    "id": "kabira-bay",
@@ -5944,13 +6070,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 1900 CENTURY PL NE, ATLANTA, GA, 30345",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1900%20Century%20Place%20NE%2C%20Suite%20112%2C%20Atlanta%2C%20GA%2030345&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(404) 842-1400",
    "email": "admin@jasgeorgia.org",
    "web": "https://jasgeorgia.org",
-   "serves": "Georgia"
+   "serves": "Georgia",
+   "lat": 33.848288006598,
+   "lon": -84.31192143554
   },
   {
    "id": "us-jas-mississippi",
@@ -5985,13 +6117,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 464 CHENAULT RD, FRANKFORT, KY, 40601",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=464%20Chenault%20Rd%2C%20Frankfort%2C%20KY%2040601&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(502) 695-4300",
    "email": "programs@jask.org",
    "web": "https://jask.org/",
-   "serves": "Kentucky"
+   "serves": "Kentucky",
+   "lat": 38.174175475712,
+   "lon": -84.80218653542
   },
   {
    "id": "us-jas-tennessee",
@@ -6251,13 +6389,19 @@
     {
      "label": "NAJAS Member Societies (us-japan.org), checked 2026-12-21",
      "url": "https://www.us-japan.org/MEMBER-SOCIETIES"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 500 CENTRAL EXPY, PLANO, TX, 75074",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500%20N.%20Central%20Expressway%2C%20Suite%20201%2C%20Plano%2C%20TX%2075074&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "(469) 573-6880",
    "email": "info@jasdfw.org",
    "web": "https://www.jasdfw.org/",
-   "serves": "Dallas-Fort Worth"
+   "serves": "Dallas-Fort Worth",
+   "lat": 33.006468946877,
+   "lon": -96.707171656441
   },
   {
    "id": "us-jas-greater-austin",
@@ -7579,11 +7723,17 @@
     {
      "label": "Consulate-General of Japan in Detroit, Ohio Japanese course survey, Fall 2024",
      "url": "https://www.detroit.us.emb-japan.go.jp/files/100659857.pdf"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 2009 MILLIKIN RD, COLUMBUS, OH, 43210",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2009%20Millikin%20Road%2C%20Columbus%2C%20OH%2043210&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "614-247-6893",
-   "web": "https://easc.osu.edu/ijs"
+   "web": "https://easc.osu.edu/ijs",
+   "lat": 40.001325047328,
+   "lon": -83.016390269609
   },
   {
    "id": "oh-uc-japanese-certificate",
@@ -7647,9 +7797,15 @@
     {
      "label": "Laurel School campuses and directions",
      "url": "https://www.laurelschool.org/about/campuses-and-directions"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 1 LYMAN CIR, SHAKER HEIGHTS, OH, 44122",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1%20Lyman%20Circle%2C%20Shaker%20Heights%2C%20OH%2044122&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.481886525498,
+   "lon": -81.513335596543
   },
   {
    "id": "oh-japanese-school-of-toledo",
@@ -7672,9 +7828,15 @@
     {
      "label": "Wikipedia: List of hoshu jugyo ko",
      "url": "https://en.wikipedia.org/wiki/List_of_hosh%C5%AB_jugy%C5%8D_k%C5%8D"
+    },
+    {
+     "label": "Coordinates: U.S. Census Geocoder: 1715 S REYNOLDS RD, TOLEDO, OH, 43614",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1715%20South%20Reynolds%20Road%2C%20Toledo%2C%20OH%2043614&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.607733665816,
+   "lon": -83.664552135625
   },
   {
    "id": "beach-araha",
@@ -7774,11 +7936,17 @@
     {
      "label": "Rurubu - Okinawa beaches 2026 (central/south)",
      "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県うるま市与那城伊計４０５番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E4%B8%8E%E9%82%A3%E5%9F%8E%E4%BC%8A%E8%A8%88405"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市与那城伊計405",
-   "web": "http://www.ikei-beach.com"
+   "web": "http://www.ikei-beach.com",
+   "lat": 26.394703,
+   "lon": 127.9944
   },
   {
    "id": "beach-kin-sunrise",
@@ -7939,11 +8107,17 @@
     {
      "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
      "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県本部町石川４２４番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%9B%BD%E9%A0%AD%E9%83%A1%E6%9C%AC%E9%83%A8%E7%94%BA%E7%9F%B3%E5%B7%9D424"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡本部町石川424",
-   "web": "https://oki-park.jp/kaiyohaku/en/inst/75"
+   "web": "https://oki-park.jp/kaiyohaku/en/inst/75",
+   "lat": 26.693777,
+   "lon": 127.878372
   },
   {
    "id": "beach-busena",
@@ -7974,11 +8148,17 @@
     {
      "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
      "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県名護市喜瀬１８０８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E5%96%9C%E7%80%AC1808"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県名護市喜瀬1808",
-   "web": "https://www.terrace.co.jp/en/busena/"
+   "web": "https://www.terrace.co.jp/en/busena/",
+   "lat": 26.541317,
+   "lon": 127.934792
   },
   {
    "id": "beach-moon",
@@ -8195,13 +8375,19 @@
     {
      "label": "Japan Guide by GLT (AEON MALL Okinawa Rycom)",
      "url": "https://www.gltjp.com/en/directory/item/16743/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県北中城村ライカム１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E4%B8%AD%E5%9F%8E%E6%9D%91%E3%83%A9%E3%82%A4%E3%82%AB%E3%83%A01"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2306 沖縄県中頭郡北中城村ライカム1",
    "phone": "098-930-0425",
    "web": "https://en.aeonmall.global/mall/okinawarycom-aeonmall/",
-   "hours": "10:00-22:00 daily (stores vary)"
+   "hours": "10:00-22:00 daily (stores vary)",
+   "lat": 26.314575,
+   "lon": 127.796043
   },
   {
    "id": "gate-2-street",
@@ -8327,13 +8513,19 @@
     {
      "label": "Southeast Botanical Gardens official site",
      "url": "https://www.southeast-botanical.jp/en/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県沖縄市知花２１４６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E7%9F%A5%E8%8A%B12146"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-2143 沖縄県沖縄市知花2146",
    "phone": "098-939-2555",
    "web": "https://www.southeast-botanical.jp/en/",
-   "hours": "9:30-18:00 (last entry 17:30); night admission 17:00-22:00 during the illumination season (late Oct to late May)"
+   "hours": "9:30-18:00 (last entry 17:30); night admission 17:00-22:00 during the illumination season (late Oct to late May)",
+   "lat": 26.376019,
+   "lon": 127.80677
   }
  ]
 }
