@@ -15731,12 +15731,18 @@
     {
      "label": "Motobu Tourism Association (motobu-ka.com)",
      "url": "https://www.motobu-ka.com/eatin/eatin-post-188/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: place node お食事処 やまちゃん, 本部町 905-0206 (OSM labels area 備瀬; listing says 山川638-5)",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=jp&q=%E3%82%84%E3%81%BE%E3%81%A1%E3%82%83%E3%82%93%20%E6%9C%AC%E9%83%A8%E7%94%BA"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡本部町山川638-5",
    "phone": "0980-48-2664",
-   "hours": "8:30-13:00. Closed Wednesdays and some holidays. Parking for 20 cars."
+   "hours": "8:30-13:00. Closed Wednesdays and some holidays. Parking for 20 cars.",
+   "lat": 26.6855164,
+   "lon": 127.8863346
   },
   {
    "id": "motobu-motobu-soba",
@@ -16037,13 +16043,19 @@
     {
      "label": "Official site",
      "url": "https://www.amamu-okinawa.com/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: place node 工房アマム, 国道331号, 知念久手堅, 南城市",
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=jp&q=%E5%B7%A5%E6%88%BF%E3%81%82%E3%81%BE%E3%82%80"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "南城市知念久手堅301-1",
    "phone": "098-975-7980",
    "web": "https://www.amamu-okinawa.com/",
-   "hours": "11:00-sunset; Sat/Sun/holidays 10:30-18:00; irregular holidays; parking for 2"
+   "hours": "11:00-sunset; Sat/Sun/holidays 10:30-18:00; irregular holidays; parking for 2",
+   "lat": 26.1705508,
+   "lon": 127.8256642
   },
   {
    "id": "toukiya-harutoshi",
@@ -16262,13 +16274,19 @@
     {
      "label": "Taketomi Town Tourism Association",
      "url": "https://painusima.com/197/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: そば処 竹の子 (restaurant node), 竹富",
+     "url": "https://www.openstreetmap.org/node/605495773"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県八重山郡竹富町字竹富101-1",
    "phone": "0980-85-2251",
    "web": "http://takenoko-taketomi.com/",
-   "hours": "10:30-15:30; some evenings (ask); irregular closures; ends when soba sells out"
+   "hours": "10:30-15:30; some evenings (ask); irregular closures; ends when soba sells out",
+   "lat": 24.3313009,
+   "lon": 124.0835283
   },
   {
    "id": "garden-asahi-taketomi",
@@ -16283,13 +16301,19 @@
     {
      "label": "Taketomi Town Tourism Association",
      "url": "https://painusima.com/202/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: ガーデンあさひ (restaurant node), 竹富",
+     "url": "https://www.openstreetmap.org/node/605495754"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県八重山郡竹富町字竹富163-1（西桟橋通り）",
    "phone": "0980-85-2388",
    "web": "http://garden-asahi.okinawa/",
-   "hours": "11:00-15:00, 18:00-21:00; irregular closures"
+   "hours": "11:00-15:00, 18:00-21:00; irregular closures",
+   "lat": 24.3313566,
+   "lon": 124.0822499
   },
   {
    "id": "sea-techniko-kohama",
@@ -16472,12 +16496,18 @@
     {
      "label": "Yaese Town homepage (museum link)",
      "url": "https://www.town.yaese.lg.jp/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 具志頭歴史民俗資料館 (museum node), 八重瀬町具志頭",
+     "url": "https://www.openstreetmap.org/node/1068027240"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県島尻郡八重瀬町字具志頭352番地",
    "phone": "098-835-7500",
-   "web": "https://www.fureai-cloud.jp/yaese-museum"
+   "web": "https://www.fureai-cloud.jp/yaese-museum",
+   "lat": 26.1224789,
+   "lon": 127.7435298
   },
   {
    "id": "yaese-town-library",
@@ -16515,11 +16545,17 @@
     {
      "label": "Yaese Town guide map page (footer)",
      "url": "https://www.town.yaese.lg.jp/docs/2014030300076/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 南の駅やえせ (way), 八重瀬町具志頭",
+     "url": "https://www.openstreetmap.org/way/584890592"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県島尻郡八重瀬町字具志頭659番地",
-   "phone": "098-998-2101"
+   "phone": "098-998-2101",
+   "lat": 26.1218854,
+   "lon": 127.7428264
   },
   {
    "id": "kin-chiku-park",
@@ -16764,6 +16800,377 @@
    "address_ja": "沖縄県宮古島市",
    "lat": 24.721198,
    "lon": 125.257565
+  },
+  {
+   "id": "kainan-kenji-no-to",
+   "name": "Kainan Kenji no To (Kainan Students Memorial)",
+   "name_ja": "開南健児之塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1441-3 Aza Komesu, Itoman, Okinawa (Heiwa Sozo no Mori Park)",
+   "about": "Memorial to Kainan Middle School students killed in the Battle of Okinawa. Built May 1971 by the Kainan Middle School alumni association. Bus: Ryukyu Bus from Itoman Bus Terminal to Komesu Iriguchi, then about 17 minutes on foot. No public phone (contact is a private home).",
+   "about_ja": "沖縄戦で亡くなった開南中学校の生徒を祀る慰霊塔です。1971年（昭和46年）5月、開南中学同窓会が建立しました。糸満バスターミナルから琉球バス交通「米須入口」下車、徒歩約17分。連絡先は個人宅のため非公開です。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_008/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字米須1441－3（平和創造の森公園）",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_008/index.html"
+  },
+  {
+   "id": "zuisen-no-to",
+   "name": "Zuisen no To (Zuisen Nursing Students Memorial)",
+   "name_ja": "ずゐせんの塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1137-1 Aza Komesu, Itoman, Okinawa (near Komesu West intersection)",
+   "about": "Memorial to students of the Prefectural First Girls' (Shuri) school who served as nurse aides and died in the Battle of Okinawa. Built August 8, 1948 by the Zuisen alumni association. Bus: Ryukyu Bus from Itoman Bus Terminal to Komesu Iriguchi, 1 minute on foot. No public phone.",
+   "about_ja": "沖縄戦で看護要員として動員され亡くなった県立首里高等女学校（瑞泉学徒隊）の生徒たちを祀る塔です。1948年（昭和23年）8月8日、瑞泉同窓会が建立。糸満バスターミナルから琉球バス交通「米須入口」下車、徒歩1分。連絡先は個人宅のため非公開です。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_009/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字米須1137－1（米須（西）交差点付近）",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_009/index.html"
+  },
+  {
+   "id": "deigo-no-to",
+   "name": "Deigo no To (Deigo Nursing Students Memorial)",
+   "name_ja": "梯梧之塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1150 Aza Komesu, Itoman, Okinawa (behind Himeyuri No. 1 parking lot)",
+   "about": "Memorial to students of Shoko Girls' School who served as nurse aides with the 62nd Division field hospital and died in 1945. First built June 1948; moved here June 23, 1971 by the Deigo alumni association. Bus: Ryukyu Bus from Itoman Bus Terminal to Himeyuri no To stop, right by the stop. No public phone.",
+   "about_ja": "昭和高等女学校の生徒（梯梧学徒隊）で、第62師団の野戦病院で看護に従事し1945年に亡くなった方々を祀る塔です。1948年（昭和23年）6月建立、1971年6月23日に現在地へ移設（梯悟同窓会）。糸満バスターミナルから琉球バス交通「ひめゆりの塔」下車すぐ。連絡先は個人宅のため非公開です。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_010/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字米須1150（ひめゆり第一駐車場奥）",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_010/index.html"
+  },
+  {
+   "id": "shiraume-no-to",
+   "name": "Shiraume no To (Shiraume Nursing Students Memorial)",
+   "name_ja": "白梅之塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1837-1 Aza Maezato, Itoman, Okinawa (next to Nanzenko-ji temple)",
+   "about": "Memorial to the Shiraume student corps, fourth-year girls of Okinawa Prefectural Second Girls' High School who served as nurse aides with the 24th Division field hospital and died in the battle. Built January 1947, renovated 1992, by the Shiraume alumni association. Bus: Ryukyu Bus from Itoman Bus Terminal to Kuniyoshi, then about 13 minutes on foot. No public phone.",
+   "about_ja": "沖縄県立第二高等女学校の4年生で編成された白梅学徒隊が、第24師団の野戦病院で看護に従事し犠牲となったことを伝える塔です。1947年（昭和22年）1月建立、1992年（平成4年）改修（白梅同窓会）。糸満バスターミナルから琉球バス交通「国吉」下車、徒歩約13分。連絡先は個人宅のため非公開です。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_012/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字真栄里1837－1（南禅廣寺に隣接）",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_012/index.html"
+  },
+  {
+   "id": "shoyo-hi",
+   "name": "Shoyo-hi (Okinawa Fisheries School Memorial)",
+   "name_ja": "翔洋碑",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1-1-1 Nishizaki, Itoman, Okinawa (Okinawa Prefectural Okinawa Fisheries High School)",
+   "about": "Memorial on the grounds of Okinawa Fisheries High School to staff and students of the prewar Okinawa Fisheries School who died in World War II, including students drafted into the Iron and Blood Imperial Corps and the signal corps. Built November 1962 by the school alumni association; moved here March 1978. Bus: Ryukyu Bus from Itoman Bus Terminal to Nishizaki Shogakko Iriguchi, then about 8 minutes on foot. Phone is the school's.",
+   "about_ja": "沖縄県立沖縄水産高等学校の敷地内にある、旧沖縄県立水産学校の教職員・生徒（鉄血勤皇隊や通信隊として動員された生徒を含む）の戦没者を祀る碑です。1962年（昭和37年）11月、沖縄水産学校同窓会が建立し、1978年3月に現在地へ移設。糸満バスターミナルから琉球バス交通「西崎小学校入口」下車、徒歩約8分。電話は同校のものです。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_013/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市西崎1－1－1（沖縄県立沖縄水産高等学校）",
+   "phone": "098-994-3483",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_013/index.html"
+  },
+  {
+   "id": "kobo-kamiya-pottery",
+   "name": "Kobo Kamiya Pottery",
+   "name_ja": "陶芸工房 かみや",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "543 Shinzato, Sashiki, Nanjo, Okinawa",
+   "about": "Award-winning pottery studio known for careful forms and deep, layered glazes; prizes at Kyushu and other craft shows.",
+   "about_ja": "九州陶磁器展などで受賞歴のある陶芸工房。丁寧な造形と奥行きのある色合いが魅力です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/117/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市佐敷新里543",
+   "phone": "090-3072-5797",
+   "email": "kamiyarikako@gmail.com（facebook）",
+   "web": "https://kouboukamiya.base.shop/",
+   "hours": "Call ahead to confirm hours and days",
+   "lat": 26.172785697850003,
+   "lon": 127.77328041526333
+  },
+  {
+   "id": "atelier-shop-cococo",
+   "name": "Atelier + Shop COCOCO",
+   "name_ja": "アトリエ＋ショップ COCOCO",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "117 Tōyama, Tamagusuku, Nanjo, Okinawa (parking at 124 Tōyama)",
+   "about": "Studio and shop of potter Masashi Yokoi in a green garden setting: handmade tableware and bingata-pattern ceramic nameplates.",
+   "about_ja": "陶芸作家ヨコイマサシさんの工房兼店舗。手作りの器や、独自技法の紅型陶器の表札が並びます。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/86/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城字當山117 (店舗の住所※駐車1台可能)／南城市玉城字當山124 (駐車場の住所)",
+   "phone": "090-8298-4901(AM9-PM7)",
+   "email": "info@cococo-shop.com",
+   "web": "https://www.cococo-shop.com/",
+   "hours": "11:00-17:00; closed Mon and Tue (irregular closures)",
+   "lat": 26.14336469907746,
+   "lon": 127.76367161526284
+  },
+  {
+   "id": "asian-h-glass",
+   "name": "Asian.h (glass studio)",
+   "name_ja": "亜sian.h",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "462 Shikenbaru, Tamagusuku, Nanjo, Okinawa",
+   "about": "Glass studio opened in 2011 facing Ōjima, making recycled glass from crushed window glass. Contact via Facebook or email.",
+   "about_ja": "2011年に地元・奥武島の目の前に開いたガラス工房。窓ガラスを砕いて焼いた再生ガラスの作品を作っています。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/100/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城志堅原462",
+   "email": "glass.asian.h@gmail.com",
+   "web": "https://www.facebook.com/Asian.h2011/",
+   "lat": 26.133591699484967,
+   "lon": 127.77015491526288
+  },
+  {
+   "id": "honey-kitchen-nanjo",
+   "name": "HONEY KITCHEN",
+   "name_ja": "HONEY KITCHEN",
+   "category": "food",
+   "region": "okinawa",
+   "address": "510 Nakayama, Tamagusuku, Nanjo, Okinawa",
+   "about": "Raw, unheated local honey from bees kept without herbicides, antibiotics or sugar water.",
+   "about_ja": "除草剤や抗生物質を使わず、砂糖水も与えずに育てた蜂の非加熱はちみつ。酵素たっぷりです。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/88/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字中山510",
+   "phone": "090-3790-8158",
+   "email": "honeykitchen1138@gmail.com",
+   "web": "https://www.facebook.com/HONEY-KITCHEN-1175642855794057/",
+   "hours": "Contact before visiting",
+   "lat": 26.137845599307624,
+   "lon": 127.77543221526284
+  },
+  {
+   "id": "atelier-hitosaji",
+   "name": "Atelier Hitosaji",
+   "name_ja": "アトリエひと匙",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "691-1 Furugen, Ōzato, Nanjo, Okinawa, 1F",
+   "about": "Jewelry and objects themed on Okinawa's nature, including everyday accessories.",
+   "about_ja": "沖縄の自然や風土をテーマにした装身具やオブジェの工房。日常使いできるアクセサリーもあります。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/262/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里字古堅691-1.1F",
+   "email": "info@hitosaji.net",
+   "web": "https://www.hitosaji.net/",
+   "hours": "12:00-17:00 on open days; irregular, see Instagram calendar",
+   "lat": 26.190117290768757,
+   "lon": 127.74296247610472
+  },
+  {
+   "id": "orion-cosmetics",
+   "name": "ORION COSMETICS",
+   "name_ja": "ORION COSMETICS",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "117 Tōyama, Tamagusuku, Nanjo, Okinawa",
+   "about": "Ethical cosmetics and eco detergents made from plants they grow and from pesticide-free partner farms; hands-on sessions offered.",
+   "about_ja": "自家栽培や提携農家の無農薬植物を原料にしたエシカル化粧品と洗剤。体験会もあります。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/264/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城當山117",
+   "phone": "080-7828-7776",
+   "web": "https://orion-cosmetics.com/",
+   "hours": "12:00-17:00; closed Mon and Tue",
+   "lat": 26.14349197711408,
+   "lon": 127.76335777541325
+  },
+  {
+   "id": "ripples-okinawa-resin-art",
+   "name": "Ripples Okinawa Resin Art",
+   "name_ja": "Ripples 沖縄レジンアート",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "260-2 Furugen, Ōzato, Nanjo, Okinawa 901-1207, Unit 102",
+   "about": "Resin art studio and shop; check Instagram before visiting. Parking for 2 cars behind the building.",
+   "about_ja": "レジンアートの工房兼ショップ。営業日は毎朝インスタのストーリーでお知らせしています。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/269/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-1207 沖縄県南城市大里古堅260番地2 102",
+   "phone": "090-2638-8289",
+   "web": "https://www.instagram.com/okinawa.resin.ripples/",
+   "hours": "Irregular; open days posted each morning on Instagram stories",
+   "lat": 26.188617124816492,
+   "lon": 127.74587804542298
+  },
+  {
+   "id": "keibin-eki-kariyushi-ichi",
+   "name": "Keibin-eki Kariyushi Ichi farmers' market",
+   "name_ja": "軽便駅かりゆし市",
+   "category": "food",
+   "region": "okinawa",
+   "address": "875-1 Takahira, Ōzato, Nanjo, Okinawa",
+   "about": "Farmers' market named for Okinawa's old light railway station nearby: low-priced local produce, kamaboko and health teas.",
+   "about_ja": "かつての軽便鉄道の駅にちなんだ直売所。近隣農家の新鮮な野菜や果物、かまぼこ、健康茶が手頃な価格で買えます。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/125/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市大里字高平875-1",
+   "phone": "098-882-0078",
+   "hours": "8:00-18:00; closed 4th Monday",
+   "lat": 26.171088697920894,
+   "lon": 127.73467391526333
+  },
+  {
+   "id": "harusa-ichi-farmers-market",
+   "name": "Harusā Ichi farmers' market",
+   "name_ja": "農産物直売店 畑人（はるさー）市",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2551 Ōshiro, Ōzato, Nanjo, Okinawa",
+   "about": "\"Harusā\" means farmer in Uchināguchi. Fresh island vegetables, fruit, flowers, seedlings and bonsai at low prices.",
+   "about_ja": "「畑人（はるさー）」はウチナーグチで農業を営む人のこと。島野菜や果物、花、苗、盆栽まで格安で並びます。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/94/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市大里字大城2551",
+   "phone": "098-944-5539",
+   "hours": "9:00-18:00; closed Sunday",
+   "lat": 26.175432197739543,
+   "lon": 127.74816361526332
+  },
+  {
+   "id": "arakaki-chinsuko-tamagusuku",
+   "name": "Chinsuko Honpo Arakaki Kashiten (Tamagusuku)",
+   "name_ja": "ちんすこう本舗 新垣菓子店（玉城店）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "701-1 Horikawa, Tamagusuku, Nanjo, Okinawa",
+   "about": "Founded 1932; the Arakaki family's chinsuko and other Ryukyu sweets, sold beside the factory with a cafe and chinsuko ice cream.",
+   "about_ja": "昭和7年創業。新垣家伝来のちんすこうなど琉球菓子がそろい、工場併設の店舗ではカフェやちんすこうアイスも楽しめます。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/105/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城堀川701-1",
+   "phone": "098-948-3943",
+   "web": "http://www.chinsuko.com/",
+   "hours": "9:00-17:00; irregular closures (Jan 1-3, Ukui of Obon)",
+   "lat": 26.129596499651495,
+   "lon": 127.75904831526266
+  },
+  {
+   "id": "kiboriya-woodworking",
+   "name": "Kiboriya Woodworking Studio",
+   "name_ja": "木工房 木彫屋",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "91 Fusato, Tamagusuku, Nanjo, Okinawa",
+   "about": "Family-run studio making furniture, clocks and accessories from Okinawa-grown wood.",
+   "about_ja": "森長さん一家が営む工房。沖縄の木を使った家具や時計、アクセサリーを作っています。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/129/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城字富里91",
+   "phone": "098-948-7008",
+   "hours": "10:00-18:00; open daily",
+   "lat": 26.14319259908473,
+   "lon": 127.76780781526294
+  },
+  {
+   "id": "atelier-hoshino-umi",
+   "name": "Atelier Hoshino Umi",
+   "name_ja": "Atelier Hoshino Umi（アトリエ ホシノウミ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "547-2 Shinzato, Sashiki, Nanjo, Okinawa",
+   "about": "Tiny bake shop making treats with as few flavorings, colorings and additives as possible. 2 free parking spaces.",
+   "about_ja": "4.5畳ほどの小さなお店。香料や合成着色料、添加物をなるべく使わない焼き菓子を作っています。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/buy/287/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市佐敷字新里547-2",
+   "phone": "070-9139-3526",
+   "web": "https://hoshinoumi.base.shop/",
+   "hours": "Thu-Sat 11:00-17:00; closed Sun-Wed",
+   "lat": 26.172440800000004,
+   "lon": 127.7746634
   }
  ]
 }
