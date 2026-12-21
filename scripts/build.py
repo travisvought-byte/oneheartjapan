@@ -43,13 +43,13 @@ def shell(fn, title, body):
 def card(p):
     icon, en, ja = CAT[p['category']]
     maps = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(p['address'])
-    rows = [f'<p class="addr">📍 <span class="en">{e(p["address"])}</span><span class="ja">{e(p.get("address_ja", p["address"]))}</span> · <a href="{maps}"><span class="en">Map</span><span class="ja">地図</span></a></p>']
+    rows = [f'<p class="addr"><span aria-hidden="true">📍</span><span class="sr">Address: </span> <span class="en">{e(p["address"])}</span><span class="ja">{e(p.get("address_ja", p["address"]))}</span> · <a href="{maps}"><span class="en">Map</span><span class="ja">地図</span></a></p>']
     if p.get('phone'):
-        rows.append(f'<p>☎️ <a href="tel:{e(p["phone"])}">{e(p["phone"])}</a></p>')
+        rows.append(f'<p><span aria-hidden="true">☎️</span><span class="sr">Phone: </span> <a href="tel:{e(p["phone"])}">{e(p["phone"])}</a></p>')
     if p.get('email'):
-        rows.append(f'<p>✉️ <a href="mailto:{e(p["email"])}">{e(p["email"])}</a></p>')
+        rows.append(f'<p><span aria-hidden="true">✉️</span><span class="sr">Email: </span> <a href="mailto:{e(p["email"])}">{e(p["email"])}</a></p>')
     if p.get('web'):
-        rows.append(f'<p>🌐 <a href="{e(p["web"])}"><span class="en">Website</span><span class="ja">公式サイト</span></a></p>')
+        rows.append(f'<p><span aria-hidden="true">🌐</span> <a href="{e(p["web"])}"><span class="en">Website</span><span class="ja">公式サイト</span></a></p>')
     src = ' · '.join(f'<a href="{e(s["url"])}">{e(s["label"])}</a>' for s in p['sources'])
     return f'''<article class="card listing" id="{p["id"]}"><p class="tag"><span aria-hidden="true">{icon}</span> <span class="en">{en}</span><span class="ja">{ja}</span></p>
 <h3><span class="en">{e(p["name"])}</span><span class="ja">{e(p["name_ja"])}</span></h3>
