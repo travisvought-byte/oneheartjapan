@@ -399,7 +399,7 @@
    "category": "culture",
    "region": "okinawa",
    "address": "3-1-1 Omoromachi, Naha, Okinawa, Japan",
-   "address_ja": "沖縄県那覇市おもろまち3-1-1",
+   "address_ja": "〒900-0006 沖縄県那覇市おもろまち3-1-1",
    "phone": "098-941-8200",
    "web": "https://okimu.jp/en/",
    "about": "Okinawa's history, nature and art in one building. 9:00–18:00, until 20:00 Fridays and Saturdays; closed Mondays (open on national holidays and on June 23, Okinawa Memorial Day).",
@@ -457,7 +457,7 @@
    "category": "history",
    "region": "okinawa",
    "address": "444 Mabuni, Itoman, Okinawa, Japan",
-   "address_ja": "沖縄県糸満市摩文仁444",
+   "address_ja": "〒901-0333 沖縄県糸満市摩文仁444",
    "phone": "098-997-2765",
    "about": "The 47-hectare park on the site where the Battle of Okinawa ended, including the Cornerstone of Peace memorial. Open 8:00–22:00 daily; free.",
    "about_ja": "沖縄戦終焉の地にある47ヘクタールの公園。「平和の礎」など。8:00〜22:00、無料。",
@@ -1019,7 +1019,7 @@
    "category": "culture",
    "region": "okinawa",
    "address": "1-3 Shurikinjo-cho, Naha, Okinawa, Japan",
-   "address_ja": "沖縄県那覇市首里金城町1-3",
+   "address_ja": "〒903-0815 沖縄県那覇市首里金城町1-3",
    "about": "Royal tomb of the Ryukyu kings, part of the Shuri UNESCO sites next to Shurijo Castle Park. 15-minute walk from Shuri Station, or buses 7 and 8.",
    "about_ja": "琉球国王の陵墓。首里城公園の隣。首里駅から徒歩15分。",
    "sources": [
@@ -1079,9 +1079,15 @@
     {
      "label": "Tatsuo Shimabuko 1908–1975",
      "url": "https://sites.google.com/tsuzukete.com/home/isshin-ryu/history"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県うるま市喜仲二丁目１番１３号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E5%96%9C%E4%BB%B22-1-13"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 26.358397,
+   "lon": 127.842735
   },
   {
    "id": "his-la",
@@ -1395,7 +1401,7 @@
    "region": "okinawa",
    "address": "Kouri, Nakijin-son, Kunigami-gun, Okinawa 905-0406, Japan",
    "about": "The 1,960-meter bridge from Yagaji Island to Kouri Island, with beaches and Heart Rock, near Churaumi Aquarium.",
-   "about_ja": "全長1,960mの古宇利大橋で本島側とつながる島。ハートロックで有名。",
+   "about_ja": "全長1,960mの古宇利大橋で屋我地島と結ばれた島。ハートロックで有名。",
    "sources": [
     {
      "label": "WAmazing: best things to do in Okinawa",
@@ -1589,7 +1595,7 @@
    "lat": 26.32639378,
    "lon": 127.7663352,
    "about": "Japan's biggest curry chain: pick your rice amount, spice level (1–10) and toppings. Hours: 11:00–3:00 (last order 3:00). 63 seats, parking for 26 cars, drive-through.",
-   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～3:00（ラストオーダー）",
+   "about_ja": "日本最大のカレーチェーン。ご飯の量・辛さ・トッピングを選べる。営業時間：11:00～翌3:00（ラストオーダー）",
    "sources": [
     {
      "label": "CoCo Ichibanya official store finder (checked 2026-12-21)",
@@ -1686,7 +1692,7 @@
   {
    "id": "coco-1815",
    "name": "CoCo Ichibanya Naha Ameku",
-   "name_ja": "カレーハウスCoCo壱番屋 那覇天久店店",
+   "name_ja": "カレーハウスCoCo壱番屋 那覇天久店",
    "category": "food",
    "region": "okinawa",
    "address": "1-28 Ameku, Naha City, Okinawa 900-0005",
@@ -1713,7 +1719,7 @@
   {
    "id": "coco-1877",
    "name": "CoCo Ichibanya Itoman Shiohira",
-   "name_ja": "カレーハウスCoCo壱番屋 糸満店潮平店",
+   "name_ja": "カレーハウスCoCo壱番屋 糸満潮平店",
    "category": "food",
    "region": "okinawa",
    "address": "770-1 Shiohira, Itoman City, Okinawa 901-0302",
@@ -3572,12 +3578,18 @@
     {
      "label": "GLTJP: Blue Seal Café Kokusai Street Store",
      "url": "https://www.gltjp.com/en/directory/item/13420/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県那覇市牧志一丁目２番３２号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E7%89%A7%E5%BF%971-2-32"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市牧志1-2-32",
    "phone": "098-867-1450",
-   "hours": "Daily 10:00-22:30 (about Jul-Sep until 23:00)"
+   "hours": "Daily 10:00-22:30 (about Jul-Sep until 23:00)",
+   "lat": 26.215376,
+   "lon": 127.685059
   },
   {
    "id": "aw-makiminato",
@@ -4320,7 +4332,7 @@
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "那覇市 泊港",
+   "address_ja": "沖縄県那覇市 泊港（とまりん）",
    "phone": "098-868-4567",
    "web": "https://zamamienglishguide.com/ferries",
    "lat": 26.2237073,
@@ -4350,7 +4362,7 @@
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "渡嘉敷村 阿波連ビーチ",
+   "address_ja": "沖縄県島尻郡渡嘉敷村阿波連（阿波連ビーチ）",
    "phone": "098-896-4522 (Islands Trip)",
    "web": "https://www.japan.travel/national-parks/wildlife/reptiles-and-amphibians/snorkeling-with-sea-turtles-around-tokashikijima-island",
    "lat": 26.169127,
@@ -7431,11 +7443,17 @@
     {
      "label": "Ageshio Japan, dojo list",
      "url": "https://ageshiojapan.com/jp/?p=3309"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県那覇市安里二丁目６番１３号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%AE%89%E9%87%8C2-6-13"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市安里2-6-13",
-   "web": "https://jundokannz.squarespace.com/the-jundokan"
+   "web": "https://jundokannz.squarespace.com/the-jundokan",
+   "lat": 26.217628,
+   "lon": 127.695236
   },
   {
    "id": "meibukan-yagi-honbu",
@@ -7487,8 +7505,8 @@
    "category": "isshinryu",
    "region": "okinawa",
    "address": "Ginowan City, Okinawa",
-   "about": "Venue of the 3rd Okinawa Karate World Tournament (World Festival), July 30-Aug 2, 2026, free admission. Street address not collected here; get it from the venue's official site before pinning.",
-   "about_ja": "第3回沖縄空手世界大会（2026年7月30日〜8月2日、入場無料）の会場。",
+   "about": "Okinawa's main convention venue in Ginowan, which hosts the Okinawa Karate World Tournament; check the tournament's official site for the next dates.",
+   "about_ja": "宜野湾市の沖縄コンベンションセンター。沖縄空手世界大会の会場。次回日程は公式サイトで確認を。",
    "sources": [
     {
      "label": "Ryukyu Shimpo / PR TIMES, Okinawa Prefecture Karate Promotion Division announcement",
@@ -7500,7 +7518,7 @@
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県宜野湾市",
+   "address_ja": "〒901-2224 沖縄県宜野湾市真志喜4-3-1",
    "lat": 26.2796125,
    "lon": 127.7330087
   },
@@ -7563,11 +7581,17 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県本部町瀬底５５８３番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%9B%BD%E9%A0%AD%E9%83%A1%E6%9C%AC%E9%83%A8%E7%94%BA%E7%80%AC%E5%BA%955583-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡本部町瀬底5583-1",
-   "web": "https://sesokobeach.jp/"
+   "web": "https://sesokobeach.jp/",
+   "lat": 26.650635,
+   "lon": 127.864662
   },
   {
    "id": "okuma-beach",
@@ -7682,7 +7706,7 @@
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県南城市知念安座真"
+   "address_ja": "沖縄県南城市知念安座真1141-3"
   },
   {
    "id": "nishibama-beach",
@@ -7863,11 +7887,17 @@
     {
      "label": "Okinawa Convention & Visitors Bureau (MICE) - Araha Beach",
      "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-280/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県北谷町北谷二丁目２１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E5%8C%97%E8%B0%B72-21"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡北谷町北谷2-21",
-   "web": "http://ccdc.jp/"
+   "web": "http://ccdc.jp/",
+   "lat": 26.301626,
+   "lon": 127.75808
   },
   {
    "id": "beach-zanpa",
@@ -7909,11 +7939,17 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県宜野湾市真志喜四丁目２番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%AE%9C%E9%87%8E%E6%B9%BE%E5%B8%82%E7%9C%9F%E5%BF%97%E5%96%9C4-2-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県宜野湾市真志喜4-2-1",
-   "web": "https://ginowantropicalbeach.jp/"
+   "web": "https://ginowantropicalbeach.jp/",
+   "lat": 26.281324,
+   "lon": 127.735092
   },
   {
    "id": "beach-ikei",
@@ -8014,11 +8050,17 @@
     {
      "label": "Rurubu - Okinawa beaches 2026 (central/south)",
      "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県那覇市若狭一丁目２５番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%8B%A5%E7%8B%AD1-25"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市若狭1-25",
-   "web": "https://www.naminouebeach.jp/"
+   "web": "https://www.naminouebeach.jp/",
+   "lat": 26.22007,
+   "lon": 127.671638
   },
   {
    "id": "beach-toyosaki-churasun",
@@ -8045,11 +8087,17 @@
     {
      "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
      "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県豊見城市豊崎５番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E8%B1%8A%E8%A6%8B%E5%9F%8E%E5%B8%82%E8%B1%8A%E5%B4%8E5-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県豊見城市豊崎5-1",
-   "web": "https://churasun-beach.com/"
+   "web": "https://churasun-beach.com/",
+   "lat": 26.155945,
+   "lon": 127.648209
   },
   {
    "id": "beach-azama-sunsun",
@@ -8203,7 +8251,7 @@
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡恩納村富着1550-1"
+   "address_ja": "沖縄県国頭郡恩納村冨着1550-1"
   },
   {
    "id": "beach-nabee",
@@ -8312,13 +8360,19 @@
     {
      "label": "Okinawa MICE (OCVB): Depot Island",
      "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-244/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県北谷町美浜９番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E7%BE%8E%E6%B5%9C9-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡北谷町美浜9-1",
    "phone": "098-926-3322 (directly managed stores)",
    "web": "http://www.depot-island.co.jp",
-   "hours": "Varies by shop, generally from 10:00"
+   "hours": "Varies by shop, generally from 10:00",
+   "lat": 26.315735,
+   "lon": 127.754196
   },
   {
    "id": "ashibinaa",
@@ -8333,13 +8387,19 @@
     {
      "label": "Japan Guide by GLT (Ashibinaa)",
      "url": "https://www.gltjp.com/en/directory/item/14433"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県豊見城市豊崎１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E8%B1%8A%E8%A6%8B%E5%9F%8E%E5%B8%82%E8%B1%8A%E5%B4%8E1-188"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0225 沖縄県豊見城市豊崎1-188",
    "phone": "0120-15-1427",
    "web": "https://www.ashibinaa.com/",
-   "hours": "10:00-20:00, open year-round"
+   "hours": "10:00-20:00, open year-round",
+   "lat": 26.158119,
+   "lon": 127.655182
   },
   {
    "id": "parco-city",
@@ -8406,11 +8466,17 @@
     {
      "label": "Koza Web: Gate 2 Street",
      "url": "https://en.kozaweb.jp/featurePages/show/41"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県沖縄市上地四丁目１番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E4%B8%8A%E5%9C%B04-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0031 沖縄県沖縄市上地4-1",
-   "web": "https://www.kozaweb.jp/featurePages/show/40"
+   "web": "https://www.kozaweb.jp/featurePages/show/40",
+   "lat": 26.33688,
+   "lon": 127.796318
   },
   {
    "id": "koza-music-town",
@@ -8429,13 +8495,19 @@
     {
      "label": "Japan Guide by GLT (Okinawa City tourism center)",
      "url": "https://www.gltjp.com/en/directory/item/13822"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県沖縄市上地一丁目１番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E4%B8%8A%E5%9C%B01-1-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0031 沖縄県沖縄市上地1-1-1",
    "phone": "098-989-5566 (tourist information center inside); Otoichiba hall 098-932-1949",
    "web": "http://otoichiba.jp",
-   "hours": "Tourist info: Mon-Fri 8:30-19:00, Sat/Sun/holidays 10:00-18:00; closed New Year holidays. Otoichiba hours depend on events."
+   "hours": "Tourist info: Mon-Fri 8:30-19:00, Sat/Sun/holidays 10:00-18:00; closed New Year holidays. Otoichiba hours depend on events.",
+   "lat": 26.335577,
+   "lon": 127.799416
   },
   {
    "id": "okinawa-zoo",
@@ -8450,13 +8522,19 @@
     {
      "label": "Japan Guide by GLT (Okinawa Zoo & Museum)",
      "url": "https://www.gltjp.com/en/directory/item/13690/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県沖縄市胡屋五丁目７番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E8%83%A1%E5%B1%8B5-7-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0021 沖縄県沖縄市胡屋5-7-1",
    "phone": "098-933-4190",
    "web": "https://www.okzm.jp/information-en/",
-   "hours": "Weekdays 9:30-17:30 (last entry 16:30); weekends/holidays 9:30-21:00 (last entry 20:00). Closed Tuesdays, with exceptions."
+   "hours": "Weekdays 9:30-17:30 (last entry 16:30); weekends/holidays 9:30-21:00 (last entry 20:00). Closed Tuesdays, with exceptions.",
+   "lat": 26.326975,
+   "lon": 127.802605
   },
   {
    "id": "kariyushi-aquarium",
@@ -8471,13 +8549,19 @@
     {
      "label": "Japan Guide by GLT (DMM Kariyushi Aquarium)",
      "url": "https://www.gltjp.com/en/directory/item/16149/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県豊見城市豊崎３番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E8%B1%8A%E8%A6%8B%E5%9F%8E%E5%B8%82%E8%B1%8A%E5%B4%8E3-35"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0225 沖縄県豊見城市豊崎3-35（iias沖縄豊崎内）",
    "phone": "098-996-4844",
    "web": "https://kariyushi-aquarium.com/en/",
-   "hours": "9:00-19:00 (last entry 18:00); tetote zone 10:00-18:00 (last entry 17:30). Subject to change."
+   "hours": "9:00-19:00 (last entry 18:00); tetote zone 10:00-18:00 (last entry 17:30). Subject to change.",
+   "lat": 26.157272,
+   "lon": 127.651207
   },
   {
    "id": "neo-park-okinawa",
@@ -8492,13 +8576,19 @@
     {
      "label": "Japan Guide by GLT (Neo Park Okinawa)",
      "url": "https://www.gltjp.com/en/directory/item/13733/"
+    },
+    {
+     "label": "Coordinates: GSI (国土地理院) address search: 沖縄県名護市名護４６０７番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E5%90%8D%E8%AD%B74607-41"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒905-0012 沖縄県名護市名護4607-41",
    "phone": "0980-52-6348",
    "web": "https://www.neopark.co.jp/",
-   "hours": "9:30-17:30 (last entry 17:00), open year-round"
+   "hours": "9:30-17:30 (last entry 17:00), open year-round",
+   "lat": 26.611197,
+   "lon": 127.991562
   },
   {
    "id": "southeast-botanical-gardens",
@@ -8526,6 +8616,964 @@
    "hours": "9:30-18:00 (last entry 17:30); night admission 17:00-22:00 during the illumination season (late Oct to late May)",
    "lat": 26.376019,
    "lon": 127.80677
+  },
+  {
+   "id": "zuisen-distillery",
+   "name": "Zuisen Distillery",
+   "name_ja": "瑞泉酒造",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-35 Shuri Sakiyama-cho, Naha, Okinawa",
+   "about": "Founded in 1887 and named for a spring by Shuri Castle's second gate. Free tour of awamori making and its history, a short walk from Shuri Castle.",
+   "about_ja": "1887年創業、首里城の瑞泉門近くの湧き水にちなんだ名の酒造所。首里城から歩いて行け、泡盛の造り方と歴史を無料で見学できます。",
+   "sources": [
+    {
+     "label": "Okinawa MICE Navi: Zuisen Distillery",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-131/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市首里崎山町1-35",
+   "phone": "098-884-1968",
+   "web": "http://www.zuisen.co.jp",
+   "hours": "9:00-17:20; closed 2nd and 4th Saturdays, Sundays, public holidays",
+   "fax": "098-886-5969"
+  },
+  {
+   "id": "masahiro-distillery",
+   "name": "Masahiro Distillery (Awamori Masahiro Gallery)",
+   "name_ja": "まさひろ酒造（泡盛まさひろギャラリー）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "5-8-7 Nishizaki-cho, Itoman, Okinawa",
+   "about": "Founded in 1883, the southernmost awamori maker on the main island. Gallery on production and history, free tasting, distillery-only bottles.",
+   "about_ja": "1883年創業、沖縄本島最南端の泡盛酒造所。製造工程と歴史を紹介するギャラリーがあり、無料試飲や限定酒の購入ができます。",
+   "sources": [
+    {
+     "label": "Okinawa MICE Navi: Masahiro Distillery",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-132/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市西崎町5-8-7",
+   "phone": "098-994-8080",
+   "web": "http://www.masahiro.co.jp/",
+   "hours": "9:30-17:30, open daily",
+   "fax": "098-995-0800"
+  },
+  {
+   "id": "chuko-distillery",
+   "name": "Chuko Distillery (Chuko Gura, Kuusuu no Mori)",
+   "name_ja": "忠孝酒造（忠孝蔵・古酒の杜）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "556-2 Iraha, Tomigusuku, Okinawa",
+   "about": "Tour of the distillery, its own pottery works making Chuko Nanban Arayaki clay jars, an aged-awamori storehouse and gallery. Closest distillery to the airport.",
+   "about_ja": "泡盛工場と、自社の甕「忠孝南蛮荒焼」を作る窯場、古酒蔵、ギャラリーを見学できます。那覇空港から車で約10分。",
+   "sources": [
+    {
+     "label": "Okinawa MICE Navi: Chuko Shuzou",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-133/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県豊見城市伊良波556-2",
+   "phone": "098-851-8813",
+   "web": "http://www.chuko-awamori.com/",
+   "hours": "9:00-18:00",
+   "fax": "098-851-8814"
+  },
+  {
+   "id": "kamimura-distillery",
+   "name": "Kamimura Distillery",
+   "name_ja": "神村酒造",
+   "category": "food",
+   "region": "okinawa",
+   "address": "570 Ishikawa Kadekaru, Uruma, Okinawa",
+   "about": "Guided walk through rice-to-awamori production, ending with tastings in an aged-awamori storehouse gallery. Central Okinawa, near the Ishikawa interchange.",
+   "about_ja": "米から泡盛ができるまでをガイド付きで見学し、最後に古酒蔵ギャラリーで数種類を試飲。所要約40分、3日前までに予約。",
+   "sources": [
+    {
+     "label": "Okinawa MICE Navi: Kamimura Distillery",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-134/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市石川嘉手苅570",
+   "phone": "098-964-7628",
+   "web": "http://www.kamimura-shuzo.co.jp",
+   "hours": "10:00-17:00, last tour 16:00",
+   "fax": "098-964-7627"
+  },
+  {
+   "id": "sakiyama-distillery",
+   "name": "Sakiyama Distillery (Matsufuji awamori)",
+   "name_ja": "崎山酒造廠（松藤）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "751 Igei, Kin, Okinawa",
+   "about": "Founded in 1905 in Shuri and moved to Kin in 1946. Watch Shuri-trained methods up close, taste awamori, buy distillery-only bottles. Close to Camp Hansen.",
+   "about_ja": "1905年首里で創業、1946年に金武町へ移転。首里の職人の技を間近で見学し、試飲や蔵元限定品の購入ができます（日本語のみ）。",
+   "sources": [
+    {
+     "label": "Okinawa MICE Navi (listed as Matsufuji Inc.)",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-135/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡金武町伊芸751",
+   "phone": "098-968-2417",
+   "web": "http://sakiyamashuzo.jp",
+   "hours": "9:00-16:30, tour sign-up until 15:00; closed Sundays, public holidays, New Year"
+  },
+  {
+   "id": "helios-distillery",
+   "name": "Helios Distillery",
+   "name_ja": "ヘリオス酒造",
+   "category": "food",
+   "region": "okinawa",
+   "address": "405 Kyoda, Nago, Okinawa 905-0024",
+   "about": "Six production licenses: awamori, rum, whisky, liqueurs and craft beer. Free tours end with a tasting. On the way to the Motobu Peninsula and Churaumi Aquarium.",
+   "about_ja": "泡盛、ラム、ウイスキー、リキュール、クラフトビールを造る酒造所。無料見学は試飲付きで、美ら海水族館方面へ向かう途中に立ち寄れます。",
+   "sources": [
+    {
+     "label": "Okinawa MICE Navi: Helios Distillery",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-136/"
+    },
+    {
+     "label": "Okinawa Island Guide: Helios Distillery",
+     "url": "https://www.oki-islandguide.com/attractions/helios-distillery-co-ltd"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0024 沖縄県名護市許田405",
+   "phone": "0980-50-9686",
+   "web": "http://helios-syuzo.co.jp",
+   "hours": "9:00-18:00",
+   "fax": "0980-52-0878"
+  },
+  {
+   "id": "yoneshima-distillery",
+   "name": "Yoneshima Distillery (Kumejima)",
+   "name_ja": "米島酒造（久米島）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "499 Ota, Kumejima, Okinawa",
+   "about": "Small, fully hand-run distillery founded in 1948 on Kume Island, where you can watch the whole process up close.",
+   "about_ja": "1948年創業、久米島の小さな手造りの酒造所。泡盛造りの全工程を間近で見学できます。",
+   "sources": [
+    {
+     "label": "Okinawa MICE Navi: Yoneshima Shuzo",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-137/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡久米島町字大田499",
+   "phone": "098-985-2326",
+   "web": "http://www.yonesima.jp",
+   "hours": "9:00-17:00, closed Sundays",
+   "fax": "098-985-2328"
+  },
+  {
+   "id": "jacks-steak-house",
+   "name": "Jack's Steak House",
+   "name_ja": "ジャッキーステーキハウス",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-7-3 Nishi, Naha, Okinawa",
+   "about": "Naha's classic postwar American-style steak house near Asahibashi, a pillar of Okinawa's steak culture.",
+   "about_ja": "旭橋近くにある、戦後から続くアメリカンスタイルの老舗ステーキハウス。沖縄ステーキ文化の代表格。",
+   "sources": [
+    {
+     "label": "Savor Japan listing",
+     "url": "https://savorjapan.com/0005003857"
+    },
+    {
+     "label": "Gurunavi",
+     "url": "https://gurunavi.com/en/f159100/rst"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市西1-7-3",
+   "hours": "11:00-22:00; closed Wednesday, last day of Okinawan Obon and New Year's Day"
+  },
+  {
+   "id": "steak-house-88-tsuji",
+   "name": "Steak House 88 Tsuji Main Store",
+   "name_ja": "ステーキハウス88 辻本店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-8-21 Tsuji, Naha, Okinawa 900-0037",
+   "about": "Long-running Okinawa steak house chain's flagship, open late with a big menu.",
+   "about_ja": "幅広いメニューで老若男女に愛される老舗ステーキハウスの本店。深夜まで営業。",
+   "sources": [
+    {
+     "label": "Good Luck Trip (JA)",
+     "url": "https://www.gltjp.com/ja/directory/item/13324/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒900-0037 沖縄県那覇市辻2-8-21",
+   "phone": "098-862-3553",
+   "web": "http://s88.co.jp/tsuji.html",
+   "hours": "11:00-02:00 (last order 01:00); open daily"
+  },
+  {
+   "id": "seaside-drive-in",
+   "name": "Sea Side Drive-In",
+   "name_ja": "シーサイドドライブイン",
+   "category": "food",
+   "region": "okinawa",
+   "address": "885 Nakadomari, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Seaside drive-in in Onna since 1967, popular with locals for Japanese and American meals like stewed oxtail, burgers and rib steak; everything can be taken out.",
+   "about_ja": "1967年創業、恩納村の海辺のドライブイン。テールシチュー、ハンバーガー、リブステーキなど和洋の料理が地元で人気。全メニュー持ち帰り可、テイクアウトは24時間。",
+   "sources": [
+    {
+     "label": "Okinawa Island Guide",
+     "url": "https://www.oki-islandguide.com/food_and_drink/sea-side-drive-in"
+    },
+    {
+     "label": "Retty",
+     "url": "https://retty.me/restaurant/100000008465/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村仲泊885",
+   "phone": "098-964-2272",
+   "hours": "8:00-24:00 daily; takeout window 24 hours",
+   "lat": 26.443425,
+   "lon": 127.803517
+  },
+  {
+   "id": "jef-tomigusuku",
+   "name": "Jef Tomigusuku",
+   "name_ja": "Jef 豊見城店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "66-1 Tondo, Tomigusuku, Okinawa",
+   "about": "Okinawa-born burger chain famous for the goya (bitter melon) burger and the Nuyaru Burger.",
+   "about_ja": "沖縄発のファストフード店。ゴーヤーバーガーとぬーやるバーガーが名物。",
+   "sources": [
+    {
+     "label": "Rurubu",
+     "url": "https://rurubu.jp/andmore/spot/80042920"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県豊見城市田頭66-1",
+   "phone": "098-856-1053",
+   "hours": "6:30-23:00; no regular closing day"
+  },
+  {
+   "id": "ufuya",
+   "name": "Ufuya (100-year-old house restaurant)",
+   "name_ja": "百年古家 大家（うふやー）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "90 Nakayama, Nago, Okinawa 905-0004",
+   "about": "Okinawan cooking served in a Ryukyu house more than 100 years old in Nago.",
+   "about_ja": "築100年以上の琉球古民家で味わう沖縄料理。",
+   "sources": [
+    {
+     "label": "Good Luck Trip (JA)",
+     "url": "https://www.gltjp.com/ja/directory/item/13734/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0004 沖縄県名護市中山90",
+   "phone": "0980-53-0280",
+   "web": "https://ufuya.com",
+   "hours": "Lunch 11:00-15:30, dinner 17:30-21:00; no regular closing day"
+  },
+  {
+   "id": "hamabe-no-chaya",
+   "name": "Hamabe no Chaya",
+   "name_ja": "浜辺の茶屋",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-1 Tamagusuku, Tamagusuku, Nanjo, Okinawa",
+   "about": "Seaside café right by the ocean in Nanjo, with big windows and terrace seats; coffee, light meals and desserts.",
+   "about_ja": "南城市の海辺に建つカフェ。大きな窓とテラス席から海を望み、コーヒーや軽食、デザートを楽しめる。",
+   "sources": [
+    {
+     "label": "Good Luck Trip",
+     "url": "https://www.gltjp.com/en/directory/item/18204/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字玉城2-1",
+   "phone": "098-948-2073",
+   "web": "https://sachibaru.jp/hamacha/",
+   "hours": "Mon-Fri 8:00-18:00 (food LO 17:00); Sat, Sun, holidays 8:00-19:00 (food LO 18:00); irregular holidays"
+  },
+  {
+   "id": "tacos-ya-kokusai",
+   "name": "Tacos-ya (Kokusai-dori)",
+   "name_ja": "タコス屋 国際通り店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-1-42 Makishi, Naha, Okinawa",
+   "about": "Cheap tacos and taco rice, Okinawa's base-town fusion dish, steps from Kokusai Street.",
+   "about_ja": "国際通りからすぐのタコスとタコライスの店。手頃な価格で沖縄の定番を味わえる。",
+   "sources": [
+    {
+     "label": "Okinawa Island Guide",
+     "url": "https://www.oki-islandguide.com/food_and_drink/tacos-ya-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市牧志1-1-42",
+   "phone": "098-862-6080",
+   "hours": "11:00-21:00 (LO 20:45), open daily",
+   "lat": 26.215057583431328,
+   "lon": 127.68443133774473
+  },
+  {
+   "id": "gordies",
+   "name": "Gordie's",
+   "name_ja": "GORDIES ゴーディーズ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "100-530 Sunabe, Chatan, Okinawa",
+   "about": "Old-school American burger joint loved by locals and service members. Check location: other sources list a 'Gordie's Old House' in Mizugama, Kadena.",
+   "about_ja": "地元の人や米軍関係者に愛される昔ながらのアメリカンバーガー店。",
+   "sources": [
+    {
+     "label": "Retty",
+     "url": "https://retty.me/restaurant/100000043031/"
+    },
+    {
+     "label": "Pen Online",
+     "url": "https://pen-online.com/food/gordies-hamburger/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町砂辺100-530",
+   "phone": "098-926-0234",
+   "hours": "11:00-21:00"
+  },
+  {
+   "id": "ocean-expo-park",
+   "name": "Ocean Expo Park (Okinawa Commemorative National Government Park)",
+   "name_ja": "海洋博公園（国営沖縄記念公園）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "424 Ishikawa, Motobu, Kunigami District, Okinawa",
+   "about": "Large seaside park on the Motobu Peninsula, home to Churaumi Aquarium, beach, playgrounds and gardens. Park entry is free; some facilities charge.",
+   "about_ja": "本部半島の広大な海辺の公園。美ら海水族館、ビーチ、遊具、庭園があります。入園は無料（一部施設は有料）。",
+   "sources": [
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE) listing",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-259/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町石川424",
+   "phone": "0980-48-2741",
+   "web": "https://oki-park.jp/kaiyohaku/",
+   "hours": "Oct-Feb 8:00-18:00; Mar-Sep 8:00-19:30"
+  },
+  {
+   "id": "okinawa-comprehensive-athletic-park",
+   "name": "Okinawa Comprehensive Athletic Park",
+   "name_ja": "沖縄県総合運動公園",
+   "category": "family",
+   "region": "okinawa",
+   "address": "5-3-1 Hiyagon, Okinawa City, Okinawa 904-2173",
+   "about": "70-hectare park with a stadium, pools, a recreation pool with water slides, auto campsite, and bicycle rentals. A local favorite for family outings.",
+   "about_ja": "約70ヘクタールの公園。陸上競技場、プール、ウォータースライダー付きのレクリエーションプール、オートキャンプ場、レンタサイクルがあります。家族連れに人気。",
+   "sources": [
+    {
+     "label": "Koza Web (Okinawa City tourism)",
+     "url": "https://en.kozaweb.jp/plays/show/352"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-2173 沖縄県沖縄市比屋根5-3-1",
+   "phone": "098-932-5114",
+   "fax": "098-932-7297"
+  },
+  {
+   "id": "nago-pineapple-park",
+   "name": "Nago Pineapple Park",
+   "name_ja": "ナゴパイナップルパーク",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1195 Biimata, Nago, Okinawa",
+   "about": "Pineapple-themed park with a self-driving cart ride through a tropical garden, tastings and sweets. Good rain-or-shine stop in Nago.",
+   "about_ja": "パイナップルがテーマの施設。自動運転カートで熱帯の庭園をめぐり、試食やスイーツも楽しめます。雨の日でも立ち寄りやすいスポット。",
+   "sources": [
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE) listing",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-256/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県名護市為又1195",
+   "phone": "0980-53-3659",
+   "web": "http://www.nagopain.com",
+   "hours": "9:00-18:00 (last cart admission 17:30)"
+  },
+  {
+   "id": "okinawa-fruits-land",
+   "name": "Okinawa Fruits Land",
+   "name_ja": "OKINAWAフルーツらんど",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1220-71 Biimata, Nago, Okinawa",
+   "about": "Mostly indoor tropical fruit and butterfly garden next to Pineapple Park, with a kids' adventure theme. A solid rainy-day pick.",
+   "about_ja": "パイナップルパークの近くにある、主に屋内のトロピカルフルーツと蝶の園。子ども向けの冒険要素もあり、雨の日にもおすすめ。",
+   "sources": [
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE) listing, updated 2020-04-24",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-257/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県名護市為又1220-71",
+   "phone": "0980-52-1568",
+   "web": "http://okinawa-fruitsland.com",
+   "hours": "9:00-18:00"
+  },
+  {
+   "id": "bios-no-oka",
+   "name": "Bios no Oka (Bios Hill)",
+   "name_ja": "ビオスの丘",
+   "category": "family",
+   "region": "okinawa",
+   "address": "961-30 Ishikawa Kadekaru, Uruma, Okinawa",
+   "about": "Subtropical forest park with lake boat rides, animals and hands-on nature play for kids. Note: it is in Uruma (Ishikawa area), not Nago.",
+   "about_ja": "亜熱帯の森の公園。湖の遊覧船、動物とのふれあい、自然体験が楽しめます。所在地は名護ではなくうるま市石川です。",
+   "sources": [
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE) listing",
+     "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-819/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://www.bios-hill.co.jp/en/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市石川嘉手苅961-30",
+   "phone": "098-965-3400",
+   "web": "https://www.bios-hill.co.jp/",
+   "hours": "Open year-round",
+   "fax": "098-965-1935"
+  },
+  {
+   "id": "adventist-medical-center",
+   "name": "Adventist Medical Center",
+   "name_ja": "アドベンチストメディカルセンター",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "868 Kochi, Nishihara, Okinawa 903-0201",
+   "about": "Hospital in Nishihara that has served Okinawans and foreigners since 1953, with an English-language website. Long a go-to for English-speaking residents; call ahead to confirm English-speaking staff.",
+   "about_ja": "1953年から地元の方と外国人の両方を診てきた西原町の病院。英語サイトあり。英語対応は事前に電話で確認を。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture list of hospitals accepting foreign patients (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Adventist Medical Center English site",
+     "url": "https://www.amc.gr.jp/english"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒903-0201 沖縄県中頭郡西原町幸地868",
+   "phone": "098-946-2833",
+   "web": "https://www.amc.gr.jp/english/"
+  },
+  {
+   "id": "okinawa-chubu-hospital",
+   "name": "Okinawa Prefectural Chubu Hospital",
+   "name_ja": "沖縄県立中部病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "281 Miyazato, Uruma, Okinawa 904-2293",
+   "about": "Major prefectural emergency hospital in central Okinawa, about 10 minutes from the Okinawa-Kita expressway exit. English-speaking staff are not always on hand 24 hours, so call ahead if you can.",
+   "about_ja": "沖縄本島中部の県立の救急病院。沖縄北ICから車で約10分。英語を話せる職員が24時間いるとは限らないので、できれば事前に電話を。",
+   "sources": [
+    {
+     "label": "OIST ER hospital list",
+     "url": "https://groups.oist.jp/node/6247"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-2293 沖縄県うるま市宮里281",
+   "phone": "098-973-4111",
+   "web": "https://chubuweb.hosp.pref.okinawa.jp/"
+  },
+  {
+   "id": "naha-city-hospital",
+   "name": "Naha City Hospital",
+   "name_ja": "那覇市立病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "2-31-1 Furujima, Naha, Okinawa 902-8511",
+   "about": "Naha's city-run general hospital, on the prefecture's list of hospitals that accept foreign patients.",
+   "about_ja": "那覇市の市立総合病院。県の外国人患者受入れ医療機関リストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture list of hospitals accepting foreign patients (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "MHLW facility page (Japanese address)",
+     "url": "https://www.mhlw.go.jp/shussan/hospital/hospital_1088.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒902-8511 沖縄県那覇市古島2丁目31番地1",
+   "phone": "098-884-5111",
+   "web": "https://www.nahacity-hospital.jp/"
+  },
+  {
+   "id": "nanbu-medical-center",
+   "name": "Okinawa Prefectural Nanbu Medical Center & Children's Medical Center",
+   "name_ja": "沖縄県立南部医療センター・こども医療センター",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "118-1 Arakawa, Haebaru, Shimajiri District, Okinawa 901-1193",
+   "about": "Prefectural hospital in southern Okinawa with a children's medical center, on the prefecture's foreign-patient list.",
+   "about_ja": "本島南部の県立病院で、こども医療センターを併設。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture list of hospitals accepting foreign patients (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "MHLW facility page (Japanese address)",
+     "url": "https://www.mhlw.go.jp/shussan/hospital/hospital_1490.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-1193 沖縄県島尻郡南風原町字新川118-1",
+   "phone": "098-888-0123",
+   "web": "https://nanbuweb.hosp.pref.okinawa.jp/"
+  },
+  {
+   "id": "okinawa-kyodo-hospital",
+   "name": "Okinawa Kyodo Hospital",
+   "name_ja": "沖縄協同病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "4-10-55 Kohagura, Naha, Okinawa 900-8558",
+   "about": "General hospital in Naha on the prefecture's foreign-patient list.",
+   "about_ja": "那覇市の総合病院。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture foreign-patient list (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "098-853-1200",
+   "web": "http://www.oki-kyo.jp"
+  },
+  {
+   "id": "urasoe-general-hospital",
+   "name": "Urasoe General Hospital",
+   "name_ja": "浦添総合病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "4-16-1 Isa, Urasoe, Okinawa 901-2132",
+   "about": "General hospital in Urasoe on the prefecture's foreign-patient list.",
+   "about_ja": "浦添市の総合病院。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture foreign-patient list (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "098-878-0231",
+   "web": "https://jin-aikai.com/urasoe/"
+  },
+  {
+   "id": "chubu-tokushukai-hospital",
+   "name": "Chubu Tokushukai Hospital",
+   "name_ja": "中部徳洲会病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "801 Higa, Kitanakagusuku, Nakagami District, Okinawa 901-2393",
+   "about": "Hospital in Kitanakagusuku with an English site, on the prefecture's foreign-patient list.",
+   "about_ja": "北中城村の病院。英語サイトあり。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture foreign-patient list (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "098-932-1110",
+   "web": "http://www.cyutoku.or.jp/en/"
+  },
+  {
+   "id": "nanbu-tokushukai-hospital",
+   "name": "Nanbu Tokushukai Hospital",
+   "name_ja": "南部徳洲会病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "171-1 Hokama, Yaese, Shimajiri District, Okinawa 901-0493",
+   "about": "Hospital in Yaese, southern Okinawa, with an English site, on the prefecture's foreign-patient list.",
+   "about_ja": "本島南部・八重瀬町の病院。英語サイトあり。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture foreign-patient list (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "098-998-3221",
+   "web": "https://www.nantoku.org/en/"
+  },
+  {
+   "id": "makiminato-chuo-hospital",
+   "name": "Makiminato Chuo Hospital",
+   "name_ja": "牧港中央病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "1199 Makiminato, Urasoe, Okinawa 901-2131",
+   "about": "Hospital in Urasoe with an English site, on the prefecture's foreign-patient list.",
+   "about_ja": "浦添市の病院。英語サイトあり。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture foreign-patient list (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "098-877-0575",
+   "web": "https://haku-ai.or.jp/en/"
+  },
+  {
+   "id": "nakagami-hospital",
+   "name": "Nakagami Hospital",
+   "name_ja": "中頭病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "610 Noborikawa, Okinawa City, Okinawa 904-2195",
+   "about": "General hospital in Okinawa City on the prefecture's foreign-patient list.",
+   "about_ja": "沖縄市の総合病院。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture foreign-patient list (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "098-939-1300",
+   "web": "https://www.nakagami.or.jp/"
+  },
+  {
+   "id": "northern-okinawa-medical-center",
+   "name": "Northern Okinawa Medical Center",
+   "name_ja": "北部地区医師会病院",
+   "category": "medical",
+   "region": "okinawa",
+   "address": "1712-3 Umusa, Nago, Okinawa 905-8611",
+   "about": "Hospital in Nago serving northern Okinawa, on the prefecture's foreign-patient list.",
+   "about_ja": "名護市にある本島北部の病院。県の外国人患者受入れリストに掲載。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture foreign-patient list (English)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "0980-54-1111",
+   "web": "http://www.hokubuishikai-hp.or.jp/"
+  },
+  {
+   "id": "oh-kent-isshinryu-karate-academy",
+   "name": "Kent Isshinryu Karate Academy",
+   "name_ja": "ケント一心流空手アカデミー",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "1154 W Main St, Kent, OH 44240",
+   "about": "Isshin-ryu karate school on West Main Street in Kent. May overlap with the existing 'Isshinryu Adults Kent' listing; check before adding. MapQuest's description text mentions Hackettstown, NJ, so confirm the details directly.",
+   "about_ja": "ケントのウェスト・メイン通りにある一心流空手道場。既存の「Isshinryu Adults Kent」と同じ道場の可能性あり、追加前に確認してください。",
+   "sources": [
+    {
+     "label": "MapQuest listing",
+     "url": "https://www.mapquest.com/us/ohio/kent-isshinryu-karate-academy-379557916"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-columbus-shorin-ryu-karate-dojo",
+   "name": "The Columbus Shorin-Ryu Karate Dojo",
+   "name_ja": "コロンバス少林流空手道場",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "6956 Americana Pkwy, Reynoldsburg, OH 43068",
+   "about": "Traditional Okinawan karate in the Matsubayashi-ryu lineage, teaching kata and kobudo (weapons), on Columbus's east side.",
+   "about_ja": "コロンバス東部(レイノルズバーグ)の沖縄伝統空手道場。松林流の系統で、型と古武道を指導。",
+   "sources": [
+    {
+     "label": "MapQuest listing",
+     "url": "https://startpage.mapquest.com/us/ohio/the-columbus-shorin-ryu-karate-dojo-535327866"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-troy-okinawan-shorin-ryu-karate-dojo",
+   "name": "Okinawan Shorin-Ryu Karate Dojo",
+   "name_ja": "沖縄少林流空手道場(トロイ)",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "2588 State Route 718, Troy, OH 45373",
+   "about": "Matsubayashi-ryu karate in the line of Grand Master Shoshin Nagamine, north of Dayton.",
+   "about_ja": "デイトン北部トロイにある松林流空手道場。長嶺将真宗家の系統。",
+   "sources": [
+    {
+     "label": "MapQuest listing",
+     "url": "https://startpage.mapquest.com/us/ohio/okinawan-shorin-ryu-karate-dojo-305929166"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Certified black belt instructors (no names given)"
+  },
+  {
+   "id": "oh-ohio-budokan-dayton",
+   "name": "Ohio Budokan Martial Arts & Japanese Culture Center",
+   "name_ja": "オハイオ武道館 武道・日本文化センター",
+   "category": "isshinryu",
+   "region": "ohio",
+   "address": "2119 Keenan Ave, Dayton, OH 45414",
+   "about": "Japanese martial arts and culture center in Dayton. Not Okinawan-specific, but a good match for the Japan culture side of the guide.",
+   "about_ja": "デイトンの日本武道・日本文化センター。玄和会空手道、山手流合気柔術、天真流剣術を指導。",
+   "sources": [
+    {
+     "label": "MapQuest listing",
+     "url": "https://startpage.mapquest.com/us/ohio/ohio-budokan-martial-arts-japanese-culture-ctr-553395352"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "naha-bus-terminal",
+   "name": "Naha Bus Terminal",
+   "name_ja": "那覇バスターミナル",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "1-20 Izumizaki, Naha, Okinawa 900-0021",
+   "about": "Main hub for local buses on Okinawa Island. Ground-floor counters for Naha Bus, Ryukyu Bus Kotsu and Toyo Bus, plus the Airport Limousine Bus center. OKICA cards are sold at bus terminals.",
+   "about_ja": "沖縄本島の路線バスの拠点。1階に那覇バス・琉球バス交通・東陽バスの窓口とリムジンバス空港センターがある。OKICAはバスターミナルで購入できる。",
+   "sources": [
+    {
+     "label": "Wanderlog place page (address)",
+     "url": "https://wanderlog.com/place/details/302226"
+    },
+    {
+     "label": "Okinawa Public Transport Guide (kotsu-okinawa.org)",
+     "url": "https://kotsu-okinawa.org/en/index_info1.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒900-0021 沖縄県那覇市泉崎1丁目20",
+   "web": "https://kotsu-okinawa.org/en/index_info1.html"
+  },
+  {
+   "id": "naha-airport",
+   "name": "Naha Airport (OKA) passenger terminal",
+   "name_ja": "那覇空港旅客ターミナル",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "150 Kagamizu, Naha, Okinawa",
+   "about": "Okinawa's main airport. Address is that of Naha Airport Building Co., the terminal operator, as listed by Okinawa Prefecture. Airport Limousine Buses, Yanbaru Express and Okinawa Airport Shuttle run from here to resort areas and the north.",
+   "about_ja": "沖縄の玄関口となる空港。住所は沖縄県資料に記載のターミナル運営会社・那覇空港ビルディングの所在地。リムジンバス、やんばる急行バス、沖縄エアポートシャトルが北部・リゾート地区へ運行。",
+   "sources": [
+    {
+     "label": "Okinawa Prefecture: Naha Airport Building Co. overview (PDF)",
+     "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/018/962/nahakuukoubiru.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市字鏡水150番地"
+  },
+  {
+   "id": "tomarin-tomari-port",
+   "name": "Tomarin (Tomari Wharf Passenger Terminal)",
+   "name_ja": "泊ふ頭旅客ターミナルビル「とまりん」",
+   "category": "travel",
+   "region": "okinawa",
+   "address": "3-25-1 Maejima, Naha, Okinawa",
+   "about": "Ferry and high-speed boat terminal for the nearby islands: Tokashiki, Zamami and Aka, Aguni, Kumejima and Tonaki, and the Daito Islands (about 15 hours overnight to Minamidaito). Some boats leave from different piers, so check your departure point.",
+   "about_ja": "渡嘉敷島、座間味島・阿嘉島、粟国島、久米島・渡名喜島、南北大東島（南大東まで約15時間）へのフェリー・高速船ターミナル。乗り場が異なる便があるので要確認。",
+   "sources": [
+    {
+     "label": "Tabi-mag: Tomarin",
+     "url": "https://tabi-mag.jp/on0305/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市前島3-25-1",
+   "phone": "098-861-3341"
+  },
+  {
+   "id": "vfw-post-9723-okinawa",
+   "name": "VFW Post 9723 (Okinawa / LCpl Frank C. Allen Memorial Post)",
+   "name_ja": "VFW（海外戦争復員兵協会）第9723支部 沖縄",
+   "category": "military",
+   "region": "okinawa",
+   "address": "OPC 556 Box 82, FPO AP 96386-9001 (U.S. military mailing address)",
+   "about": "The Veterans of Foreign Wars post for Okinawa. Open to U.S. veterans who served overseas in combat or qualifying campaigns.",
+   "about_ja": "沖縄にある米国の海外戦争復員兵協会（VFW）の支部です。海外の戦地や対象作戦で勤務した米国の退役軍人が入会できます。",
+   "sources": [
+    {
+     "label": "VFW Find a Post: Foreign Posts",
+     "url": "https://oms.vfw.org/findapost/foreign.aspx"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "OPC 556 Box 82, FPO AP 96386-9001（米軍郵便住所）",
+   "phone": "+81 573 999 7440 (as listed by VFW: (+81) 5739997440)",
+   "web": "https://www.facebook.com/VFWPost9723/"
+  },
+  {
+   "id": "uso-camp-foster",
+   "name": "USO Camp Foster",
+   "name_ja": "USO キャンプ・フォスター",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Building 5710, 2nd floor, Camp Foster (on base; installation access required)",
+   "about": "USO lounge for service members and families. The USO Okinawa Area Office is in the same building (+1 315 645 2662).",
+   "about_ja": "軍人とその家族のためのUSOラウンジです。USO沖縄地区事務所も同じ建物にあります。",
+   "sources": [
+    {
+     "label": "USO Okinawa",
+     "url": "https://okinawa.uso.org/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "キャンプ・フォスター 5710号棟 2階（基地内、入構許可が必要）",
+   "phone": "+1 315 645 2539 (DSN-style number as listed)",
+   "web": "https://okinawa.uso.org/"
+  },
+  {
+   "id": "uso-kadena",
+   "name": "USO Kadena",
+   "name_ja": "USO 嘉手納",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Building 337, Kadena Air Base, APO AP 96368 (on base)",
+   "about": "USO center on Kadena Air Base.",
+   "about_ja": "嘉手納基地内のUSOセンターです。",
+   "sources": [
+    {
+     "label": "USO Okinawa",
+     "url": "https://okinawa.uso.org/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "嘉手納基地 337号棟（基地内）",
+   "phone": "+1 315 634 9057",
+   "web": "https://okinawa.uso.org/"
+  },
+  {
+   "id": "uso-kadena-amc-terminal",
+   "name": "USO Kadena AMC Terminal",
+   "name_ja": "USO 嘉手納AMCターミナル",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Building 3409, Kadena Air Base, APO AP 96368 (passenger terminal)",
+   "about": "USO lounge at the Air Mobility Command passenger terminal, used by Space-A travelers including eligible retirees and disabled veterans.",
+   "about_ja": "空軍航空機動軍団（AMC）旅客ターミナル内のUSOラウンジです。スペースA（空席利用）便の利用者が使います。",
+   "sources": [
+    {
+     "label": "USO Okinawa",
+     "url": "https://okinawa.uso.org/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "嘉手納基地 3409号棟（AMC旅客ターミナル）",
+   "phone": "+1 315 634 2874",
+   "web": "https://okinawa.uso.org/"
+  },
+  {
+   "id": "uso-camp-schwab",
+   "name": "USO Camp Schwab",
+   "name_ja": "USO キャンプ・シュワブ",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Building 3000, 2nd deck, top of the hill near the main gate, Camp Schwab (on base)",
+   "about": "Open daily 10 a.m. to 7 p.m., depending on volunteer availability. Email usoschwab@uso.org.",
+   "about_ja": "毎日10時から19時まで開館（ボランティアの人数により変動）。メール usoschwab@uso.org。",
+   "sources": [
+    {
+     "label": "USO Camp Schwab",
+     "url": "https://okinawa.uso.org/usocampschwab"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "キャンプ・シュワブ 3000号棟 2階（正門近くの丘の上、基地内）",
+   "phone": "+1 315 625 3834; +81 61 1725 3834 (as listed)",
+   "web": "https://okinawa.uso.org/usocampschwab"
+  },
+  {
+   "id": "uso-camp-hansen",
+   "name": "USO Camp Hansen",
+   "name_ja": "USO キャンプ・ハンセン",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Unit 35031, FPO AP 96373-5031 (on base; building not listed)",
+   "about": "USO center on Camp Hansen.",
+   "about_ja": "キャンプ・ハンセン内のUSOセンターです。",
+   "sources": [
+    {
+     "label": "USO Okinawa",
+     "url": "https://okinawa.uso.org/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "Unit 35031, FPO AP 96373-5031（基地内）",
+   "phone": "+1 315 623 5011",
+   "web": "https://okinawa.uso.org/"
+  },
+  {
+   "id": "uso-camp-kinser",
+   "name": "USO Camp Kinser",
+   "name_ja": "USO キャンプ・キンザー",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Building 1308, Camp Kinser (on base)",
+   "about": "USO center on Camp Kinser.",
+   "about_ja": "キャンプ・キンザー内のUSOセンターです。",
+   "sources": [
+    {
+     "label": "USO Okinawa",
+     "url": "https://okinawa.uso.org/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "キャンプ・キンザー 1308号棟（基地内）",
+   "phone": "+1 315 637 3113",
+   "web": "https://okinawa.uso.org/"
+  },
+  {
+   "id": "uso-futenma",
+   "name": "USO MCAS Futenma",
+   "name_ja": "USO 普天間航空基地",
+   "category": "military",
+   "region": "okinawa",
+   "address": "OPC 556 Box 60, FPO AP 96386-9001 (on base; building not listed)",
+   "about": "USO center on Marine Corps Air Station Futenma.",
+   "about_ja": "普天間海兵隊航空基地内のUSOセンターです。",
+   "sources": [
+    {
+     "label": "USO Okinawa",
+     "url": "https://okinawa.uso.org/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "OPC 556 Box 60, FPO AP 96386-9001（基地内）",
+   "phone": "636-5202 (DSN as listed)",
+   "web": "https://okinawa.uso.org/"
   }
  ]
 }
