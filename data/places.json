@@ -17986,6 +17986,1050 @@
    "phone": "098-923-0780",
    "web": "https://urumascuba.com",
    "hours": "12:00-18:00"
+  },
+  {
+   "id": "shiro-farm-miyakojima",
+   "name": "Shiro Farm (Goat Cafe, aloe farm)",
+   "name_ja": "しろう農園",
+   "category": "family",
+   "region": "okinawa",
+   "address": "214-1 Miyaguni, Ueno, Miyakojima, Okinawa",
+   "about": "One of Japan's largest aloe vera farms, where goats keep the weeds down. Meet the goats, see the famous goat pyramid, try fresh aloe juice, and shop the aloe store.",
+   "about_ja": "日本最大級のアロエベラ農園。ヤギとのふれあいや話題の「ヤギピラミッド」、とれたてアロエのジュースやお土産が楽しめます。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-1662/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市上野字宮国214-1",
+   "phone": "0980-79-7900",
+   "web": "https://www.goatcafe.jp",
+   "hours": "Closed irregularly"
+  },
+  {
+   "id": "miyaen-mango-orchard",
+   "name": "Miyaen Orchard (mangoes)",
+   "name_ja": "宮縁果樹園株式会社",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1042-462 Shimozatozoe, Gusukube, Miyakojima, Okinawa",
+   "about": "Mango grower selling its \"miracle mango\" from Miyakojima.",
+   "about_ja": "宮古島の「奇跡のマンゴー」を育てる果樹園。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-1683/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市城辺字下里添1042番地462",
+   "phone": "0980-77-7688",
+   "web": "https://miyaen.jp/"
+  },
+  {
+   "id": "tomiyama-shoten-irabu",
+   "name": "Tomiyama Shoten (island chili rice crackers)",
+   "name_ja": "とみやま商店 株式会社",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1413-5 Nagahama, Irabu, Miyakojima, Okinawa",
+   "about": "Irabu Island maker of a local souvenir: crisp rice crackers made with island chili powder and filled with cheese cream.",
+   "about_ja": "島唐辛子パウダー入りの生地でチーズクリームをはさんだ「島唐辛子ぱりぱり煎餅」を販売する伊良部島のお店。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-3431/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市伊良部字長浜1413-5",
+   "phone": "090-2637-7198",
+   "web": "https://www.facebook.com/tomiyama.store/"
+  },
+  {
+   "id": "miyakojima-cheese-kobo",
+   "name": "Miyakojima Cheese Kobo (cheese workshop)",
+   "name_ja": "宮古島チーズ工房",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "344-9 Bora, Gusukube, Miyakojima, Okinawa",
+   "about": "Small workshop open since 2018, handmaking about 18 cheeses including mozzarella, goat cheese and seasonal cheeses. Weekends only.",
+   "about_ja": "2018年開業。モッツァレラ、ヤギチーズ、季節のチーズなど約18種類を手造り。土日のみ営業。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-7230/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市城辺字保良344-9",
+   "phone": "0980-77-8064",
+   "web": "https://okinawa.miyakojima-cheese.jp/",
+   "hours": "10:00-15:00, Saturday and Sunday only (closed Monday-Friday)"
+  },
+  {
+   "id": "toufuga-miyakojima",
+   "name": "TOUFUGA (kimono-silk resort dresses)",
+   "name_ja": "島風雅～TOUFUGA～",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "V-VISION 2F, 687-4 Uechi, Shimoji, Miyakojima, Okinawa",
+   "about": "Resort dresses remade from vintage furisode kimono silk, sewn by Miyakojima homemakers; logo designed by local high school students.",
+   "about_ja": "振袖をリメイクしたリゾートワンピース。宮古島の主婦が手作りし、ロゴは地元高校生のデザイン。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-7597/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市下地上地687-4 V-VISION 2F",
+   "phone": "0980-79-7944",
+   "web": "https://toufuga.com/",
+   "hours": "11:00-18:00, closed irregularly"
+  },
+  {
+   "id": "churakaji-gift-miyakojima",
+   "name": "MIYAKOJIMA GIFT Churakaji (souvenir shop)",
+   "name_ja": "MIYAKOJIMA GIFT ちゅらかじ",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "300-5 Nishizato, Hirara, Miyakojima, Okinawa",
+   "about": "Souvenir shop in Nishizato, Hirara's nightlife district: island specialties, Miyakojima-brand goods, takeout mango juice and island sweets.",
+   "about_ja": "平良・西里の繁華街にあるお土産店。島の特産品や雑貨、テイクアウトのマンゴージュースや島スイーツが人気。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-8481/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市平良字西里300-5",
+   "phone": "0980-79-7912",
+   "web": "https://home.tsuku2.jp/storeDetail.php?scd=0000213126",
+   "hours": "15:00-22:00, closed irregularly"
+  },
+  {
+   "id": "yard-miyakojima",
+   "name": "Yard Miyakojima (food and shopping complex)",
+   "name_ja": "Yardmiyakojima",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "550-7 Ageta, Kugai, Hirara, Miyakojima, Okinawa",
+   "about": "Complex of eight shops, restaurants and experiences by the sea.",
+   "about_ja": "海と空を感じながら、8店舗の食・買い物・体験が楽しめる複合施設。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-8818/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市平良久貝アゲタ550-7",
+   "web": "https://yardmiyakojima.com/",
+   "hours": "Complex open 7:00-23:00 (each shop sets its own hours); closed irregularly"
+  },
+  {
+   "id": "tettou-tetsubi-miyako-minami",
+   "name": "Yakiniku Horumon Tettou Tetsubi, Miyako Minami",
+   "name_ja": "焼肉ホルモン 徹頭徹尾 宮古南店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Aeon Town Miyako Minami Shopping Center, 631 Matsubara, Hirara, Miyakojima, Okinawa",
+   "about": "Grill-it-yourself barbecue serving Okinawan Motobu wagyu beef, bought direct from the ranch, nose to tail. Staff languages listed include English, Korean and Chinese.",
+   "about_ja": "沖縄県産黒毛和牛「もとぶ牛」を頭から尻尾まで味わえる焼肉店（公式認定店）。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-8980/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市平良字松原631 イオンタウン宮古南ショッピングセンター",
+   "phone": "0980-72-8788",
+   "web": "https://tettou-tetsubi.com/",
+   "hours": "11:00-22:00, open daily"
+  },
+  {
+   "id": "kuninaka-shoten-irabu",
+   "name": "Kuninaka Shoten (coffee and bakery cafe)",
+   "name_ja": "國仲商店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "531-1 Kuninaka, Irabu, Miyakojima, Okinawa",
+   "about": "Irabu Island cafe known for house-roasted coffee and handmade bread; terrace seats welcome pets; look for the colorful wall art.",
+   "about_ja": "自家焙煎コーヒーと手作りパンが人気の伊良部島のカフェ。テラス席はペット同伴OK。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-9177/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市伊良部字国仲531-1",
+   "phone": "0980-79-0181",
+   "web": "https://kuninaka-shoten.com/",
+   "hours": "8:00-19:00, open daily"
+  },
+  {
+   "id": "chiikii-canopy-miyakojima",
+   "name": "CHIIKII (wood-fire grill, Canopy by Hilton)",
+   "name_ja": "CHIIKII（ちぃーきぃー）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "550-7 Kugai, Hirara, Miyakojima, Okinawa (Canopy by Hilton Okinawa Miyako Island Resort)",
+   "about": "Dinner-only grill cooking Miyako beef, Agu pork, Okinawan herb chicken and local fish over wood and charcoal. 54 seats, non-smoking.",
+   "about_ja": "薪と炭の直火で宮古牛、アグー豚、県産ハーブチキン、地元の鮮魚を焼き上げるディナー限定のグリルレストラン。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-9384/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市平良久貝550-7",
+   "phone": "0980-75-3330",
+   "web": "https://canopy-miyakojima.hiltonjapan.co.jp/restaurants/chiikii",
+   "hours": "Dinner 17:30-22:00 (food last order 21:00, drinks 21:30), open daily"
+  },
+  {
+   "id": "azure-hilton-miyakojima",
+   "name": "Azure (all-day dining, Hilton Okinawa Miyako Island)",
+   "name_ja": "アジュール",
+   "category": "food",
+   "region": "okinawa",
+   "address": "550-7 Kugai, Hirara, Miyakojima, Okinawa (Hilton Okinawa Miyako Island Resort)",
+   "about": "All-day restaurant with Miyakojima ingredients and international dishes; buffets have live cooking stations.",
+   "about_ja": "宮古島の食材と国際色豊かな料理が揃うオールデイダイニング。ビュッフェではライブステーションも。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-9390/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市平良久貝550-7",
+   "phone": "0980-75-5500",
+   "web": "https://miyakojima.hiltonjapan.co.jp/restaurants/azure",
+   "hours": "Breakfast buffet 6:30-11:30; lunch 11:30-14:00 (LO 13:00); dinner buffet 17:30-21:00 (LO 20:00), a la carte 17:30-22:00 (LO 21:00); open daily"
+  },
+  {
+   "id": "yukishio-steak-miyakojima",
+   "name": "Miyako Beef Teppanyaki Yukishio Steak",
+   "name_ja": "宮古牛鉄板焼 雪塩ステーキ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "654-12 Kugai, Hirara, Miyakojima, Okinawa",
+   "about": "Teppanyaki restaurant that buys whole Miyako cattle and grills the day's best cuts with island vegetables and seafood, served with Yukishio salt.",
+   "about_ja": "宮古牛を一頭買いし、その日のおすすめ部位を目の前の鉄板で。島の野菜や海鮮も雪塩で味わえます。",
+   "sources": [
+    {
+     "label": "Miyakojima Tourism Association (miyako-guide.net)",
+     "url": "https://miyako-guide.net/spots/spots-9456/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市平良久貝654番地12",
+   "phone": "0980-79-7978",
+   "web": "http://minamino-shima.com/yukishio-steak/",
+   "hours": "11:00-14:00, 17:00-22:00, open daily"
+  },
+  {
+   "id": "tamagusuku-shokudo",
+   "name": "Tamagusuku Shokudo",
+   "name_ja": "玉城食堂",
+   "category": "food",
+   "region": "okinawa",
+   "address": "93-3 Tamagusuku, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Diner in a renovated former community hall, run by nine local artists and makers. Taiwanese lunch by day, 'travel food' dinners by night; local crafts on show.",
+   "about_ja": "旧公民館を改装した食堂。昼は台湾料理、夜は「旅ごはん」。南城市のクラフトにも出会えます。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/50/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城玉城93-3",
+   "web": "https://www.instagram.com/tamagusukushokudo/",
+   "hours": "11:00〜15:30（L.O.15:00）／17:30〜22:00; Closed: 昼 定休日なし／夜 日曜日",
+   "lat": 26.136932,
+   "lon": 127.780332
+  },
+  {
+   "id": "hibiscus-french-chinen",
+   "name": "HIBISCUS French Restaurant",
+   "name_ja": "フランス料理 HIBISCUS（イビスキュス）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "187-3 Shikiya, Chinen, Nanjo City, Okinawa",
+   "about": "Glass-walled French restaurant with ocean and forest views. Courses built on fish from local ports and seasonal organic vegetables.",
+   "about_ja": "海と緑を一望するガラス張りのフレンチ。地元漁港の魚と季節の有機野菜のコース料理。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/51/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念志喜屋187-3",
+   "phone": "098-949-7002",
+   "web": "https://www.resto-hibiscus.com/",
+   "hours": "11:30〜14:30（L.O.） ／ 18:00〜20:00 （L.O); Closed: 水曜（水曜が祝日の場合は営業、翌日休み）",
+   "lat": 26.148852,
+   "lon": 127.799748
+  },
+  {
+   "id": "imaiyu-ou-seafood-shokudo",
+   "name": "Imaiyu no Mise Ou Island Seafood Diner",
+   "name_ja": "いまいゆの店 奥武島海産物食堂",
+   "category": "food",
+   "region": "okinawa",
+   "address": "41 Ou, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Locals' diner right by the Ou Island fishing port. Fresh catch as butter-grilled whole fish, simmered fish and big seafood bowls; 50 tatami seats for groups.",
+   "about_ja": "奥武島の漁港前にある地元の食堂。魚まるごとのバター焼きや海鮮丼が名物。座敷50席。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/52/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城奥武41",
+   "phone": "098-948-7920",
+   "hours": "平日 11:30～15:00 (L.O. 14:00) ／ 17:00～22:00 (L.O. 21:00) ／ 土曜日 11:30～22:00 ／ 日曜日 11:30～22:00; Closed: 月曜日（祝祭日の場合は営業、翌火曜日休）",
+   "lat": 26.131568,
+   "lon": 127.77206
+  },
+  {
+   "id": "iiyanbee-zenzai",
+   "name": "Zenzai and Shaved Ice Iiyanbee",
+   "name_ja": "ぜんざい・かき氷 いいやんべぇ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "378 Tedokon, Sashiki, Nanjo City, Okinawa",
+   "about": "Converted garage stand on Route 331 serving Okinawan zenzai: slow-cooked kintoki beans under fluffy shaved ice, plus many shaved-ice flavors.",
+   "about_ja": "国道331号沿いのガレージを改装した店。じっくり煮た金時豆のうちなーぜんざいとかき氷。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/53/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市佐敷字手登根378",
+   "phone": "090-1943-7248",
+   "web": "https://www.instagram.com/iiyanbee/",
+   "hours": "午後から16:00（土日は17:00）くらいまで; Closed: 不定休",
+   "lat": 26.170241,
+   "lon": 127.795266
+  },
+  {
+   "id": "kedama-cat-cafe",
+   "name": "Kedama Cat Cafe",
+   "name_ja": "猫も遊べる喫茶店 毛玉",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Avenue Tamagusuku 1F, 835-2 Maekawa, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Coffee shop with resident cats; your own cat is welcome if you check first. House-made fruit vinegars, fresh-ground coffee, weekday lunch sets; cat hotel and sitting too.",
+   "about_ja": "猫たちと過ごせる喫茶店。愛猫同伴も可（要確認）。自家製フルーツ酢と挽きたてコーヒー。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/54/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字前川835-2 アベニューたまぐすく1F",
+   "phone": "098-948-1136",
+   "web": "https://nekonoiruseikatu.ti-da.net/",
+   "hours": "12:00～20:00 (L.O. 19:00); Closed: 木曜日（ホームページをご確認ください）",
+   "lat": 26.14438,
+   "lon": 127.754513
+  },
+  {
+   "id": "cafe-yashinamiki",
+   "name": "Cafe Yashinamiki",
+   "name_ja": "Cafe 椰子並木",
+   "category": "food",
+   "region": "okinawa",
+   "address": "477-2 Sashiki, Sashiki, Nanjo City, Okinawa",
+   "about": "Old house on the palm-lined stretch of Route 331, renovated by its architect owner, with calming water features. Full courses available all day.",
+   "about_ja": "国道331号ヤシ並木沿いの古民家カフェ。水音が心地よい空間で、終日コース料理も。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/56/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市佐敷字佐敷477-2",
+   "phone": "098-947-2695",
+   "web": "https://www.facebook.com/yashinamiki/",
+   "hours": "11:30～20:00; Closed: 毎週日曜日",
+   "lat": 26.167412,
+   "lon": 127.789502
+  },
+  {
+   "id": "sabo-ichiyo",
+   "name": "Sabo Ichiyo Tea House",
+   "name_ja": "茶房一葉",
+   "category": "food",
+   "region": "okinawa",
+   "address": "502-2 Minei, Ozato, Nanjo City, Okinawa",
+   "about": "Tea house among sugarcane fields specializing in Japanese, Chinese, Taiwanese and black teas, brewed at your table by a certified tea instructor, with homemade snacks.",
+   "about_ja": "サトウキビ畑に囲まれた茶房。日本茶・中国茶・紅茶を資格を持つ店主が目の前で淹れてくれます。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/57/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里字嶺井502-2",
+   "phone": "098-955-2618",
+   "web": "http://ichiyo.ti-da.net/",
+   "hours": "13:00～19:00; Closed: 日曜日・月曜日・火曜日（※不定休有り）",
+   "lat": 26.194866,
+   "lon": 127.747856
+  },
+  {
+   "id": "em-tamaki-bokujo-inamine",
+   "name": "EM Tamaki Bokujo Milk, Inamine Crossing",
+   "name_ja": "EM玉城牧場牛乳 稲嶺十字路店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2033 Inamine, Ozato, Nanjo City, Okinawa",
+   "about": "Farm ice cream made with the dairy's own milk and no eggs, so it suits egg allergies. 16 flavors plus soft serve.",
+   "about_ja": "自社牧場の牛乳で作る卵不使用の濃厚アイス。16種類とソフトクリーム。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/58/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里字稲嶺2033",
+   "phone": "098-944-8029",
+   "web": "https://www.em-tamakibokujo.jp/",
+   "hours": "10:00～18:30; Closed: 元旦",
+   "lat": 26.168233,
+   "lon": 127.738727
+  },
+  {
+   "id": "shokudo-kalika",
+   "name": "Shokudo Kalika",
+   "name_ja": "食堂かりか",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1360 Hyakuna, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Open-air Nepali curry restaurant right on Hyakuna Beach. Nepali chef makes additive-free curries and sauces from scratch; samosas and chapati too.",
+   "about_ja": "百名ビーチにあるオープンエアのネパールカレー店。ネパール人シェフの無添加手作りカレー。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/59/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字百名1360",
+   "phone": "098-988-8178",
+   "web": "https://shokudokalika.com/",
+   "hours": "10:00～21:00（L.O. 20:00） ※季節により変動あり; Closed: 水曜日 ※夏期は水曜日も営業",
+   "lat": 26.133817,
+   "lon": 127.786396
+  },
+  {
+   "id": "oshiro-tempura",
+   "name": "Oshiro Tempura",
+   "name_ja": "大城てんぷら店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "193 Ou, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Ou Island tempura stand frying to order. Eleven kinds including fish and squid, ordered by marking a paper slip.",
+   "about_ja": "いつでも揚げたての奥武島の天ぷら屋。魚やイカなど11種類、注文用紙に記入して注文。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/61/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城奥武193",
+   "phone": "098-963-9618",
+   "hours": "11:00～17:45; Closed: 月曜",
+   "lat": 26.12857,
+   "lon": 127.769015
+  },
+  {
+   "id": "kikaho-cafe",
+   "name": "Yukui Dukuru Cafe Kikaho",
+   "name_ja": "ゆくいどぅくるカフェ黄果報",
+   "category": "food",
+   "region": "okinawa",
+   "address": "738-1 Horikawa, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Health-minded cafe using organic Okinawan island greens like handama and sakuna; calories listed on every dish. Homemade bread and sweets. Non-smoking.",
+   "about_ja": "地産地消の有機島野菜を使う健康志向のカフェ。全メニューにカロリー表示。手作りパンも。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/62/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城堀川738-1",
+   "phone": "098-948-2559",
+   "hours": "11:30〜16:00; Closed: 月、第2・第4火曜",
+   "lat": 26.1312,
+   "lon": 127.727578
+  },
+  {
+   "id": "uchinaa-ya-soba",
+   "name": "Okinawa Soba Uchinaa-ya",
+   "name_ja": "沖縄そばの店 うちなあ家",
+   "category": "food",
+   "region": "okinawa",
+   "address": "414 Kakinohana, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Okinawa soba shop near Ryukyu Golf Club. Choose thin, thick or mugwort noodles; slow-simmered soki pork ribs and 'Tojin soba'.",
+   "about_ja": "琉球ゴルフ倶楽部近くの沖縄そば店。細麺・太麺・ヨモギ麺から選べ、ソーキはじっくり煮込み。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/153/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城垣花414",
+   "phone": "098-852-6767",
+   "hours": "AM11:00〜PM16:00(15:30LO); Closed: 月（県外出店のため不定期で休みあり）",
+   "lat": 26.154632,
+   "lon": 127.782341
+  },
+  {
+   "id": "izakaya-gurukun",
+   "name": "Izakaya Gurukun",
+   "name_ja": "居酒屋ぐるくん",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1739-24 Tsukishiro, Nanjo City, Okinawa",
+   "about": "Local izakaya on the way to the Nirai-Kanai Bridge serving Okinawan home cooking: somen champuru and fresh fish fried, simmered or butter-grilled. Tatami room for groups.",
+   "about_ja": "ニライ橋・カナイ橋へ向かう途中の居酒屋。ソーメンちゃんぷるーや鮮魚料理など沖縄の家庭料理。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/154/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市つきしろ1739-24",
+   "phone": "098-948-3930",
+   "web": "https://gurukunnanjo.wixsite.com/mysite",
+   "hours": "17:00〜24:00; Closed: 水曜・第1日曜",
+   "lat": 26.162316,
+   "lon": 127.791136
+  },
+  {
+   "id": "cafe-bar-busstop",
+   "name": "Cafe&Bar BUSSTOP",
+   "name_ja": "Cafe&Bar BUSSTOP",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1600-24 Tsukishiro, Nanjo City, Okinawa",
+   "about": "Cars-and-America themed cafe-bar on the Tsukishiro cafe street. A dozen-plus hot dogs named for US cities and slow-cooked beef tendon curry; takeout; bar at night.",
+   "about_ja": "車とアメリカがテーマのカフェ＆バー。米国各都市にちなんだホットドッグと牛スジカレー。夜はバー。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/155/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市つきしろ1600-24",
+   "phone": "098-953-3979",
+   "web": "https://www.busstop86.com",
+   "hours": "【Lunch】11:00～17:00／【Bar】17:00～23:00（LO22:00）; Closed: 木曜日",
+   "lat": 26.162083,
+   "lon": 127.789137
+  },
+  {
+   "id": "fukumame-vegetarian",
+   "name": "Vegetarian Shokudo Fukumame",
+   "name_ja": "ベジタリアン食堂 福豆（ふくまめ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "37-2 Yakabu, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Vegan daily plates served in tree-house-style huts in a flower garden. Mostly organic ingredients, with spice skills from the owner's travels.",
+   "about_ja": "花と緑のガーデンでいただくヴィーガン料理。有機食材中心の日替わりプレート。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/158/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城屋嘉部37-2",
+   "phone": "070-5810-7325",
+   "hours": "11:00-16:00( L.O. 15:00); Closed: 日・月・火曜",
+   "lat": 26.146784,
+   "lon": 127.763978
+  },
+  {
+   "id": "cafe-mocco-occo",
+   "name": "cafe mocco・occo",
+   "name_ja": "cafe mocco・occo （カフェ モッコ オッコ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2F, 641-3 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "Home-cooking cafe on the second floor of a house, with an ocean-view terrace and tatami seating for families. Weekly lunch with a choice of two mains and free drinks.",
+   "about_ja": "一軒家の2階の家庭料理カフェ。海が見えるテラス席と座敷。週替わりランチ、フリードリンク付き。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/159/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念久手堅641-3 2F",
+   "phone": "098-894-8101",
+   "web": "https://mocco-occo-cafe.amebaownd.com/",
+   "hours": "11:30～15：00 （L.O. 14:00）; Closed: 月曜・火曜",
+   "lat": 26.170649,
+   "lon": 127.827036
+  },
+  {
+   "id": "botchi-andante-andante",
+   "name": "BOTCHI andante andante",
+   "name_ja": "BOTCHI andante andante （ボッチ アンダンテ アンダンテ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "124 Toyama, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Bake shop across from Tamagusuku Junior High: scones, financiers and cinnamon rolls made in house, served on local potters' dishes with an original coffee blend.",
+   "about_ja": "玉城中学校向かいのおやつの店。スコーンや焼き菓子を手作り、オリジナルブレンドコーヒーも。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/162/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字當山124",
+   "phone": "050-7125-7470",
+   "web": "https://botchi-andante-andante.com/",
+   "hours": "12:00〜17:00 （水～金曜）; Closed: 月・火・土・日曜・祝日",
+   "lat": 26.14441,
+   "lon": 127.763703
+  },
+  {
+   "id": "bbq-oceans",
+   "name": "BBQ Oceans",
+   "name_ja": "BBQ Oceans （バーベキュー オーシャンズ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "536 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "Silver food truck near Chinen Cape Park known for griddled BBQ hot sandwiches (beef, pork, tacos, even venison). Also delivers BBQ gear and food anywhere on Okinawa Island.",
+   "about_ja": "知念岬公園近くのキッチンカー。BBQホットサンドが人気。沖縄本島内へBBQ器材・食材も配達。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/163/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念久手堅536",
+   "phone": "080-1724-0110",
+   "web": "https://www.bbqoceans.com/",
+   "lat": 26.173001,
+   "lon": 127.817903
+  },
+  {
+   "id": "taira-sengyoten-uomeshiya",
+   "name": "Taira Fish Shop Uomeshiya",
+   "name_ja": "たいら鮮魚店 魚めし屋",
+   "category": "food",
+   "region": "okinawa",
+   "address": "196 Ou, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Ou Island fish shop famous for colorful 'seafood inari', plus seafood bowls, squid-ink soup and seafood curry. Second-floor terrace with sea views.",
+   "about_ja": "奥武島の鮮魚店。SNSで人気の「海鮮いなり」や海鮮丼、イカ墨汁。2階テラスから海を一望。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/169/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城奥武196",
+   "phone": "070-5693-1255",
+   "hours": "10:00～17:00; Closed: 月曜・不定休",
+   "lat": 26.128186,
+   "lon": 127.769164
+  },
+  {
+   "id": "teruchan-tempura",
+   "name": "Teruchan Fish and Tempura",
+   "name_ja": "てるちゃん鮮魚・天ぷら店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "41 Ou, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Ou Island tempura fried to order: fish, squid, vegetables, mozuku, and sea-grape tempura found only here. Fish counter with sashimi too.",
+   "about_ja": "注文後に揚げる奥武島の天ぷら。ここだけの海ぶどう天ぷらも。鮮魚店ではさしみも販売。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/171/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城奥武41",
+   "phone": "080-6480-1395",
+   "hours": "天ぷら店 11:00〜18:00（冬季は17:00まで） / 鮮魚店 9:30〜18:00（冬季は17:00まで）; Closed: 月曜",
+   "lat": 26.131559,
+   "lon": 127.771579
+  },
+  {
+   "id": "repos-kitchen",
+   "name": "Chiisana Kitchen Repos",
+   "name_ja": "小さなキッチン Repos（ルポ）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "157 Nakayama, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Small kitchen wrapping Okinawa's traditional popo crepe around tacos or yangnyeom chicken, plus fruit popo sweets and daily lunch. Approach from Route 331.",
+   "about_ja": "沖縄の伝統菓子ポーポーでタコスなどを巻く新感覚グルメ。日替わりランチも。331号側から来店を。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/182/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城中山157",
+   "phone": "080-8392-5809",
+   "web": "https://www.instagram.com/repos1001/",
+   "hours": "10:00〜18:00（LO 17:00）; Closed: 火曜",
+   "lat": 26.139855,
+   "lon": 127.774943
+  },
+  {
+   "id": "tiragwa-lunch-cafe",
+   "name": "Lunch Cafe Tiragwa",
+   "name_ja": "ランチCafe てぃーらぐわぁ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-314 Shinkai, Sashiki, Nanjo City, Okinawa",
+   "about": "Small, well-loved local lunch spot in Sashiki Shinkai.",
+   "about_ja": "佐敷新開にある、地元に愛される隠れた名店のランチカフェ。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/189/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市佐敷字新開1-314",
+   "phone": "098-947-0429",
+   "hours": "11：30～16:00; Closed: 月曜・火曜",
+   "lat": 26.177402,
+   "lon": 127.757299
+  },
+  {
+   "id": "sozai-no-fugetsu",
+   "name": "Sozai no Fugetsu",
+   "name_ja": "そうざいの凮月",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2030 Inamine, Ozato, Nanjo City, Okinawa",
+   "about": "Bento shop at Inamine Crossing for 30+ years: 28 kinds of hearty bento from 250 yen, 100-yen soba, onigiri, tempura and soki soup. Go early; items sell out.",
+   "about_ja": "稲嶺十字路で30年以上のお弁当店。250円からの弁当28種、ソーキ汁も人気。売り切れ注意。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/193/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里字稲嶺2030",
+   "phone": "098-946-8135",
+   "hours": "7：00〜14：00; Closed: 土曜日・日曜日",
+   "lat": 26.168694,
+   "lon": 127.737913
+  },
+  {
+   "id": "pappap-korean",
+   "name": "Korean Restaurant Pappap",
+   "name_ja": "韓国料理屋パップパップ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1056-1 Yamazato, Chinen, Nanjo City, Okinawa",
+   "about": "Korean home cooking made by Korean cooks. Pets welcome on the terrace in good weather.",
+   "about_ja": "韓国の方が心を込めて作る本場の家庭料理。天気の良い日はテラス席でペット同伴可。",
+   "sources": [
+    {
+     "label": "Nanjo City Tourism (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/eat/198/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字山里1056-1",
+   "phone": "098-914-0229",
+   "web": "https://www.ryu-t.com/",
+   "hours": "12:00-19:00 公式サイト; Closed: 火曜（その他、不定で月に一度メンテナンス休日あり）",
+   "lat": 26.160146,
+   "lon": 127.799724
+  },
+  {
+   "id": "ou-island-glass-boat",
+   "name": "Ou Island Undersea Glass-bottom Boat",
+   "name_ja": "奥武島海底観光グラスボート",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "19-2 Ou, Tamagusuku, Nanjo City, Okinawa",
+   "about": "30-minute glass-bottom boat over Ou Island's coral reef with tropical fish and a joking local skipper. No booking needed; departs once two or more people gather.",
+   "about_ja": "奥武島のサンゴ礁と熱帯魚をガラス越しに眺める約30分のグラスボート。船頭さんの楽しい解説付き。予約不要で、2人以上集まれば出航します。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/25/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城奥武19-2",
+   "phone": "098-948-7255",
+   "hours": "9:00-18:00 (Oct-Mar 9:00-17:00); open daily",
+   "fax": "098-948-7255",
+   "lat": 26.131617,
+   "lon": 127.774649
+  },
+  {
+   "id": "mibaru-undersea-center",
+   "name": "Mibaru Undersea Sightseeing Center (glass-bottom boat)",
+   "name_ja": "新原海底観光センター",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1338-1 Hyakuna, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Glass-bottom boat from Mibaru Beach over coral and schools of tropical fish; easy for small children, non-divers and visitors with limited mobility. About 40 min by car from Naha; 5 min walk from Hyakuna Garan.",
+   "about_ja": "新原ビーチから出るグラスボート。サンゴ礁と熱帯魚の群れを船底のガラス越しに楽しめ、小さな子どもや体の不自由な方も気軽に参加できます。那覇から車で約40分、百名伽藍から徒歩5分。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/28/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城百名１３３８−１",
+   "phone": "098-963-0551 (via Swordfish, agent)",
+   "web": "https://www.mibarubeach.com/",
+   "hours": "Reception 9:00-17:00",
+   "lat": 26.133239,
+   "lon": 127.785786
+  },
+  {
+   "id": "umikaze-horse-farm",
+   "name": "Umikaze Horse Farm (Yonaguni horse riding)",
+   "name_ja": "うみかぜホースファーム",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1688 Shinzato, Sashiki, Nanjo City, Okinawa (inside Yuinchi Hotel Nanjo)",
+   "about": "Riding with Yonaguni horses, a small, gentle native Okinawan breed; fine for first-timers. Sea programs include swimming with the horses (summer only) and beach rides (cooler months), plus trail rides year round.",
+   "about_ja": "沖縄在来の小柄でおとなしい与那国馬との乗馬体験。初心者も安心。夏の「海馬遊び」、涼しい時期の「ビーチライド」、自然散策コースなど一年中楽しめます。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/3/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市佐敷字新里1688　ユインチホテル南城内",
+   "email": "umikazehf@yuinchi.jp",
+   "web": "https://umikaze-horsefarm.jimdofree.com/",
+   "hours": "10:00-16:30, reservation required; irregular closing days",
+   "fax": "098-947-0116",
+   "lat": 26.165069,
+   "lon": 127.767193
+  },
+  {
+   "id": "yoga-sabira",
+   "name": "Yoga Sabira (sunrise yoga and SUP yoga)",
+   "name_ja": "ヨガさびら",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Various locations in Nanjo City (no fixed address)",
+   "about": "Beginner-friendly sunrise yoga facing Okinawa's sacred sites (breathing, basic poses, sun salutations) and SUP yoga on the sea. Instructor: Rui Tamaki. Book by phone or email.",
+   "about_ja": "琉球の聖地を望む日の出の朝ヨガ（呼吸法・基本ポーズ・太陽礼拝）と、海の上のサップヨガ。初心者にもわかりやすい内容です。講師は玉城類さん。電話かメールで申し込み。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/1/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市内",
+   "phone": "080-5605-1461",
+   "email": "yogasabira@gmail.com",
+   "web": "https://tsuku2.jp/yogadesign-okinawa",
+   "hours": "Reception 9:00-18:00; no set closing days"
+  },
+  {
+   "id": "chura-ichigo-nanjo",
+   "name": "Chura Ichigo Nanjo House (strawberry picking)",
+   "name_ja": "美らイチゴ 南城ハウス（イチゴ狩り体験）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "555 Kakinohana Yaginbaru, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Okinawa's largest pick-your-own strawberry farm: a 750-tsubo greenhouse with several varieties to compare, Dec-May. Farm cafe serves seasonal parfaits, smoothies and shaved ice year round. About 30 min by car from Naha Airport.",
+   "about_ja": "沖縄県内最大規模のイチゴ狩り観光農園。750坪のハウスで複数品種を食べ比べ（12月〜5月）。農園カフェでは季節のパフェやスムージー、かき氷を通年提供。那覇空港から車で約30分。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/22/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城垣花屋宜原555",
+   "email": "info@chura-ichigo.jp",
+   "web": "http://www.chura-ichigo.jp/",
+   "hours": "From 10:00 until ripe berries run out; irregular closing days (see official site calendar). Strawberry season Dec-May.",
+   "lat": 26.157432,
+   "lon": 127.789168
+  },
+  {
+   "id": "midori-farm-nanjo",
+   "name": "Midori Farm (herb garden)",
+   "name_ja": "みどり農園",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1408 Furugen, Ozato, Nanjo City, Okinawa",
+   "about": "About 2,000-tsubo herb and flower garden with herb picking, soap making and drum-oven pizza making (groups of 10+, adults from 2,000 yen, book a week ahead). Roselle picking and jam making Oct-Dec.",
+   "about_ja": "約2,000坪のハーブ園で、ハーブ摘みや石けん作り、ドラム缶釜のピザ作りが体験できます（ピザは10名以上・大人2,000円〜・1週間前までに予約）。10〜12月はローゼル摘みとジャム作りも。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/23/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市大里古堅1408",
+   "phone": "090-5933-4213",
+   "hours": "10:00-20:00; irregular closing days",
+   "fax": "090-5933-4213",
+   "lat": 26.189357,
+   "lon": 127.747498
+  },
+  {
+   "id": "makkuru-farm",
+   "name": "Makkuru Farm (farm experiences)",
+   "name_ja": "まっくーるーファーム",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1072 Funakoshi, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Small farm near Funakoshi Ugawa offering seedling planting and field work experiences with vegetables, fruit and herbs. Apply by LINE or email with name, age, phone, whether you live in the city, and 1-3 preferred dates.",
+   "about_ja": "船越大川近くの畑で、野菜・果物・ハーブの苗植えや畑作業を体験。公式LINEかメールで、名前・年齢・電話番号・市内外・希望日（1〜3つ）を添えて申し込みます。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/45/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城船越1072",
+   "phone": "080-3991-1652 (Higa)",
+   "email": "eventplanninglee@gmail.com",
+   "web": "http://nav.cx/17lSZnM",
+   "hours": "Irregular closing days; apply via LINE or email",
+   "lat": 26.151294,
+   "lon": 127.752893
+  },
+  {
+   "id": "neos-outdoor-park-nanjo",
+   "name": "NEOS Outdoor Park Nanjo (camping, kayak, SUP, e-bike)",
+   "name_ja": "NEOSアウトドアパーク南城",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "117-3 Shikiya, Chinen, Nanjo City, Okinawa (Shikiya beach facility)",
+   "about": "Seaside outdoor base for camping, kayak and SUP tours and e-bike rides, with gear rental so you can come empty-handed; staff help first-timers set up.",
+   "about_ja": "キャンプのほか、カヤック・SUP体験やE-BIKE体験ができる海辺のアウトドア施設。レンタル用品が豊富で手ぶらでもOK。初めての方には設営もサポートします。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/26/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字志喜屋117-3 志喜屋海浜施設",
+   "phone": "098-987-6311",
+   "web": "https://neos-outdoor-park.com/",
+   "hours": "Check-in 14:00-19:00, check-out 12:00; closed Wednesdays (next weekday if a holiday)",
+   "lat": 26.148071,
+   "lon": 127.803946
+  },
+  {
+   "id": "gaizan-gama",
+   "name": "Gaizan Kiln (pottery studio and classes)",
+   "name_ja": "涯山窯",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "268-1 Gushiken, Chinen, Nanjo City, Okinawa",
+   "about": "Potter Koichi Tamaki's studio and gallery near Chinen Castle ruins, built from old utility poles; tableware and shisa for sale, plus pottery classes. About 60 min by car from Naha Airport. Parking for 6.",
+   "about_ja": "知念城跡近くにある陶芸家・玉木弘一さんの工房兼ギャラリー。古い電柱を柱に使った建物で器やシーサーを展示販売し、陶芸体験教室も開いています。那覇空港から車で約60分。駐車場6台。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/10/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字具志堅268-1",
+   "phone": "098-948-7644",
+   "web": "http://www.asahi-net.or.jp/~yu7y-nsoo/gaisan/gaisan.htm",
+   "hours": "10:30-18:30; closed Wednesdays",
+   "lat": 26.160556,
+   "lon": 127.80685
+  },
+  {
+   "id": "nanto-shuzo",
+   "name": "Nanto Brewery (habu sake and Okinawa Sango Beer)",
+   "name_ja": "南都酒造所",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1336 Maekawa, Tamagusuku, Nanjo City, Okinawa (inside Okinawa World)",
+   "about": "Brewery inside Okinawa World making habu snake liqueur on an awamori base, Okinawa Sango Beer craft beer brewed with Gyokusendo Cave groundwater, and Ryukyu highballs and lemon sours. See the habu extract tank.",
+   "about_ja": "おきなわワールド内の酒造所。泡盛ベースの特製ハブ酒、玉泉洞の地下水で造るクラフトビール「OKINAWA SANGO BEER」、琉球ハブボールなどを製造。ハブエキス抽出タンクは必見です。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/14/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "南城市玉城前川1336",
+   "phone": "098-948-1111",
+   "hours": "9:00-17:00 (last entry); open daily",
+   "lat": 26.139281,
+   "lon": 127.748127
+  },
+  {
+   "id": "okinawa-neco-tourism",
+   "name": "Okinawa NECO Tourism (sea kayak, SUP yoga, tofu making)",
+   "name_ja": "沖縄NECO（エヌエコ）ツーリズム",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "405-1 Kudeken, Nanjo City, Okinawa",
+   "about": "Nature experiences in Nanjo: sea kayaking and SUP yoga, island tofu made with seawater, and aroma care in a treehouse. Book by phone or online. About 50 min by car from Naha Airport.",
+   "about_ja": "シーカヤックやSUPヨガ、海水を使った島豆腐づくりなど南城の自然を満喫する体験を提供。最後はツリーハウスでアロマケア。予約は電話かネットで。那覇空港から車で約50分。",
+   "sources": [
+    {
+     "label": "Nanjo City tourism portal (Rashii ne Nanjo)",
+     "url": "https://www.kankou-nanjo.okinawa/enjoy/17/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市久手堅405-1",
+   "phone": "050-3636-2270",
+   "web": "http://nachura.org/",
+   "hours": "10:00-17:00; irregular closing days",
+   "fax": "050-5865-6788",
+   "lat": 26.167608,
+   "lon": 127.824272
   }
  ]
 }
