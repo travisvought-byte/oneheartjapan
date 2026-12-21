@@ -557,6 +557,236 @@
     }
    ],
    "checked": "2026-12-21"
+  },
+  {
+   "id": "us-simply",
+   "name": "Simply Isshinryu Karate and Fitness",
+   "name_ja": "Simply Isshinryu Karate and Fitness",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "47705 West Road, Suite B-104, Wixom, MI 48393",
+   "about": "Isshin-ryū school listed among OIKKA member schools.",
+   "about_ja": "一心流空手道場。指導者：Sensei Kim Sveska",
+   "sources": [
+    {
+     "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
+     "url": "https://oikka.com/schools/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Sensei Kim Sveska"
+  },
+  {
+   "id": "us-holloway",
+   "name": "Holloway's Isshinryu Karate School",
+   "name_ja": "Holloway's Isshinryu Karate School",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "3833 Elizabeth Lake Road, Waterford, MI 48329",
+   "about": "Isshin-ryū school listed by the World United Isshin-Ryu Karate Association.",
+   "about_ja": "一心流空手道場。指導者：Dan Holloway",
+   "sources": [
+    {
+     "label": "World United Isshin-Ryu Karate Association: dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Dan Holloway",
+   "phone": "248-505-4698",
+   "web": "https://hollowaysisshinryu.com"
+  },
+  {
+   "id": "us-hershey",
+   "name": "Hershey Isshinryu Karate Club",
+   "name_ja": "Hershey Isshinryu Karate Club",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1132 East Chocolate Avenue, Hershey, PA 17033",
+   "about": "Isshin-ryū club listed among OIKKA member schools.",
+   "about_ja": "一心流空手道場。指導者：Master Bob Hanula",
+   "sources": [
+    {
+     "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
+     "url": "https://oikka.com/schools/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Master Bob Hanula",
+   "phone": "717-469-0881"
+  },
+  {
+   "id": "us-lebanon",
+   "name": "Lebanon Isshinryu Karate School",
+   "name_ja": "Lebanon Isshinryu Karate School",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "970 Isabel Drive, Lebanon, PA 17042",
+   "about": "Isshin-ryū school listed among OIKKA member schools.",
+   "about_ja": "一心流空手道場。指導者：Hanshi John Devine",
+   "sources": [
+    {
+     "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
+     "url": "https://oikka.com/schools/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Hanshi John Devine",
+   "phone": "717-272-9890"
+  },
+  {
+   "id": "us-lehigh",
+   "name": "Lehigh Valley Isshin Ryu Karate",
+   "name_ja": "Lehigh Valley Isshin Ryu Karate",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "767 Front Street, Catasauqua, PA 18032",
+   "about": "Isshin-ryū school listed among OIKKA member schools (the list spells the town \"Catasaqua\").",
+   "about_ja": "一心流空手道場。指導者：Sensei Rebecca Pizzolatto",
+   "sources": [
+    {
+     "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
+     "url": "https://oikka.com/schools/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Sensei Rebecca Pizzolatto",
+   "phone": "610-443-5107"
+  },
+  {
+   "id": "us-usapro",
+   "name": "USA Professional Karate Studio",
+   "name_ja": "USA Professional Karate Studio",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "2345 Murray Avenue, Pittsburgh, PA 15217",
+   "about": "Isshin-ryū school listed among OIKKA member schools.",
+   "about_ja": "一心流空手道場。指導者：Sensei George Mowod",
+   "sources": [
+    {
+     "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
+     "url": "https://oikka.com/schools/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Sensei George Mowod",
+   "phone": "412-521-1676"
+  },
+  {
+   "id": "us-ika-pgh",
+   "name": "Isshinryu Karate Academy",
+   "name_ja": "Isshinryu Karate Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "600 Greentree Road #4, Pittsburgh, PA 15220",
+   "about": "Isshin-ryū academy for kids and adults; also listed on the IWKA dojo page as the Academy of Isshin-Ryu Karate.",
+   "about_ja": "一心流空手道場。",
+   "sources": [
+    {
+     "label": "Dojo-Desk DojoMap",
+     "url": "https://www.dojo-desk.com/dojomap/1937"
+    },
+    {
+     "label": "ISJA / IWKA dojo list",
+     "url": "http://www.isja.com/iwka-2012/IWKA_Web_Page/Dojo.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "412-928-8460",
+   "email": "info@ikapgh.com",
+   "web": "https://ikapgh.com"
+  },
+  {
+   "id": "us-emma",
+   "name": "East Montgomery Martial Arts",
+   "name_ja": "East Montgomery Martial Arts",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "415 Sargon Way, Unit F, Horsham, PA 19044",
+   "about": "Member dojo of American Isshinryu.",
+   "about_ja": "一心流空手道場。",
+   "sources": [
+    {
+     "label": "American Isshinryu: dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "215-654-1991"
+  },
+  {
+   "id": "us-toki",
+   "name": "Traditional Okinawan Karate Institute",
+   "name_ja": "Traditional Okinawan Karate Institute",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "527 East Gay Street, West Chester, PA 19380",
+   "about": "Member dojo of American Isshinryu.",
+   "about_ja": "一心流空手道場。",
+   "sources": [
+    {
+     "label": "American Isshinryu: dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://tokarate.com/"
+  },
+  {
+   "id": "us-wkua",
+   "name": "World Karate Union Academy",
+   "name_ja": "World Karate Union Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "831 Ann Street, Stroudsburg, PA 18360",
+   "about": "Member dojo of American Isshinryu.",
+   "about_ja": "一心流空手道場。",
+   "sources": [
+    {
+     "label": "American Isshinryu: dojo members",
+     "url": "https://www.americanisshinryu.com/about-5-2"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "us-ingargiola",
+   "name": "Bob Ingargiola's Isshin-Ryu Karate Academy",
+   "name_ja": "Bob Ingargiola's Isshin-Ryu Karate Academy",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1 Valley Park Drive, Hurricane, WV 25526",
+   "about": "Isshin-ryū academy listed among OIKKA member schools.",
+   "about_ja": "一心流空手道場。指導者：Sensei Bob Ingargiola",
+   "sources": [
+    {
+     "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
+     "url": "https://oikka.com/schools/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "instructor": "Sensei Bob Ingargiola",
+   "phone": "304-562-3045"
+  },
+  {
+   "id": "us-iikf",
+   "name": "International Isshin-Ryu Karate Federation (IIKF)",
+   "name_ja": "International Isshin-Ryu Karate Federation (IIKF)",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "1512 Spencerport Road, Rochester, NY 14606",
+   "about": "Worldwide Isshin-ryū federation open to any Isshin-ryū karate-ka and charter schools. Address given is its mailing address.",
+   "about_ja": "一心流空手道場。",
+   "sources": [
+    {
+     "label": "IIKF",
+     "url": "https://www.iikf.org"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "585-429-6340",
+   "email": "info@iikf.org",
+   "web": "https://www.iikf.org"
   }
  ]
 }
