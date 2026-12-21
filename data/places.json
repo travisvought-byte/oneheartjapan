@@ -8950,12 +8950,18 @@
     {
      "label": "Pen Online",
      "url": "https://pen-online.com/food/gordies-hamburger/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県北谷町砂辺１００番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E7%A0%82%E8%BE%BA100-530"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡北谷町砂辺100-530",
    "phone": "098-926-0234",
-   "hours": "11:00-21:00"
+   "hours": "11:00-21:00",
+   "lat": 26.333931,
+   "lon": 127.747467
   },
   {
    "id": "ocean-expo-park",
@@ -8970,13 +8976,19 @@
     {
      "label": "Okinawa Convention & Visitors Bureau (MICE) listing",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-259/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県本部町石川４２４番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%9B%BD%E9%A0%AD%E9%83%A1%E6%9C%AC%E9%83%A8%E7%94%BA%E7%9F%B3%E5%B7%9D424"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡本部町石川424",
    "phone": "0980-48-2741",
    "web": "https://oki-park.jp/kaiyohaku/",
-   "hours": "Oct-Feb 8:00-18:00; Mar-Sep 8:00-19:30"
+   "hours": "Oct-Feb 8:00-18:00; Mar-Sep 8:00-19:30",
+   "lat": 26.693777,
+   "lon": 127.878372
   },
   {
    "id": "okinawa-comprehensive-athletic-park",
@@ -8991,12 +9003,18 @@
     {
      "label": "Koza Web (Okinawa City tourism)",
      "url": "https://en.kozaweb.jp/plays/show/352"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県沖縄市比屋根五丁目３番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E6%AF%94%E5%B1%8B%E6%A0%B95-3-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-2173 沖縄県沖縄市比屋根5-3-1",
    "phone": "098-932-5114",
-   "fax": "098-932-7297"
+   "fax": "098-932-7297",
+   "lat": 26.309458,
+   "lon": 127.820869
   },
   {
    "id": "nago-pineapple-park",
@@ -9011,13 +9029,19 @@
     {
      "label": "Okinawa Convention & Visitors Bureau (MICE) listing",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-256/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県名護市為又１１９５番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E7%82%BA%E5%8F%881195"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県名護市為又1195",
    "phone": "0980-53-3659",
    "web": "http://www.nagopain.com",
-   "hours": "9:00-18:00 (last cart admission 17:30)"
+   "hours": "9:00-18:00 (last cart admission 17:30)",
+   "lat": 26.6168,
+   "lon": 127.969719
   },
   {
    "id": "okinawa-fruits-land",
@@ -9032,13 +9056,19 @@
     {
      "label": "Okinawa Convention & Visitors Bureau (MICE) listing, updated 2020-04-24",
      "url": "https://mice.okinawastory.jp/en/en-contents/contents-all/c-257/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県名護市為又１２２０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E7%82%BA%E5%8F%881220-71"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県名護市為又1220-71",
    "phone": "0980-52-1568",
    "web": "http://okinawa-fruitsland.com",
-   "hours": "9:00-18:00"
+   "hours": "9:00-18:00",
+   "lat": 26.6168,
+   "lon": 127.969719
   },
   {
    "id": "bios-no-oka",
@@ -9057,6 +9087,10 @@
     {
      "label": "Official site",
      "url": "https://www.bios-hill.co.jp/en/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県うるま市石川嘉手苅９６１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E7%9F%B3%E5%B7%9D%E5%98%89%E6%89%8B%E8%8B%85961-30"
     }
    ],
    "checked": "2026-12-21",
@@ -9064,7 +9098,9 @@
    "phone": "098-965-3400",
    "web": "https://www.bios-hill.co.jp/",
    "hours": "Open year-round",
-   "fax": "098-965-1935"
+   "fax": "098-965-1935",
+   "lat": 26.421432,
+   "lon": 127.795746
   },
   {
    "id": "adventist-medical-center",
@@ -9083,12 +9119,18 @@
     {
      "label": "Adventist Medical Center English site",
      "url": "https://www.amc.gr.jp/english"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県西原町幸地８６８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E8%A5%BF%E5%8E%9F%E7%94%BA%E5%B9%B8%E5%9C%B0868"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒903-0201 沖縄県中頭郡西原町幸地868",
    "phone": "098-946-2833",
-   "web": "https://www.amc.gr.jp/english/"
+   "web": "https://www.amc.gr.jp/english/",
+   "lat": 26.22942,
+   "lon": 127.7416
   },
   {
    "id": "okinawa-chubu-hospital",
@@ -9103,12 +9145,18 @@
     {
      "label": "OIST ER hospital list",
      "url": "https://groups.oist.jp/node/6247"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県うるま市宮里２８１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E5%AE%AE%E9%87%8C281"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-2293 沖縄県うるま市宮里281",
    "phone": "098-973-4111",
-   "web": "https://chubuweb.hosp.pref.okinawa.jp/"
+   "web": "https://chubuweb.hosp.pref.okinawa.jp/",
+   "lat": 26.35405,
+   "lon": 127.835503
   },
   {
    "id": "naha-city-hospital",
@@ -9127,12 +9175,18 @@
     {
      "label": "MHLW facility page (Japanese address)",
      "url": "https://www.mhlw.go.jp/shussan/hospital/hospital_1088.html"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市古島二丁目３１番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%8F%A4%E5%B3%B62%E4%B8%81%E7%9B%AE31%E7%95%AA%E5%9C%B01"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒902-8511 沖縄県那覇市古島2丁目31番地1",
    "phone": "098-884-5111",
-   "web": "https://www.nahacity-hospital.jp/"
+   "web": "https://www.nahacity-hospital.jp/",
+   "lat": 26.226742,
+   "lon": 127.709892
   },
   {
    "id": "nanbu-medical-center",
@@ -9151,12 +9205,18 @@
     {
      "label": "MHLW facility page (Japanese address)",
      "url": "https://www.mhlw.go.jp/shussan/hospital/hospital_1490.html"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県南風原町新川１１８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%B3%B6%E5%B0%BB%E9%83%A1%E5%8D%97%E9%A2%A8%E5%8E%9F%E7%94%BA%E5%AD%97%E6%96%B0%E5%B7%9D118-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-1193 沖縄県島尻郡南風原町字新川118-1",
    "phone": "098-888-0123",
-   "web": "https://nanbuweb.hosp.pref.okinawa.jp/"
+   "web": "https://nanbuweb.hosp.pref.okinawa.jp/",
+   "lat": 26.205864,
+   "lon": 127.72374
   },
   {
    "id": "okinawa-kyodo-hospital",
@@ -9209,11 +9269,17 @@
     {
      "label": "Okinawa Prefecture foreign-patient list (English)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 中部徳洲会病院",
+     "url": "https://www.openstreetmap.org/node/1068044009"
     }
    ],
    "checked": "2026-12-21",
    "phone": "098-932-1110",
-   "web": "http://www.cyutoku.or.jp/en/"
+   "web": "http://www.cyutoku.or.jp/en/",
+   "lat": 26.330858,
+   "lon": 127.813293
   },
   {
    "id": "nanbu-tokushukai-hospital",
@@ -9228,11 +9294,17 @@
     {
      "label": "Okinawa Prefecture foreign-patient list (English)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 南部徳洲会病院",
+     "url": "https://www.openstreetmap.org/way/843174434"
     }
    ],
    "checked": "2026-12-21",
    "phone": "098-998-3221",
-   "web": "https://www.nantoku.org/en/"
+   "web": "https://www.nantoku.org/en/",
+   "lat": 26.1783325,
+   "lon": 127.7156885
   },
   {
    "id": "makiminato-chuo-hospital",
@@ -9266,11 +9338,17 @@
     {
      "label": "Okinawa Prefecture foreign-patient list (English)",
      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/367/eigoban2406.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 中頭総合ちばなクリニック",
+     "url": "https://www.openstreetmap.org/node/4115974391"
     }
    ],
    "checked": "2026-12-21",
    "phone": "098-939-1300",
-   "web": "https://www.nakagami.or.jp/"
+   "web": "https://www.nakagami.or.jp/",
+   "lat": 26.3636188,
+   "lon": 127.8170415
   },
   {
    "id": "northern-okinawa-medical-center",
@@ -9304,9 +9382,15 @@
     {
      "label": "MapQuest listing",
      "url": "https://www.mapquest.com/us/ohio/kent-isshinryu-karate-academy-379557916"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 1154 W MAIN ST, KENT, OH, 44240",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1154%20W%20Main%20St%2C%20Kent%2C%20OH%2044240&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.151605827338,
+   "lon": -81.38392322931
   },
   {
    "id": "oh-columbus-shorin-ryu-karate-dojo",
@@ -9321,9 +9405,15 @@
     {
      "label": "MapQuest listing",
      "url": "https://startpage.mapquest.com/us/ohio/the-columbus-shorin-ryu-karate-dojo-535327866"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 6956 AMERICANA PKWY, REYNOLDSBURG, OH, 43068",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6956%20Americana%20Pkwy%2C%20Reynoldsburg%2C%20OH%2043068&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.929958039463,
+   "lon": -82.815892361641
   },
   {
    "id": "oh-troy-okinawan-shorin-ryu-karate-dojo",
@@ -9338,10 +9428,16 @@
     {
      "label": "MapQuest listing",
      "url": "https://startpage.mapquest.com/us/ohio/okinawan-shorin-ryu-karate-dojo-305929166"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 2588 STATE RTE 718, TROY, OH, 45373",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2588%20State%20Route%20718%2C%20Troy%2C%20OH%2045373&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
-   "instructor": "Certified black belt instructors (no names given)"
+   "instructor": "Certified black belt instructors (no names given)",
+   "lat": 40.035070955114,
+   "lon": -84.251313661196
   },
   {
    "id": "oh-ohio-budokan-dayton",
@@ -9800,12 +9896,18 @@
     {
      "label": "Okinawa MICE venue page",
      "url": "https://mice.okinawastory.jp/en/en-venue/venue-all/v-761/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Hyatt Regency Seragaki Island, 1108 Seragaki",
+     "url": "https://nominatim.openstreetmap.org/search?q=Hyatt+Regency+Seragaki+Island&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡恩納村瀬良垣1108",
    "phone": "+81-98-960-4321",
-   "web": "https://www.hyatt.com/hyatt-regency/en-US/okaro-hyatt-regency-seragaki-island-okinawa"
+   "web": "https://www.hyatt.com/hyatt-regency/en-US/okaro-hyatt-regency-seragaki-island-okinawa",
+   "lat": 26.5121622,
+   "lon": 127.868778
   },
   {
    "id": "halekulani-okinawa",
@@ -9840,12 +9942,18 @@
     {
      "label": "Visit Okinawa Japan (OCVB)",
      "url": "https://visitokinawajapan.com/plan-your-trip/accommodations/the-busena-terrace/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県名護市喜瀬１８０８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E5%96%9C%E7%80%AC1808"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒905-0026 沖縄県名護市喜瀬1808",
    "phone": "+81-980-51-1333",
-   "web": "https://www.terrace.co.jp/en/busena/"
+   "web": "https://www.terrace.co.jp/en/busena/",
+   "lat": 26.541317,
+   "lon": 127.934792
   },
   {
    "id": "hilton-okinawa-chatan",
@@ -9860,12 +9968,18 @@
     {
      "label": "Visit Okinawa Japan (OCVB)",
      "url": "https://visitokinawajapan.com/plan-your-trip/accommodations/hilton-okinawa-chatan-resort/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Hilton Okinawa Chatan Resort",
+     "url": "https://nominatim.openstreetmap.org/search?q=Hilton+Okinawa+Chatan+Resort&format=json&limit=3"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜40-1",
    "phone": "+81-98-901-1111",
-   "web": "https://www.hilton.com/en/hotels/okaochi-hilton-okinawa-chatan-resort/"
+   "web": "https://www.hilton.com/en/hotels/okaochi-hilton-okinawa-chatan-resort/",
+   "lat": 26.3186691,
+   "lon": 127.7548503
   },
   {
    "id": "vessel-campana-okinawa",
@@ -9880,12 +9994,18 @@
     {
      "label": "Vessel Hotel Campana Okinawa (official)",
      "url": "https://www.vessel-hotel.jp/campana/okinawa/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県北谷町美浜９番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E7%BE%8E%E6%B5%9C9%E7%95%AA%E5%9C%B022"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜9番地22",
    "phone": "098-926-1188",
-   "web": "https://www.vessel-hotel.jp/campana/okinawa/"
+   "web": "https://www.vessel-hotel.jp/campana/okinawa/",
+   "lat": 26.315735,
+   "lon": 127.754196
   },
   {
    "id": "okuma-private-beach-resort",
@@ -9991,11 +10111,17 @@
     {
      "label": "Tabelog",
      "url": "https://ssl.tabelog.com/en/okinawa/A4705/A470501/47022914/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県石垣市大川２７８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%A4%A7%E5%B7%9D278"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県石垣市字大川278",
-   "phone": "0980-87-9808"
+   "phone": "0980-87-9808",
+   "lat": 24.340551,
+   "lon": 124.157364
   },
   {
    "id": "koja-soba-miyako",
@@ -10014,12 +10140,18 @@
     {
      "label": "Trip.com (English address)",
      "url": "https://uk.trip.com/restaurant/japan/miyakojima/detail/koja-soba-17095590"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県宮古島市平良下里１５１７番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82%E5%B9%B3%E8%89%AF%E4%B8%8B%E9%87%8C1517-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒906-0013 沖縄県宮古島市平良下里1517-1",
    "phone": "0980-72-8304",
-   "hours": "11:00-16:00 last order; closed Wednesdays"
+   "hours": "11:00-16:00 last order; closed Wednesdays",
+   "lat": 24.788782,
+   "lon": 125.283646
   },
   {
    "id": "oh-columbus-bonsai-society",
@@ -10042,10 +10174,16 @@
     {
      "label": "Chadwick Arboretum: 53rd annual bonsai show",
      "url": "https://chadwickarboretum.osu.edu/events/columbus-bonsai-society-53rd-annual-bonsai-show"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 1777 E BROAD ST, COLUMBUS, OH, 43203",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=Franklin+Park+Conservatory+and+Botanical+Gardens%2C+1777+E.+Broad+Street%2C+Columbus%2C+OH+43203&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://www.columbusbonsai.org/"
+   "web": "https://www.columbusbonsai.org/",
+   "lat": 39.967546397765,
+   "lon": -82.953519930862
   },
   {
    "id": "okinawa-arena",
@@ -10064,11 +10202,17 @@
     {
      "label": "Wikipedia: Okinawa Arena",
      "url": "https://en.wikipedia.org/wiki/Okinawa_Arena"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県沖縄市山内一丁目１６番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E5%B1%B1%E5%86%851-16-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0034 沖縄県沖縄市山内1-16-1",
-   "phone": "050-5444-1478"
+   "phone": "050-5444-1478",
+   "lat": 26.332832,
+   "lon": 127.783607
   },
   {
    "id": "tapic-kenso-hiyagon-stadium",
@@ -10087,11 +10231,17 @@
     {
      "label": "FC Ryukyu ticket guide (PDF)",
      "url": "https://fcryukyu.com/media/2023/en/ticket2023_en.pdf"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県沖縄市比屋根五丁目３番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E6%AF%94%E5%B1%8B%E6%A0%B95-3-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県沖縄市比屋根5-3-1",
-   "web": "https://fcryukyu.com/"
+   "web": "https://fcryukyu.com/",
+   "lat": 26.309458,
+   "lon": 127.820869
   },
   {
    "id": "kanucha-golf-course",
@@ -10110,11 +10260,17 @@
     {
      "label": "Visit Okinawa Japan: Kanucha Resort",
      "url": "https://visitokinawajapan.com/?p=11931"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県名護市安部１５６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E5%AE%89%E9%83%A8156-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒905-2263 沖縄県名護市字安部156-2",
-   "phone": "0980-55-8880"
+   "phone": "0980-55-8880",
+   "lat": 26.549772,
+   "lon": 128.075607
   },
   {
    "id": "ja-umanchu-ichiba-itoman",
@@ -10133,13 +10289,19 @@
     {
      "label": "ANA Japan Travel Planner: Michi-no-Eki Itoman",
      "url": "https://ana.co.jp/en/jp/japan-travel-planner/okinawa/0000020.html"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県糸満市西崎町四丁目２０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%B3%B8%E6%BA%80%E5%B8%82%E8%A5%BF%E5%B4%8E%E7%94%BA4-20"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県糸満市西崎町4-20",
    "phone": "098-992-6510",
    "web": "http://www.yukura.jp/contents/detail.php?page_id=8",
-   "hours": "9:00-18:00; closed 4th Wednesday monthly, Kyubon (lunar Obon) and New Year holidays"
+   "hours": "9:00-18:00; closed 4th Wednesday monthly, Kyubon (lunar Obon) and New Year holidays",
+   "lat": 26.139227,
+   "lon": 127.661896
   },
   {
    "id": "itoman-fish-center",
@@ -10154,12 +10316,18 @@
     {
      "label": "ANA Japan Travel Planner: Michi-no-Eki Itoman",
      "url": "https://ana.co.jp/en/jp/japan-travel-planner/okinawa/0000020.html"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県糸満市西崎町四丁目１９番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%B3%B8%E6%BA%80%E5%B8%82%E8%A5%BF%E5%B4%8E%E7%94%BA4-19-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県糸満市西崎町4-19-1（道の駅いとまん内）",
    "phone": "098-992-2803",
-   "hours": "9:00-18:00; closed Jan 2-4"
+   "hours": "9:00-18:00; closed Jan 2-4",
+   "lat": 26.138992,
+   "lon": 127.660866
   },
   {
    "id": "tomari-iyumachi",
@@ -10178,12 +10346,18 @@
     {
      "label": "Tabelog review",
      "url": "https://tabelog.com/en/okinawa/A4701/A470101/47010966/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市港町一丁目１番１８号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E6%B8%AF%E7%94%BA1%E4%B8%81%E7%9B%AE1-18"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒900-0001 沖縄県那覇市港町1丁目1-18",
    "phone": "098-868-1096",
-   "hours": "Daily 7:00-17:00"
+   "hours": "Daily 7:00-17:00",
+   "lat": 26.228128,
+   "lon": 127.679413
   },
   {
    "id": "us-noble-fish-clawson",
@@ -10202,9 +10376,15 @@
     {
      "label": "ClickOnDetroit, Dec 9, 2024",
      "url": "https://www.clickondetroit.com/news/local/2024/12/09/clawson-sushi-spot-japanese-bakery-expanding-with-creation-of-12000-square-foot-asian-food-hall"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: Noble Fish, East 14 Mile Road, Clawson",
+     "url": "https://nominatim.openstreetmap.org/search?q=Noble+Fish+Clawson&format=json&limit=3"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 42.5336893,
+   "lon": -83.1453503
   },
   {
    "id": "us-sakura-novi",
@@ -10240,9 +10420,15 @@
     {
      "label": "Louisville Public Media / NPR, Jan 17, 2018",
      "url": "https://lpm.org/news/2018-01-17/how-kentuckys-toyota-plant-helped-shape-the-regions-food-culture"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 115 CODELL DR, LEXINGTON, KY, 40509",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=115+Codell+Dr%2C+Lexington%2C+KY+40509&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 38.012048824122,
+   "lon": -84.451763746222
   },
   {
    "id": "us-one-world-market-indy",
@@ -11450,6 +11636,10 @@
     {
      "label": "Tsushima Maru Memorial Museum (official, English)",
      "url": "https://tsushimamaru.or.jp/english"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市若狭一丁目２５番３７号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%8B%A5%E7%8B%AD1%E4%B8%81%E7%9B%AE25%E7%95%AA37%E5%8F%B7"
     }
    ],
    "checked": "2026-12-21",
@@ -11457,7 +11647,9 @@
    "phone": "098-941-3515",
    "web": "https://tsushimamaru.or.jp/english",
    "hours": "9:00-17:00 (last entry 16:30); closed Thursdays and Dec 31-Jan 3",
-   "fax": "098-863-3683"
+   "fax": "098-863-3683",
+   "lat": 26.220179,
+   "lon": 127.672935
   },
   {
    "id": "sakima-art-museum",
@@ -11503,13 +11695,19 @@
     {
      "label": "Naha City Museum of History: hours and fees",
      "url": "https://www.rekishi-archive.city.naha.okinawa.jp/en/info/open"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県那覇市久茂地一丁目１番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E8%8C%82%E5%9C%B01-1-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒900-0015 沖縄県那覇市久茂地1-1-1 パレットくもじ4階",
    "phone": "098-869-5266",
    "web": "https://www.rekishi-archive.city.naha.okinawa.jp/en/",
-   "hours": "10:00-19:00; closed Thursdays, year-end/New Year and announced temporary closures"
+   "hours": "10:00-19:00; closed Thursdays, year-end/New Year and announced temporary closures",
+   "lat": 26.213209,
+   "lon": 127.678604
   },
   {
    "id": "urasoe-art-museum",
@@ -11524,13 +11722,19 @@
     {
      "label": "Internet Museum (museum.or.jp): Urasoe Art Museum",
      "url": "https://www.museum.or.jp/museum/7695"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県浦添市仲間一丁目９番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E4%BB%B2%E9%96%931-9-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2103 沖縄県浦添市仲間1-9-2",
    "phone": "098-879-3219",
    "web": "https://urasoe-artmuseum.jp/",
-   "hours": "9:30-17:00, Fridays to 19:00 (last entry 30 min before close); closed Mondays (open if holiday), Dec 29-Jan 3 and exhibition changes"
+   "hours": "9:30-17:00, Fridays to 19:00 (last entry 30 min before close); closed Mondays (open if holiday), Dec 29-Jan 3 and exhibition changes",
+   "lat": 26.249353,
+   "lon": 127.720329
   },
   {
    "id": "haebaru-army-hospital-shelter-20",
@@ -11565,12 +11769,18 @@
     {
      "label": "Senso-ji official (about/access)",
      "url": "https://www.senso-ji.jp/about/"
+    },
+    {
+     "label": "Coordinates: GSI: 東京都台東区浅草二丁目３番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%892-3-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒111-0032 東京都台東区浅草2-3-1",
    "phone": "03-3842-0181",
-   "web": "https://www.senso-ji.jp/"
+   "web": "https://www.senso-ji.jp/",
+   "lat": 35.712856,
+   "lon": 139.796585
   },
   {
    "id": "meiji-jingu",
@@ -11589,12 +11799,18 @@
     {
      "label": "Meiji Jingu official (JA)",
      "url": "https://www.meijijingu.or.jp/"
+    },
+    {
+     "label": "Coordinates: GSI: 東京都渋谷区代々木神園町１番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E4%BB%A3%E3%80%85%E6%9C%A8%E7%A5%9E%E5%9C%92%E7%94%BA1-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒151-8557 東京都渋谷区代々木神園町1-1",
    "phone": "03-3379-5511",
-   "web": "https://www.meijijingu.or.jp/en/"
+   "web": "https://www.meijijingu.or.jp/en/",
+   "lat": 35.669868,
+   "lon": 139.702255
   },
   {
    "id": "tokyo-skytree",
@@ -11609,11 +11825,17 @@
     {
      "label": "Tokyo Skytree official",
      "url": "https://www.tokyo-skytree.jp/en/"
+    },
+    {
+     "label": "Coordinates: GSI: 東京都墨田区押上一丁目１番２号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%8A%BC%E4%B8%8A1%E4%B8%81%E7%9B%AE1-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒131-0045 東京都墨田区押上1丁目1-2",
-   "web": "https://www.tokyo-skytree.jp/en/"
+   "web": "https://www.tokyo-skytree.jp/en/",
+   "lat": 35.710083,
+   "lon": 139.808609
   },
   {
    "id": "fushimi-inari",
@@ -11632,12 +11854,18 @@
     {
      "label": "Fushimi Inari official (JA)",
      "url": "https://inari.jp/"
+    },
+    {
+     "label": "Coordinates: GSI: 京都府京都市伏見区深草藪之内町６８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%BA%AC%E9%83%BD%E5%B8%82%E4%BC%8F%E8%A6%8B%E5%8C%BA%E6%B7%B1%E8%8D%89%E8%96%AE%E4%B9%8B%E5%86%85%E7%94%BA68%E7%95%AA%E5%9C%B0"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒612-0882 京都市伏見区深草薮之内町68番地",
    "phone": "075-641-7331",
-   "web": "https://inari.jp/en/"
+   "web": "https://inari.jp/en/",
+   "lat": 34.967037,
+   "lon": 135.773499
   },
   {
    "id": "kiyomizu-dera",
@@ -11656,12 +11884,18 @@
     {
      "label": "Kiyomizu-dera official (EN)",
      "url": "https://www.kiyomizudera.or.jp/en/"
+    },
+    {
+     "label": "Coordinates: GSI: 京都府京都市東山区清水一丁目２９４番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E6%B8%85%E6%B0%B4%E4%B8%80%E4%B8%81%E7%9B%AE294"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒605-0862 京都市東山区清水一丁目294",
    "phone": "075-551-1234",
-   "web": "https://www.kiyomizudera.or.jp/en/"
+   "web": "https://www.kiyomizudera.or.jp/en/",
+   "lat": 34.99588,
+   "lon": 135.783142
   },
   {
    "id": "kinkaku-ji",
@@ -11680,11 +11914,17 @@
     {
      "label": "Shokoku-ji official, Kinkakuji (JA)",
      "url": "https://www.shokoku-ji.jp/kinkakuji/"
+    },
+    {
+     "label": "Coordinates: GSI: 京都府京都市北区金閣寺町１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8C%97%E5%8C%BA%E9%87%91%E9%96%A3%E5%AF%BA%E7%94%BA1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒603-8361 京都市北区金閣寺町1",
-   "web": "https://www.shokoku-ji.jp/en/kinkakuji/"
+   "web": "https://www.shokoku-ji.jp/en/kinkakuji/",
+   "lat": 35.039619,
+   "lon": 135.729279
   },
   {
    "id": "osaka-castle",
@@ -11699,12 +11939,18 @@
     {
      "label": "Osaka Castle Main Tower official",
      "url": "https://www.osakacastle.net/english/"
+    },
+    {
+     "label": "Coordinates: GSI: 大阪府大阪市中央区大阪城１番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E9%98%AA%E5%9F%8E1-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒540-0002 大阪市中央区大阪城1-1",
    "phone": "06-6941-3044",
-   "web": "https://www.osakacastle.net/english/"
+   "web": "https://www.osakacastle.net/english/",
+   "lat": 34.685196,
+   "lon": 135.525696
   },
   {
    "id": "todai-ji",
@@ -11719,12 +11965,18 @@
     {
      "label": "Todai-ji official (EN)",
      "url": "https://www.todaiji.or.jp/en/"
+    },
+    {
+     "label": "Coordinates: GSI: 奈良県奈良市雑司町４０６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A5%88%E8%89%AF%E7%9C%8C%E5%A5%88%E8%89%AF%E5%B8%82%E9%9B%91%E5%8F%B8%E7%94%BA406-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒630-8587 奈良県奈良市雑司町406-1",
    "phone": "0742-22-5511",
-   "web": "https://www.todaiji.or.jp/en/"
+   "web": "https://www.todaiji.or.jp/en/",
+   "lat": 34.686146,
+   "lon": 135.838135
   },
   {
    "id": "hiroshima-peace-memorial-museum",
@@ -11743,12 +11995,18 @@
     {
      "label": "Official (JA)",
      "url": "https://hpmmuseum.jp/"
+    },
+    {
+     "label": "Coordinates: GSI: 広島県広島市中区中島町１番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%BA%83%E5%B3%B6%E5%B8%82%E4%B8%AD%E5%8C%BA%E4%B8%AD%E5%B3%B6%E7%94%BA1-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒730-0811 広島県広島市中区中島町1-2",
    "phone": "082-241-4004",
-   "web": "https://hpmmuseum.jp/?lang=eng"
+   "web": "https://hpmmuseum.jp/?lang=eng",
+   "lat": 34.392235,
+   "lon": 132.450974
   },
   {
    "id": "itsukushima-shrine",
@@ -11767,12 +12025,18 @@
     {
      "label": "Official (JA)",
      "url": "https://www.itsukushimajinja.jp/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 厳島神社, 廿日市市 (way 1306168429)",
+     "url": "https://www.openstreetmap.org/way/1306168429"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒739-0588 広島県廿日市市宮島町1-1",
    "phone": "0829-44-2020",
-   "web": "https://www.itsukushimajinja.jp/en/"
+   "web": "https://www.itsukushimajinja.jp/en/",
+   "lat": 34.2965274,
+   "lon": 132.3190065
   },
   {
    "id": "himeji-castle",
@@ -11787,12 +12051,18 @@
     {
      "label": "Himeji City, Himeji Castle official",
      "url": "https://www.city.himeji.lg.jp/castle/"
+    },
+    {
+     "label": "Coordinates: GSI: 兵庫県姫路市本町６８番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%85%B5%E5%BA%AB%E7%9C%8C%E5%A7%AB%E8%B7%AF%E5%B8%82%E6%9C%AC%E7%94%BA68%E7%95%AA%E5%9C%B0"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒670-0012 兵庫県姫路市本町68番地",
    "phone": "079-285-1146",
-   "web": "https://www.city.himeji.lg.jp/castle/"
+   "web": "https://www.city.himeji.lg.jp/castle/",
+   "lat": 34.835873,
+   "lon": 134.687363
   },
   {
    "id": "nikko-toshogu",
@@ -11807,12 +12077,18 @@
     {
      "label": "Nikko Toshogu official",
      "url": "https://www.toshogu.jp/english/"
+    },
+    {
+     "label": "Coordinates: GSI: 栃木県日光市山内２３０１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%A0%83%E6%9C%A8%E7%9C%8C%E6%97%A5%E5%85%89%E5%B8%82%E5%B1%B1%E5%86%852301"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒321-1431 栃木県日光市山内2301",
    "phone": "0288-54-0560",
-   "web": "https://www.toshogu.jp/english/"
+   "web": "https://www.toshogu.jp/english/",
+   "lat": 36.759941,
+   "lon": 139.597214
   },
   {
    "id": "kotoku-in-great-buddha",
@@ -11831,12 +12107,18 @@
     {
      "label": "Official (JA)",
      "url": "https://www.kotoku-in.jp/"
+    },
+    {
+     "label": "Coordinates: GSI: 神奈川県鎌倉市長谷四丁目２番２８号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E9%8E%8C%E5%80%89%E5%B8%82%E9%95%B7%E8%B0%B74%E4%B8%81%E7%9B%AE2%E7%95%AA28%E5%8F%B7"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒248-0016 神奈川県鎌倉市長谷4丁目2番28号",
    "phone": "0467-22-0703",
-   "web": "https://www.kotoku-in.jp/en/"
+   "web": "https://www.kotoku-in.jp/en/",
+   "lat": 35.315609,
+   "lon": 139.535278
   },
   {
    "id": "koedo-kawagoe-tourism",
@@ -11851,12 +12133,259 @@
     {
      "label": "Koedo Kawagoe Tourism Association official",
      "url": "https://www.koedo.or.jp/"
+    },
+    {
+     "label": "Coordinates: GSI: 埼玉県川越市幸町４番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B7%9D%E8%B6%8A%E5%B8%82%E5%B9%B8%E7%94%BA4-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒350-0063 埼玉県川越市幸町4-1 りそなコエドテラス中２階",
    "phone": "049-227-9496",
-   "web": "https://www.koedo.or.jp/"
+   "web": "https://www.koedo.or.jp/",
+   "lat": 35.922665,
+   "lon": 139.483154
+  },
+  {
+   "id": "beach-chatan-sunset",
+   "name": "Chatan Park Sunset Beach",
+   "name_ja": "北谷公園サンセットビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2 Mihama, Chatan-cho, Nakagami-gun, Okinawa",
+   "about": "Man-made beach right behind Mihama American Village, known for sunsets over the East China Sea. Walk to shops and restaurants.",
+   "about_ja": "美浜アメリカンビレッジのすぐ裏にある人工ビーチ。東シナ海に沈む夕日で有名で、買い物や食事にも歩いて行けます。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Chatan Park Sunset Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/chatan-park-sunset-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町美浜2",
+   "web": "https://dormy-hotels.com/resort/hotels/okinawa/sunsetbeach/"
+  },
+  {
+   "id": "beach-okuma",
+   "name": "Okuma Beach",
+   "name_ja": "オクマビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "913 Okuma, Kunigami-son, Kunigami-gun, Okinawa",
+   "about": "White-sand resort beach in Kunigami in the Yanbaru north. Also home of the U.S. military's Okuma recreation area.",
+   "about_ja": "やんばる・国頭村にある白い砂浜のリゾートビーチ。ホテル宿泊者は入場無料です。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Okuma Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/okuma-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡国頭村奥間913",
+   "web": "http://okuma-resort.com/"
+  },
+  {
+   "id": "beach-sesoko",
+   "name": "Sesoko Beach",
+   "name_ja": "瀬底ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "5583-1 Sesoko, Motobu-cho, Kunigami-gun, Okinawa",
+   "about": "Long natural beach on Sesoko Island, reached by bridge from Motobu; known for very clear water and sunsets.",
+   "about_ja": "本部町から橋で渡れる瀬底島の天然ビーチ。透明度の高い海と夕日で知られています。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Sesoko Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/sesoko-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町瀬底5583-1",
+   "web": "https://www.sesokobeach.jp/"
+  },
+  {
+   "id": "beach-manza",
+   "name": "Manza Beach",
+   "name_ja": "万座ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2260 Seragaki, Onna-son, Kunigami-gun, Okinawa",
+   "about": "Resort beach at ANA InterContinental Manza in Onna, across the bay from Cape Manzamo.",
+   "about_ja": "恩納村のANAインターコンチネンタル万座ビーチリゾートのビーチ。万座毛の対岸にあります。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (OCVB official guide): Manza Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/manza-beach/"
+    },
+    {
+     "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
+     "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村瀬良垣2260",
+   "web": "https://www.anaintercontinental-manza.jp/en/"
+  },
+  {
+   "id": "churaumi-aquarium",
+   "name": "Okinawa Churaumi Aquarium",
+   "name_ja": "沖縄美ら海水族館",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa 905-0206",
+   "about": "World-famous aquarium in Ocean Expo Park with whale sharks and manta rays in the giant Kuroshio Sea tank. Pairs well with a day of snorkeling at Sesoko or Minna Island nearby.",
+   "about_ja": "海洋博公園内の水族館。巨大水槽「黒潮の海」でジンベエザメやマンタを見られます。近くの瀬底島・水納島と組み合わせるのもおすすめ。",
+   "sources": [
+    {
+     "label": "Okinawa Churaumi Aquarium - Access",
+     "url": "https://churaumi.okinawa/en/guide/access/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 沖縄美ら海水族館, 石川, 本部町, 国頭郡, 沖縄県, 905-0206, 日本",
+     "url": "https://www.openstreetmap.org/way/378128429"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0206 沖縄県国頭郡本部町石川424",
+   "phone": "0980-48-3748",
+   "web": "https://churaumi.okinawa/en/",
+   "lat": 26.6943689,
+   "lon": 127.878038
+  },
+  {
+   "id": "oh-jasco-japanese-learning",
+   "name": "Japan-America Society of Central Ohio (JASCO): Japanese Learning Program, Ohio Japan Bowl and Speech Contest",
+   "name_ja": "中央オハイオ日米協会（JASCO） 日本語習得プログラム・ジャパンボウル・スピーチコンテスト",
+   "category": "community",
+   "region": "ohio",
+   "address": "565 Metro Place S, Suite 300, Dublin, OH 43017",
+   "about": "Central Ohio's Japan-America Society. Runs a Japanese Learning Program, Language Meet-up conversation events, and two statewide contests every year: the Ohio Japan Bowl (high school Japan quiz; 2026 was held Feb. 14 at Marysville Early College High School) and the Ohio Japanese Language Speech Contest (2026 finals were at Ohio State, with awards for college, high school and best pronunciation). Watch the JASCO site for the next year's dates; applications have closed in February.",
+   "about_ja": "中央オハイオ日米協会。日本語プログラム、会話ミートアップ、高校生クイズ大会「オハイオ・ジャパンボウル」、日本語スピーチコンテストを毎年開催。",
+   "sources": [
+    {
+     "label": "JASCO home page",
+     "url": "https://www.jascentralohio.org"
+    },
+    {
+     "label": "OFLA list: 2026 Ohio Japan Bowl & Japanese Speech Contest",
+     "url": "https://groups.google.com/g/ofla/c/Zs5TBaFxKPc"
+    },
+    {
+     "label": "OSU EASC: 2026 Japanese Language Speech Contest",
+     "url": "https://easc.osu.edu/events/2026-japanese-language-speech-contest"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://www.jascentralohio.org"
+  },
+  {
+   "id": "oh-jasgc-japanese-classes",
+   "name": "Japan America Society of Greater Cincinnati (JASGC) Japanese classes",
+   "name_ja": "シンシナティ日米協会 日本語クラス",
+   "category": "community",
+   "region": "ohio",
+   "address": "Pleasant Ridge Presbyterian Church, 5950 Montgomery Road, Cincinnati, OH 45213",
+   "about": "Multi-week adult Japanese classes by level. The 2022 Level 2 course met at this church (free parking) and cost $350 members / $450 non-members, with student rates of $175 / $225. Check jasgc.org for current classes, place and prices.",
+   "about_ja": "大人向けレベル別日本語クラス。最新の日程・会場・料金は協会サイトで確認。",
+   "sources": [
+    {
+     "label": "World Affairs Council of Cincinnati: Japanese Language Level 2 (2022 listing)",
+     "url": "https://globalcincinnati.org/event/japanese-language-level-2/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://jasgc.org/en/events/"
+  },
+  {
+   "id": "tacos-ya-chatan",
+   "name": "Tacos-ya (Chatan)",
+   "name_ja": "タコス屋 北谷店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-5 Miyagi, Chatan, Okinawa",
+   "about": "Chatan branch of the taco and taco rice shop, near the American Village area.",
+   "about_ja": "タコスとタコライスの店の北谷店。",
+   "sources": [
+    {
+     "label": "Okinawa Island Guide",
+     "url": "https://www.oki-islandguide.com/food_and_drink/tacos-ya-2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町宮城1-5",
+   "phone": "098-936-6866",
+   "hours": "11:30-22:00 (LO 21:45), open daily",
+   "lat": 26.32339775538643,
+   "lon": 127.75012073780647
+  },
+  {
+   "id": "vfw-post-1054",
+   "name": "VFW Post 1054 (John C. Parker Memorial Post), Japan",
+   "name_ja": "VFW 第1054支部（ジョン・C・パーカー記念支部）",
+   "category": "military",
+   "region": "okinawa",
+   "address": "PSC 473 Box 262, FPO AP 96349 (U.S. military mailing address; Yokosuka area by FPO code, not stated by source)",
+   "about": "VFW post in mainland Japan listed by VFW national.",
+   "about_ja": "VFW本部が掲載している日本本土の支部です。",
+   "sources": [
+    {
+     "label": "VFW Find a Post: Foreign Posts",
+     "url": "https://oms.vfw.org/findapost/foreign.aspx"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "PSC 473 Box 262, FPO AP 96349（米軍郵便住所）",
+   "web": "https://www.facebook.com/VFWPOST1054/"
+  },
+  {
+   "id": "vfw-post-9555",
+   "name": "VFW Post 9555 (General Claire L. Chennault Post), Japan",
+   "name_ja": "VFW 第9555支部（クレア・L・シェンノート将軍支部）",
+   "category": "military",
+   "region": "okinawa",
+   "address": "374 FSS/FSRPO, Unit 5119/Building 316, APO AP 96328 (374th is Yokota Air Base's wing)",
+   "about": "VFW post in mainland Japan listed by VFW national.",
+   "about_ja": "VFW本部が掲載している日本本土の支部です。",
+   "sources": [
+    {
+     "label": "VFW Find a Post: Foreign Posts",
+     "url": "https://oms.vfw.org/findapost/foreign.aspx"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "374 FSS/FSRPO, Unit 5119/Building 316, APO AP 96328（米軍郵便住所）",
+   "web": "https://www.facebook.com/groups/1455317508988330"
+  },
+  {
+   "id": "vfw-post-9612",
+   "name": "VFW Post 9612 (Millard F. Nixon Post), Japan",
+   "name_ja": "VFW 第9612支部（ミラード・F・ニクソン支部）",
+   "category": "military",
+   "region": "okinawa",
+   "address": "GDS Box 52, APO AP 96338-0019 (U.S. military mailing address)",
+   "about": "VFW post in mainland Japan listed by VFW national.",
+   "about_ja": "VFW本部が掲載している日本本土の支部です。",
+   "sources": [
+    {
+     "label": "VFW Find a Post: Foreign Posts",
+     "url": "https://oms.vfw.org/findapost/foreign.aspx"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "GDS Box 52, APO AP 96338-0019（米軍郵便住所）",
+   "phone": "81 046 407 4445 (as listed by VFW: 810464074445)"
   }
  ]
 }
