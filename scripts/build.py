@@ -3,15 +3,15 @@ import json, html, re, pathlib, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / 'data/places.json').read_text(encoding='utf-8'))
 GC = '<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
-NAV = [('ohio.html', 'Ohio &amp; Japan', 'オハイオと日本'), ('okinawa.html', 'Okinawa', '沖縄'), ('military.html', 'Military families', '米軍関係者'),
-       ('isshinryu.html', 'Isshin-ryū', '一心流'), ('directory.html', 'Directory', 'ディレクトリ'),
-       ('history.html', 'History', '歴史'), ('map.html', 'Map', '地図'), ('getting-there.html', 'Getting there', '渡航'), ('know.html', 'Know before you go', '渡航前に')]
+NAV = [('ohio.html', 'Ohio &amp; Japan', 'オハイオと日本'), ('okinawa.html', 'Okinawa', '沖縄'), ('military.html', 'Military families', '米軍関係者・家族'),
+       ('isshinryu.html', 'Isshin-ryū', '一心流'), ('directory.html', 'Directory', '掲載一覧'),
+       ('history.html', 'History', '歴史'), ('map.html', 'Map', '地図'), ('getting-there.html', 'Getting there', '行き方'), ('know.html', 'Know before you go', '渡航前の注意')]
 CAT = {'community': ('🤝', 'Community groups', '交流団体'), 'school': ('🏫', 'Schools and language', '学校・日本語'),
        'visit': ('📍', 'Places to visit', '見どころ'), 'government': ('🏛️', 'Government offices', '公的機関'),
        'garden': ('🌸', 'Japanese gardens', '日本庭園'), 'history': ('🕊️', 'History and peace memorials', '歴史・平和祈念'),
        'culture': ('🏯', 'Culture and sights', '文化・名所'), 'nature': ('🌊', 'Nature and views', '自然・絶景'),
-       'family': ('🐠', 'Family fun', '家族で楽しむ'), 'food': ('🍛', 'Food (yes, CoCo Ichibanya)', 'グルメ（CoCo壱番屋も）'),
-       'shopping': ('🛍️', 'Shopping and nightlife', 'ショッピング'), 'military': ('🎖️', 'U.S. bases', '米軍基地'),
+       'family': ('🐠', 'Family fun', '家族で楽しむ'), 'food': ('🍛', 'Food (yes, CoCo Ichibanya)', 'グルメ：CoCo壱番屋と市場'),
+       'shopping': ('🛍️', 'Shopping and nightlife', 'ショッピング・夜遊び'), 'military': ('🎖️', 'U.S. bases', '米軍基地'),
        'travel': ('✈️', 'Getting there', '渡航・旅行会社'),
        'isshinryu': ('🥋', 'Isshin-ryū and karate', '一心流・空手')}
 REGION = {'ohio': ('Ohio, the Heart of America', 'オハイオ州（アメリカのハート）'), 'usa': ('Across the United States', '全米'), 'okinawa': ('Okinawa', '沖縄')}
@@ -25,7 +25,7 @@ def shell(fn, title, body):
 <title>{title} | One Heart Japan</title>
 <meta name="description" content="One Heart Japan: a free bilingual guide from Ohio, the Heart of America, to Japan and Okinawa.">
 <link rel="stylesheet" href="style.css"><script src="site.js"></script>{GC}</head>
-<body data-l="en"><a class="skip" href="#main">Skip to content / 本文へ</a>
+<body data-l="en"><a class="skip" href="#main">Skip to content / 本文へスキップ</a>
 <header><a class="brand" href="index.html"><span aria-hidden="true">●</span> One Heart Japan</a>
 <nav aria-label="Main">{nav}</nav>
 <button class="lang" id="lang" type="button" lang="ja">日本語</button></header>
@@ -34,8 +34,8 @@ def shell(fn, title, body):
 <p><a class="share" id="line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Foneheartjapan.com%2F' + fn + '">LINE<span class="en"> share</span><span class="ja">で送る</span></a></p>
 </main>
 <footer><p class="en">One Heart Japan, from Ohio, the Heart of America, to the Heart of Japan. Built by Travis Vought, a U.S. Marine veteran who lived in Japan. Every listing links its sources and the date checked. Corrections or a place to add: travis@vethomeguard.org</p>
-<p class="ja">One Heart Japan：アメリカのハート・オハイオ州から日本のハートへ。日本在住経験のある米海兵隊退役軍人トラビス・ヴォートが運営。掲載情報はすべて出典と確認日付き。訂正・掲載のご連絡：travis@vethomeguard.org</p>
-<p><a href="https://travisvought.com">travisvought.com</a> · <a href="https://guide.vethomeguard.org"><span class="en">Veterans guide</span><span class="ja">退役軍人ガイド</span></a> · <a href="https://mobilitytalk.org"><span class="en">Accessible travel (Mobility Talk)</span><span class="ja">バリアフリー情報</span></a> · <a href="https://yogamomtalk.com"><span class="en">Mothers and families</span><span class="ja">ママと家族</span></a> · <a href="https://earthrules.org"><span class="en">Life skills (Earth Rules)</span><span class="ja">生活の知恵</span></a> · <a href="https://ninas-map.com"><span class="en">Native resources (Nina's Map)</span><span class="ja">先住民の情報</span></a></p></footer>
+<p class="ja">One Heart Japan：アメリカのハート、オハイオ州から日本の心へ。日本在住経験のある米海兵隊退役軍人トラビス・ヴォートが運営。掲載情報はすべて出典と確認日付き。訂正・掲載のご依頼はこちらへ：travis@vethomeguard.org</p>
+<p><a href="https://travisvought.com">travisvought.com</a> · <a href="https://guide.vethomeguard.org"><span class="en">Veterans guide</span><span class="ja">退役軍人ガイド</span></a> · <a href="https://mobilitytalk.org"><span class="en">Accessible travel (Mobility Talk)</span><span class="ja">バリアフリー旅行情報</span></a> · <a href="https://yogamomtalk.com"><span class="en">Mothers and families</span><span class="ja">ママと家族のための情報</span></a> · <a href="https://earthrules.org"><span class="en">Life skills (Earth Rules)</span><span class="ja">生活の知恵</span></a> · <a href="https://ninas-map.com"><span class="en">Native resources (Nina's Map)</span><span class="ja">アメリカ先住民の情報</span></a></p></footer>
 </body></html>
 '''
 
@@ -65,9 +65,9 @@ def listing(places):
 def generated():
     P = DATA['places']
     out = {}
-    body = ['<h1><span class="en">Directory</span><span class="ja">ディレクトリ</span></h1>',
+    body = ['<h1><span class="en">Directory</span><span class="ja">掲載一覧</span></h1>',
             '<p class="en">Every place with its real address and the sources it came from. Know one we should add? Email travis@vethomeguard.org.</p>',
-            '<p class="ja">すべて実際の住所と出典付き。掲載希望・情報提供は travis@vethomeguard.org まで。</p>']
+            '<p class="ja">すべて実在の住所と出典を記載しています。掲載希望・情報提供は travis@vethomeguard.org までご連絡ください。</p>']
     for r, (en, ja) in REGION.items():
         rp = [p for p in P if p['region'] == r]
         body.append(f'<h2><span class="en">{en}</span><span class="ja">{ja}</span> <span class="count">({len(rp)})</span></h2>')
@@ -98,7 +98,7 @@ def map_page():
     total = len(DATA['places'])
     body = f"""<h1><span class="en">Map</span><span class="ja">地図</span></h1>
 <p class="en">{len(pts)} of {total} places are pinned so far. A pin goes on only when we have coordinates for the real street address, never a city center; every other place has a Map link on its card in the <a href="directory.html">directory</a>.</p>
-<p class="ja">{total}件中{len(pts)}件を表示。正確な住所の座標が確認できたものだけをピン留めしています。</p>
+<p class="ja">全{total}件中{len(pts)}件を地図に表示しています。住所から正確な位置を確認できた場所のみ表示しています。</p>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <div id="map" role="region" aria-label="Map of places" style="height:70vh;border-radius:10px;border:1px solid #e5e1d8"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -111,7 +111,7 @@ var ok=g.filter(function(x){{return x[1]>100;}});if(ok.length)m.fitBounds(ok,{{p
 var btn=document.createElement('p');btn.innerHTML='<button type="button" class="lang" id="ohio-view">Show Ohio / オハイオを表示</button> <button type="button" class="lang" id="oki-view">Show Okinawa / 沖縄を表示</button>';document.getElementById('map').before(btn);
 document.getElementById('ohio-view').onclick=function(){{var o=g.filter(function(x){{return x[1]<0;}});if(o.length)m.fitBounds(o,{{padding:[30,30]}});}};document.getElementById('oki-view').onclick=function(){{if(ok.length)m.fitBounds(ok,{{padding:[30,30]}});}};
 </script>
-<h2><span class="en">Pinned places</span><span class="ja">ピン留めした場所</span></h2>
+<h2><span class="en">Pinned places</span><span class="ja">地図に表示している場所</span></h2>
 <ul>""" + ''.join(f'<li><a href="directory.html#{p["id"]}">{e(p["n"])}</a> ({e(p["c"])})</li>' for p in pts) + '</ul>'
     return body
 

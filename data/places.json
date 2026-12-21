@@ -110,7 +110,7 @@
    "lat": 40.11141,
    "lon": -83.02717,
    "about": "Saturday supplementary school (hoshūkō) for children of Japanese families, founded in 1980 by Japanese parents in central Ohio. Address listed is the school office.",
-   "about_ja": "1980年に中央オハイオの日本人保護者が設立した土曜日の補習授業校。住所は事務所。",
+   "about_ja": "1980年にセントラル・オハイオの日本人保護者が設立した土曜日の補習授業校。住所は事務所。",
    "sources": [
     {
      "label": "Wikidata Q97216986",
@@ -138,7 +138,7 @@
    "web": "https://www.honda.com/heritage-center",
    "founded": "2014",
    "about": "Honda's museum at its U.S. manufacturing hub, across the street from the Marysville Auto Plant. In 1982 the Accord built there became the first car from a Japanese maker produced in the U.S. Honda says the museum also opens the fourth Saturday of each month, 9 a.m. to noon, starting April 25, 2026; check weekday visits on its site.",
-   "about_ja": "マリーズビル四輪工場の向かいにあるホンダの博物館。1982年、ここで日本メーカー初の米国生産車アコードが誕生。",
+   "about_ja": "メアリズビル四輪工場の向かいにあるホンダの博物館。1982年、ここで日本メーカー初の米国生産車アコードが誕生。",
    "sources": [
     {
      "label": "Honda: Heritage Center",
@@ -216,7 +216,7 @@
   {
    "id": "dojo-cuyahoga",
    "name": "Cuyahoga Karate Isshinryu Dojo",
-   "name_ja": "カイヤホガ空手 一心流道場",
+   "name_ja": "カヤホガ空手 一心流道場",
    "category": "isshinryu",
    "region": "ohio",
    "address": "1923 Bailey Road, Cuyahoga Falls, OH 44221",
@@ -502,7 +502,7 @@
    "address_ja": "沖縄県豊見城市豊見城236",
    "phone": "098-850-4055",
    "about": "Tunnels where Rear Admiral Minoru Ota and his men made their last stand in 1945. 9:00–17:00 (last admission 16:30), open daily. Admission ¥600 adults, ¥300 ages 6–15 per the island guide. An older listing gives 098-859-6123.",
-   "about_ja": "1945年、大田実少将らが最後を迎えた地下壕。9:00〜17:00、無休。",
+   "about_ja": "1945年、大田実少将らが最期を迎えた地下壕。9:00〜17:00、無休。",
    "sources": [
     {
      "label": "Okinawa Island Guide: historic spots",
@@ -694,7 +694,7 @@
    "region": "usa",
    "address": "47705 West Road, Suite B-104, Wixom, MI 48393",
    "about": "Isshin-ryū school listed among OIKKA member schools.",
-   "about_ja": "一心流空手道場。指導者：Sensei Kim Sveska",
+   "about_ja": "一心流空手道場。指導者：Kim Sveska 先生",
    "sources": [
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
@@ -744,7 +744,7 @@
    "region": "usa",
    "address": "1132 East Chocolate Avenue, Hershey, PA 17033",
    "about": "Isshin-ryū club listed among OIKKA member schools.",
-   "about_ja": "一心流空手道場。指導者：Master Bob Hanula",
+   "about_ja": "一心流空手道場。指導者：Bob Hanula 師範",
    "sources": [
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
@@ -763,7 +763,7 @@
    "region": "usa",
    "address": "970 Isabel Drive, Lebanon, PA 17042",
    "about": "Isshin-ryū school listed among OIKKA member schools.",
-   "about_ja": "一心流空手道場。指導者：Hanshi John Devine",
+   "about_ja": "一心流空手道場。指導者：John Devine 範士",
    "sources": [
     {
      "label": "Okinawa Isshinryu Karate Kobudo Association: member schools",
@@ -1040,7 +1040,7 @@
    "address": "2-1-13 Kinaka, Uruma City, Okinawa, Japan",
    "address_ja": "沖縄県うるま市喜仲2-1-13",
    "about": "Headquarters address of the IWKA as listed on its dojo page, under Master Kichiro Shimabuku, 10th dan, son of the founder. Kinaka, then Chan village, is where Shimabuku Tatsuo was born and taught. Contact before visiting.",
-   "about_ja": "一心流世界空手協会の本部（キチロー島袋範士十段）。喜仲は創始者・島袋龍夫の生地。訪問前に連絡を。",
+   "about_ja": "一心流世界空手協会の本部（島袋キチロー範士十段）。喜仲は創始者・島袋龍夫の生地。訪問前に連絡を。",
    "sources": [
     {
      "label": "ISJA / IWKA dojo list",
@@ -1056,7 +1056,7 @@
   {
    "id": "his-la",
    "name": "H.I.S. International Tours (Los Angeles)",
-   "name_ja": "エイチ・アイ・エス ロサンゼルス",
+   "name_ja": "H.I.S. ロサンゼルス支店",
    "category": "travel",
    "region": "usa",
    "address": "2130 Sawtelle Boulevard, Suite 201, Los Angeles, CA 90025",
@@ -1365,7 +1365,7 @@
    "region": "okinawa",
    "address": "Kouri, Nakijin-son, Kunigami-gun, Okinawa 905-0406, Japan",
    "about": "The 1,960-meter bridge from Yagaji Island to Kouri Island, with beaches and Heart Rock, near Churaumi Aquarium.",
-   "about_ja": "全長1,960mの橋で結ばれた島。ハートロック。",
+   "about_ja": "全長1,960mの古宇利大橋で本島側とつながる島。ハートロックで有名。",
    "sources": [
     {
      "label": "WAmazing: best things to do in Okinawa",
@@ -1575,7 +1575,7 @@
   {
    "id": "coco-1557",
    "name": "CoCo Ichibanya Okinawa Chatan Hamby",
-   "name_ja": "カレーハウスCoCo壱番屋 沖縄北谷ハンビー店",
+   "name_ja": "CoCo壱番屋 沖縄北谷ハンビー店",
    "category": "food",
    "region": "okinawa",
    "address": "1-10-3 Kitamae, Chatan-cho, Nakagami-gun, Okinawa 904-0117",
@@ -1656,7 +1656,7 @@
   {
    "id": "coco-1815",
    "name": "CoCo Ichibanya Naha Ameku",
-   "name_ja": "カレーハウスCoCo壱番屋 那覇天久店",
+   "name_ja": "カレーハウスCoCo壱番屋 那覇天久店店",
    "category": "food",
    "region": "okinawa",
    "address": "1-28 Ameku, Naha City, Okinawa 900-0005",
@@ -1683,7 +1683,7 @@
   {
    "id": "coco-1877",
    "name": "CoCo Ichibanya Itoman Shiohira",
-   "name_ja": "カレーハウスCoCo壱番屋 糸満潮平店",
+   "name_ja": "カレーハウスCoCo壱番屋 糸満店潮平店",
    "category": "food",
    "region": "okinawa",
    "address": "770-1 Shiohira, Itoman City, Okinawa 901-0302",
@@ -4358,7 +4358,7 @@
    "email": "withyou@his-usa.com",
    "web": "https://www.his-usa.com/",
    "about": "New York office of H.I.S. International Tours.",
-   "about_ja": "H.I.S.ニューヨーク支店。",
+   "about_ja": "格安旅行で知られるH.I.S.のニューヨーク支店。日本行き格安航空券。",
    "sources": [
     {
      "label": "Japan National Tourism Organization USA: tour companies",
