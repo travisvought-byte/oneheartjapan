@@ -8,6 +8,7 @@ NAV = [('ohio.html', 'Ohio &amp; Japan', 'オハイオと日本'), ('okinawa.htm
        ('know.html', 'Know before you go', '渡航前に')]
 CAT = {'community': ('🤝', 'Community groups', '交流団体'), 'school': ('🏫', 'Schools and language', '学校・日本語'),
        'visit': ('📍', 'Places to visit', '見どころ'), 'government': ('🏛️', 'Government offices', '公的機関'),
+       'garden': ('🌸', 'Japanese gardens', '日本庭園'), 'history': ('🕊️', 'History and peace memorials', '歴史・平和祈念'),
        'isshinryu': ('🥋', 'Isshin-ryū and karate', '一心流・空手')}
 REGION = {'ohio': ('Ohio, the Heart of America', 'オハイオ州（アメリカのハート）'), 'okinawa': ('Okinawa', '沖縄')}
 e = html.escape
