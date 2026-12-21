@@ -15740,9 +15740,7 @@
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡本部町山川638-5",
    "phone": "0980-48-2664",
-   "hours": "8:30-13:00. Closed Wednesdays and some holidays. Parking for 20 cars.",
-   "lat": 26.6855164,
-   "lon": 127.8863346
+   "hours": "8:30-13:00. Closed Wednesdays and some holidays. Parking for 20 cars."
   },
   {
    "id": "motobu-motobu-soba",
@@ -17126,28 +17124,6 @@
    "hours": "9:00-17:00; irregular closures (Jan 1-3, Ukui of Obon)",
    "lat": 26.129596499651495,
    "lon": 127.75904831526266
-  },
-  {
-   "id": "kiboriya-woodworking",
-   "name": "Kiboriya Woodworking Studio",
-   "name_ja": "木工房 木彫屋",
-   "category": "shopping",
-   "region": "okinawa",
-   "address": "91 Fusato, Tamagusuku, Nanjo, Okinawa",
-   "about": "Family-run studio making furniture, clocks and accessories from Okinawa-grown wood.",
-   "about_ja": "森長さん一家が営む工房。沖縄の木を使った家具や時計、アクセサリーを作っています。",
-   "sources": [
-    {
-     "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
-     "url": "https://www.kankou-nanjo.okinawa/buy/129/"
-    }
-   ],
-   "checked": "2026-12-21",
-   "address_ja": "南城市玉城字富里91",
-   "phone": "098-948-7008",
-   "hours": "10:00-18:00; open daily",
-   "lat": 26.14319259908473,
-   "lon": 127.76780781526294
   },
   {
    "id": "atelier-hoshino-umi",
