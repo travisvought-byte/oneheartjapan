@@ -2506,13 +2506,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 3259, Oakgrove, Oak Heights, Highland Charter Township, Oakland County, Michigan, 48356, United States",
+     "url": "https://www.openstreetmap.org/way/8719486"
     }
    ],
    "checked": "2026-12-21",
    "phone": "248-807-8991",
    "web": "https://forgemartialartsacademy.com",
    "instructor": "Coy D Hall Jr.",
-   "state": "MI"
+   "state": "MI",
+   "lat": 42.6695086,
+   "lon": -83.6104049
   },
   {
    "id": "mt-bozeman-karate",
@@ -3051,11 +3057,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 3816, Oakland Drive, Oakland, Knoxville, Knox County, East Tennessee, Tennessee, 37918, United States",
+     "url": "https://www.openstreetmap.org/way/19524381"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Willie Wilson",
-   "state": "TN"
+   "state": "TN",
+   "lat": 36.034019,
+   "lon": -83.912707
   },
   {
    "id": "tn-kelly-s-heroes",
@@ -3070,11 +3082,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 200, East Main Street, Rogersville Central Business District, Rogersville, Hawkins County, East Tennessee, Tennessee, 37857, United States",
+     "url": "https://www.openstreetmap.org/way/955086793"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Kelly Markham",
-   "state": "TN"
+   "state": "TN",
+   "lat": 36.407242,
+   "lon": -83.005373
   },
   {
    "id": "tn-lewis-school-of-isshin-ryu-karate",
@@ -3089,11 +3107,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 8215, Foxworth Trail, Mayview Heights - Windstone, Powell, Knox County, East Tennessee, Tennessee, 37849, United States",
+     "url": "https://www.openstreetmap.org/way/19548848"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Jerry M. Lewis",
-   "state": "TN"
+   "state": "TN",
+   "lat": 36.059634,
+   "lon": -84.011268
   },
   {
    "id": "tn-maryville-isshin-ryu-karate-school",
@@ -3108,11 +3132,17 @@
     {
      "label": "IIKA dojo directory",
      "url": "https://www.iika.org/iika-dojo-directory/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1537, Dalton Street, East Springbrook, Springbrook, Duncan, Alcoa, Blount County, East Tennessee, Tennessee, 37701, United States",
+     "url": "https://www.openstreetmap.org/way/19404560"
     }
    ],
    "checked": "2026-12-21",
    "instructor": "Master Pete Simmons",
-   "state": "TN"
+   "state": "TN",
+   "lat": 35.798577,
+   "lon": -83.977249
   },
   {
    "id": "tn-maryville-martial-arts",
@@ -3760,9 +3790,15 @@
     {
      "label": "Breakfast With Nick (2023)",
      "url": "https://breakfastwithnick.com/2023/10/25/best-ramen-columbus-ohio/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Hiro Ramen & Tea, 4800, Sawmill Road, Columbus, Franklin County, Ohio, 43017",
+     "url": "https://www.openstreetmap.org/way/233811983"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.0671635,
+   "lon": -83.0925722
   },
   {
    "id": "oh-daruma-cincy",
@@ -3785,11 +3821,17 @@
     {
      "label": "WCPO (lists 32 E Court St)",
      "url": "https://www.wcpo.com/money/local-business-news/man-behind-kaze-embers-sen-and-kiki-brings-unique-japanese-convenience-store-to-court-street-plaza"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Daruma, 31, East Court Street, Cincinnati, Hamilton County, Ohio",
+     "url": "https://www.openstreetmap.org/node/12299631286"
     }
    ],
    "checked": "2026-12-21",
    "web": "https://instagram.com/darumacincy",
-   "hours": "Tue-Fri 11am-6pm (CityBeat, May 2024)"
+   "hours": "Tue-Fri 11am-6pm (CityBeat, May 2024)",
+   "lat": 39.1062136,
+   "lon": -84.5131275
   },
   {
    "id": "oh-coco-sakula",
@@ -3812,9 +3854,15 @@
     {
      "label": "MapQuest: Tokyo Oriental Food Shop (same address)",
      "url": "https://startpage.mapquest.com/us/ohio/tokyo-oriental-food-shop-5931469"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 10738, Reading Road, Evendale, Hamilton County, Ohio, 45241 (street address)",
+     "url": "https://www.openstreetmap.org/way/553004950"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.2617181,
+   "lon": -84.4171074
   },
   {
    "id": "oh-kiki-clifton",
@@ -3829,10 +3877,16 @@
     {
      "label": "Cincinnati Magazine: Kiki in Clifton",
      "url": "https://www.cincinnatimagazine.com/article/kiki-is-still-serving-up-top-notch-japanese-dishes-in-new-clifton-location/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Kiki, 358, Ludlow Avenue, Clifton, Cincinnati, Hamilton County, Ohio, 45220",
+     "url": "https://www.openstreetmap.org/node/1800676672"
     }
    ],
    "checked": "2026-12-21",
-   "phone": "(513) 706-8902"
+   "phone": "(513) 706-8902",
+   "lat": 39.1439604,
+   "lon": -84.5217548
   },
   {
    "id": "oh-cam-cleveland",
@@ -3851,9 +3905,15 @@
     {
      "label": "DadCooksDinner Akron markets",
      "url": "https://www.dadcooksdinner.com/ethnic-and-gourmet-markets-in-akron/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: CAM Asia Supermarket, 21200, Miles Road, North Randall, Cuyahoga County, Ohio, 44128",
+     "url": "https://www.openstreetmap.org/node/8795743849"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.4267119,
+   "lon": -81.5291997
   },
   {
    "id": "oh-park-to-shop",
@@ -3872,10 +3932,16 @@
     {
      "label": "Cleveland LocalWiki",
      "url": "https://localwiki.org/cleveland/Park_To_Shop"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 1580, East 30th Street, Asiatown, Cleveland, Cuyahoga County, Ohio, 44114 (street address)",
+     "url": "https://www.openstreetmap.org/way/11809660"
     }
    ],
    "checked": "2026-12-21",
-   "phone": "(216) 781-3388"
+   "phone": "(216) 781-3388",
+   "lat": 41.508971,
+   "lon": -81.669568
   },
   {
    "id": "oh-asian-food-market-cf",
@@ -3890,9 +3956,15 @@
     {
      "label": "DadCooksDinner Akron markets",
      "url": "https://www.dadcooksdinner.com/ethnic-and-gourmet-markets-in-akron/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 2419, State Road, Cuyahoga Falls, Summit County, Ohio, 44223 (street address)",
+     "url": "https://www.openstreetmap.org/way/267611601"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 41.1398569,
+   "lon": -81.5084377
   },
   {
    "id": "oh-ninja-ramen",
@@ -3907,9 +3979,15 @@
     {
      "label": "MapQuest listing",
      "url": "https://www.mapquest.com/us/ohio/ninja-ramen-646185109"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 375, National Road, Englewood, Montgomery County, Ohio, 45322 (street address)",
+     "url": "https://www.openstreetmap.org/way/19189379"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 39.8740125,
+   "lon": -84.2995427
   },
   {
    "id": "blue-cave-cape-maeda",
@@ -3928,10 +4006,16 @@
     {
      "label": "MCCS Okinawa - Dive Sites (Maeda Point, Maeda Flats)",
      "url": "https://www.okinawa.usmc-mccs.org/shopping-services/tsunami-scuba/dive-sites"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 青の洞窟 (Blue Cave entrance), 山田, 恩納村, 国頭郡, 沖縄県, 904-0416",
+     "url": "https://www.openstreetmap.org/node/5885062932"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "〒904-0417 沖縄県国頭郡恩納村真栄田469-1"
+   "address_ja": "〒904-0417 沖縄県国頭郡恩納村真栄田469-1",
+   "lat": 26.4427718,
+   "lon": 127.7734977
   },
   {
    "id": "kerama-islands-national-park",
@@ -3965,12 +4049,18 @@
     {
      "label": "Zamami English Guide - Ferries",
      "url": "https://zamamienglishguide.com/ferries"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: とまりん (Tomari Port terminal), 国道58号, 前島三丁目, 那覇市, 沖縄県, 900-8585",
+     "url": "https://www.openstreetmap.org/way/53652748"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "那覇市 泊港",
    "phone": "098-868-4567",
-   "web": "https://zamamienglishguide.com/ferries"
+   "web": "https://zamamienglishguide.com/ferries",
+   "lat": 26.2237073,
+   "lon": 127.6838423
   },
   {
    "id": "tokashiki-sea-turtle-snorkel",
@@ -3989,12 +4079,18 @@
     {
      "label": "Ministry of the Environment - Keramashoto press kit",
      "url": "https://www.env.go.jp/nature/mankitsu-project/pdf/presskit/EN/presskit_34kerama-shotou_EN.pdf"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 阿波連ビーチ (Aharen Beach), 阿波連, 渡嘉敷村, 島尻郡, 沖縄県",
+     "url": "https://www.openstreetmap.org/relation/6982081"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "渡嘉敷村 阿波連ビーチ",
    "phone": "098-896-4522 (Islands Trip)",
-   "web": "https://www.japan.travel/national-parks/wildlife/reptiles-and-amphibians/snorkeling-with-sea-turtles-around-tokashikijima-island"
+   "web": "https://www.japan.travel/national-parks/wildlife/reptiles-and-amphibians/snorkeling-with-sea-turtles-around-tokashikijima-island",
+   "lat": 26.169127,
+   "lon": 127.3472413
   },
   {
    "id": "whale-watching-okinawa",
@@ -4036,11 +4132,17 @@
     {
      "label": "Zentacle - Sunabe Seawall reviews",
      "url": "https://www.zentacle.com/Beach/1397/sunabe-seawall"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 宮城海岸 Miyagi Coast (seawall viewpoint), 宮城, 北谷町, 中頭郡, 沖縄県, 904-0113",
+     "url": "https://www.openstreetmap.org/node/5885062661"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡北谷町砂辺 護岸沿い",
-   "web": "https://www.okinawa.usmc-mccs.org/shopping-services/tsunami-scuba/dive-sites"
+   "web": "https://www.okinawa.usmc-mccs.org/shopping-services/tsunami-scuba/dive-sites",
+   "lat": 26.3291466,
+   "lon": 127.743983
   },
   {
    "id": "busena-marine-park",
@@ -4055,12 +4157,18 @@
     {
      "label": "Japan Travel by GLT - Busena Marine Park",
      "url": "https://www.gltjp.com/en/directory/item/13652/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 海中展望塔 (Undersea Observatory), 国道58号, 喜瀬, 名護市, 沖縄県, 905-0026",
+     "url": "https://www.openstreetmap.org/node/3990124127"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒905-0026 沖縄県名護市喜瀬1744-1",
    "phone": "0980-52-3379",
-   "web": "https://www.busena-marinepark.com/sp/sp_english/glassboat/index.html"
+   "web": "https://www.busena-marinepark.com/sp/sp_english/glassboat/index.html",
+   "lat": 26.5423774,
+   "lon": 127.930305
   },
   {
    "id": "gesashi-mangrove-kayak",
@@ -4075,11 +4183,17 @@
     {
      "label": "JNTO - Yanbaru Mangrove Kayaking",
      "url": "https://www.japan.travel/en/spot/527/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 慶佐次湾のヒルギ林 (Gesashi Bay mangroves), 国道331号, 慶佐次, 東村, 国頭郡, 沖縄県, 905-1206",
+     "url": "https://www.openstreetmap.org/node/4424483193"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡東村慶佐次53",
-   "web": "https://www.japan.travel/en/spot/527/"
+   "web": "https://www.japan.travel/en/spot/527/",
+   "lat": 26.6058938,
+   "lon": 128.1417912
   },
   {
    "id": "tsunami-scuba-foster",
@@ -4197,12 +4311,18 @@
     {
      "label": "Highlighting Japan (Government of Japan), Nov 2025: Makishi Public Market",
      "url": "https://www.gov-online.go.jp/hlj/en/november_2025/november_2025-07.html"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 第一牧志公設市場, 市場中央通り, 松尾二丁目, 那覇市, 沖縄県",
+     "url": "https://www.openstreetmap.org/way/533600878"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県那覇市松尾2-10-1",
    "phone": "098-867-6560",
-   "hours": "8:00-21:00; closed 4th Sunday (except December), New Year's Day, Lunar New Year, Lunar Obon and other days"
+   "hours": "8:00-21:00; closed 4th Sunday (except December), New Year's Day, Lunar New Year, Lunar Obon and other days",
+   "lat": 26.2145462,
+   "lon": 127.6882881
   },
   {
    "id": "yanbaru-world-heritage",
@@ -4252,10 +4372,16 @@
     {
      "label": "One Day Away Travel – Best hikes in Okinawa",
      "url": "https://onedayawaytravel.com/?p=4624"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 比地大滝 (Hiji Falls), 国頭村, 国頭郡, 沖縄県, 905-1414",
+     "url": "https://www.openstreetmap.org/node/4407560190"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡国頭村字比地781-1"
+   "address_ja": "沖縄県国頭郡国頭村字比地781-1",
+   "lat": 26.7109576,
+   "lon": 128.1854562
   },
   {
    "id": "cape-hedo",
@@ -4274,10 +4400,16 @@
     {
      "label": "Okinawa mytabi – Cape Hedo",
      "url": "https://okinawa-en.mytabi.net/hedomisaki.php"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: 辺戸岬 (Cape Hedo), 国頭村, 国頭郡, 沖縄県, 905-1422",
+     "url": "https://www.openstreetmap.org/node/1094958091"
     }
    ],
    "checked": "2026-12-21",
-   "address_ja": "沖縄県国頭郡国頭村辺戸"
+   "address_ja": "沖縄県国頭郡国頭村辺戸",
+   "lat": 26.8719708,
+   "lon": 128.2656383
   },
   {
    "id": "daisekirinzan-asmui",
@@ -4296,12 +4428,18 @@
     {
      "label": "One Day Away Travel – Best hikes in Okinawa",
      "url": "https://onedayawaytravel.com/?p=4624"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: やんばる国立公園 大石林山 (park entrance sign), 国道58号, 辺戸, 国頭村, 沖縄県, 905-1422",
+     "url": "https://www.openstreetmap.org/node/9740542955"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒905-1422 沖縄県国頭郡国頭村宜名真1241",
    "phone": "0980-41-8117",
-   "web": "http://www.sekirinzan.com"
+   "web": "http://www.sekirinzan.com",
+   "lat": 26.8614069,
+   "lon": 128.2512237
   },
   {
    "id": "kuina-no-mori",
@@ -7667,6 +7805,259 @@
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡今帰仁村古宇利"
+  },
+  {
+   "id": "heiwa-dori",
+   "name": "Heiwa-dori Shopping Arcade",
+   "name_ja": "平和通り",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "Off Kokusai-dori, Naha City, Okinawa (no street address given in source)",
+   "about": "A 336-meter covered shopping street branching off Kokusai-dori, with about 200 shops selling souvenirs, clothing, snacks and sweets.",
+   "about_ja": "国際通りから続く全長約336mのアーケード商店街。お土産、衣料品、お菓子などを扱う約200店が並びます。",
+   "sources": [
+    {
+     "label": "GPSmyCity: Heiwadori",
+     "url": "https://www.gpsmycity.com/attractions/heiwadori-62390.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市（国際通りから入る）"
+  },
+  {
+   "id": "sakaemachi-market",
+   "name": "Sakaemachi Market",
+   "name_ja": "栄町市場",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "Asato, Naha City, Okinawa (no street number or postal code in source)",
+   "about": "A Showa-era market by Asato Station: everyday groceries and goods by day, a lively retro bar district at night.",
+   "about_ja": "ゆいレール安里駅すぐの昭和レトロな市場。昼は日用品や食料品、夜はせんべろの飲み屋街としてにぎわいます。",
+   "sources": [
+    {
+     "label": "Enjoy Okinawa (Cerulean Blue): Sakaemachi Market",
+     "url": "https://enjoyokinawa.cerulean-blue.co.jp/en/tourism/39"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市安里",
+   "hours": "Varies by shop"
+  },
+  {
+   "id": "depot-island",
+   "name": "Depot Island (Mihama American Village)",
+   "name_ja": "デポアイランド（美浜アメリカンビレッジ）",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "9-1 Mihama, Chatan, Okinawa (postal code not given)",
+   "about": "Seaside shopping complex in Mihama American Village, Chatan, known for imported goods, food and live music venues; the area is busiest in the evening by the sunset seawall.",
+   "about_ja": "北谷町美浜アメリカンビレッジの海沿いのショッピングエリア。輸入雑貨、グルメ、ライブハウスが集まります。",
+   "sources": [
+    {
+     "label": "Okinawa MICE (OCVB): Depot Island",
+     "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-244/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町美浜9-1",
+   "phone": "098-926-3322 (directly managed stores)",
+   "web": "http://www.depot-island.co.jp",
+   "hours": "Varies by shop, generally from 10:00"
+  },
+  {
+   "id": "ashibinaa",
+   "name": "Okinawa Outlet Mall Ashibinaa",
+   "name_ja": "沖縄アウトレットモール あしびなー",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1-188 Toyosaki, Tomigusuku City, Okinawa 901-0225",
+   "about": "Okinawa's first outlet mall, near Toyosaki Seaside Park and about 15 minutes from Naha Airport, with around 100 mostly fashion and sportswear brands at discount.",
+   "about_ja": "沖縄県初のアウトレットモール。豊崎海浜公園の近く、那覇空港から車で約15分。ファッション・スポーツ系を中心に約100ブランド。",
+   "sources": [
+    {
+     "label": "Japan Guide by GLT (Ashibinaa)",
+     "url": "https://www.gltjp.com/en/directory/item/14433"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-0225 沖縄県豊見城市豊崎1-188",
+   "phone": "0120-15-1427",
+   "web": "https://www.ashibinaa.com/",
+   "hours": "10:00-20:00, open year-round"
+  },
+  {
+   "id": "parco-city",
+   "name": "SAN-A Urasoe West Coast PARCO CITY",
+   "name_ja": "サンエー浦添西海岸 PARCO CITY",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "3-1-1 Irijima, Urasoe City, Okinawa 901-2123",
+   "about": "Large shopping complex run by PARCO and SAN-A on Urasoe's west coast, with about 250 stores and restaurants and ocean views.",
+   "about_ja": "浦添の西海岸に建つ、パルコとサンエーの大型商業施設。海を望む約250の店舗・レストラン。",
+   "sources": [
+    {
+     "label": "Japan Guide by GLT (PARCO CITY)",
+     "url": "https://www.gltjp.com/en/directory/item/16778/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2123 沖縄県浦添市西洲3-1-1",
+   "phone": "098-871-1120",
+   "web": "https://www.parcocity.jp/",
+   "hours": "10:00-22:00 daily; Restaurant Street 11:00-22:00"
+  },
+  {
+   "id": "aeon-rycom",
+   "name": "AEON MALL Okinawa Rycom",
+   "name_ja": "イオンモール沖縄ライカム",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1 Raikamu, Kitanakagusuku-son, Nakagami-gun, Okinawa 901-2306",
+   "about": "Five-story resort-style mall opened in 2015 with about 220 shops, dining and entertainment, including a large aquarium tank.",
+   "about_ja": "2015年開業の5階建てリゾート型モール。約220の専門店・飲食店があり、館内には大水槽も。",
+   "sources": [
+    {
+     "label": "Japan Guide by GLT (AEON MALL Okinawa Rycom)",
+     "url": "https://www.gltjp.com/en/directory/item/16743/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-2306 沖縄県中頭郡北中城村ライカム1",
+   "phone": "098-930-0425",
+   "web": "https://en.aeonmall.global/mall/okinawarycom-aeonmall/",
+   "hours": "10:00-22:00 daily (stores vary)"
+  },
+  {
+   "id": "gate-2-street",
+   "name": "Gate 2 Street (Koza Gate Street)",
+   "name_ja": "コザゲート通り（ゲート通り）",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "4-1 Uechi, Okinawa City, Okinawa 904-0031",
+   "about": "Street running from Kadena Air Base's Gate 2 to Koza Music Town on Route 330, lined with foreign-run restaurants, shops and live music bars where American and Okinawan culture mix.",
+   "about_ja": "嘉手納基地第2ゲートから国道330号のコザ・ミュージックタウンまで続く通り。外国人経営の飲食店やショップ、ライブバーが並びます。",
+   "sources": [
+    {
+     "label": "Japan Guide by GLT (Koza Gate Street)",
+     "url": "https://cdn.gltjp.com/en/directory/item/13854/"
+    },
+    {
+     "label": "Koza Web: Gate 2 Street",
+     "url": "https://en.kozaweb.jp/featurePages/show/41"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0031 沖縄県沖縄市上地4-1",
+   "web": "https://www.kozaweb.jp/featurePages/show/40"
+  },
+  {
+   "id": "koza-music-town",
+   "name": "Koza Music Town",
+   "name_ja": "コザ・ミュージックタウン",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1-1-1 Uechi, Okinawa City, Okinawa 904-0031",
+   "about": "Music complex at Goya Intersection in Koza, the self-declared City of Music. Houses the Otoichiba concert hall (3F) and the Okinawa City tourist information center, which has free brochures and local souvenirs.",
+   "about_ja": "「音楽のまち」コザの胡屋十字路にある複合施設。3階にライブホール「音市場」、館内に沖縄市観光物産振興協会の案内所（パンフレット・お土産）があります。",
+   "sources": [
+    {
+     "label": "Koza Web: Otoichiba",
+     "url": "https://en.kozaweb.jp/plays/show/359"
+    },
+    {
+     "label": "Japan Guide by GLT (Okinawa City tourism center)",
+     "url": "https://www.gltjp.com/en/directory/item/13822"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0031 沖縄県沖縄市上地1-1-1",
+   "phone": "098-989-5566 (tourist information center inside); Otoichiba hall 098-932-1949",
+   "web": "http://otoichiba.jp",
+   "hours": "Tourist info: Mon-Fri 8:30-19:00, Sat/Sun/holidays 10:00-18:00; closed New Year holidays. Otoichiba hours depend on events."
+  },
+  {
+   "id": "okinawa-zoo",
+   "name": "Okinawa Zoo & Museum",
+   "name_ja": "沖縄こどもの国（沖縄市こどもの国）",
+   "category": "family",
+   "region": "okinawa",
+   "address": "5-7-1 Goya, Okinawa City, Okinawa 904-0021",
+   "about": "Japan's southernmost zoo, with about 150 species plus a hands-on Children's Museum on site.",
+   "about_ja": "日本最南端の動物園。約150種の動物と、体験型のチルドレンズミュージアムがあります。",
+   "sources": [
+    {
+     "label": "Japan Guide by GLT (Okinawa Zoo & Museum)",
+     "url": "https://www.gltjp.com/en/directory/item/13690/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0021 沖縄県沖縄市胡屋5-7-1",
+   "phone": "098-933-4190",
+   "web": "https://www.okzm.jp/information-en/",
+   "hours": "Weekdays 9:30-17:30 (last entry 16:30); weekends/holidays 9:30-21:00 (last entry 20:00). Closed Tuesdays, with exceptions."
+  },
+  {
+   "id": "kariyushi-aquarium",
+   "name": "DMM Kariyushi Aquarium",
+   "name_ja": "DMMかりゆし水族館",
+   "category": "family",
+   "region": "okinawa",
+   "address": "3-35 Toyosaki, Tomigusuku City, Okinawa 901-0225 (inside iias Okinawa Toyosaki)",
+   "about": "Indoor aquarium in the iias Okinawa Toyosaki mall, about 20 minutes from Naha Airport, with a subtropical forest zone, a recreated Okinawan shoreline and a big local-sea tank. Good rainy-day pick.",
+   "about_ja": "那覇空港から車で約20分、iias沖縄豊崎内の屋内型水族館。亜熱帯の森や沖縄の海辺を再現したゾーン、大水槽があり、雨の日にもおすすめ。",
+   "sources": [
+    {
+     "label": "Japan Guide by GLT (DMM Kariyushi Aquarium)",
+     "url": "https://www.gltjp.com/en/directory/item/16149/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-0225 沖縄県豊見城市豊崎3-35（iias沖縄豊崎内）",
+   "phone": "098-996-4844",
+   "web": "https://kariyushi-aquarium.com/en/",
+   "hours": "9:00-19:00 (last entry 18:00); tetote zone 10:00-18:00 (last entry 17:30). Subject to change."
+  },
+  {
+   "id": "neo-park-okinawa",
+   "name": "Neo Park Okinawa",
+   "name_ja": "ネオパークオキナワ",
+   "category": "family",
+   "region": "okinawa",
+   "address": "4607-41 Nago, Nago City, Okinawa 905-0012",
+   "about": "Open-air zoo and botanical garden near central Nago where animals roam habitats grouped by world region.",
+   "about_ja": "名護市にある自然動植物公園。世界の地域ごとに再現したエリアで、動物を間近に見られます。",
+   "sources": [
+    {
+     "label": "Japan Guide by GLT (Neo Park Okinawa)",
+     "url": "https://www.gltjp.com/en/directory/item/13733/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0012 沖縄県名護市名護4607-41",
+   "phone": "0980-52-6348",
+   "web": "https://www.neopark.co.jp/",
+   "hours": "9:30-17:30 (last entry 17:00), open year-round"
+  },
+  {
+   "id": "southeast-botanical-gardens",
+   "name": "Southeast Botanical Gardens",
+   "name_ja": "東南植物楽園",
+   "category": "family",
+   "region": "okinawa",
+   "address": "2146 Chibana, Okinawa City, Okinawa 904-2143",
+   "about": "Botanical garden in Okinawa City with palm-lined avenues, baobab and dragon blood trees, a lotus pond, petting zoos and a restaurant. Winter brings a large light-up.",
+   "about_ja": "沖縄市の植物園。ヤシ並木、バオバブ、リュウケツジュ、ハス池、ふれあい動物コーナー、レストランがあります。冬はイルミネーションも。",
+   "sources": [
+    {
+     "label": "Southeast Botanical Gardens official site",
+     "url": "https://www.southeast-botanical.jp/en/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-2143 沖縄県沖縄市知花2146",
+   "phone": "098-939-2555",
+   "web": "https://www.southeast-botanical.jp/en/",
+   "hours": "9:30-18:00 (last entry 17:30); night admission 17:00-22:00 during the illumination season (late Oct to late May)"
   }
  ]
 }
