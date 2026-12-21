@@ -8066,11 +8066,17 @@
     {
      "label": "OIST list of registered beaches (Okinawa Prefecture notifications, as of 2024-03-19)",
      "url": "https://groups.oist.jp/sites/default/files/imce/u130242/List%20for%20registered%20beach.pdf"
+    },
+    {
+     "label": "Coordinates: Map embedded on official page",
+     "url": "https://kinsunrisebeach.com/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県国頭郡金武町金武10819-4",
-   "web": "https://kinsunrisebeach.com/"
+   "web": "https://kinsunrisebeach.com/",
+   "lat": 26.45976727691997,
+   "lon": 127.94463767542383
   },
   {
    "id": "beach-nirai",
@@ -8521,13 +8527,19 @@
     {
      "label": "Japan Guide by GLT (PARCO CITY)",
      "url": "https://www.gltjp.com/en/directory/item/16778/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official page",
+     "url": "https://www.parcocity.jp/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2123 沖縄県浦添市西洲3-1-1",
    "phone": "098-871-1120",
    "web": "https://www.parcocity.jp/",
-   "hours": "10:00-22:00 daily; Restaurant Street 11:00-22:00"
+   "hours": "10:00-22:00 daily; Restaurant Street 11:00-22:00",
+   "lat": 26.2591639,
+   "lon": 127.6968045
   },
   {
    "id": "aeon-rycom",
@@ -14198,13 +14210,19 @@
     {
      "label": "Uruma City Tourism Association (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/tsuken-island-sea-crews/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official page",
+     "url": "https://sea-crews.com/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市勝連津堅2629-4",
    "phone": "098-978-7008",
    "web": "https://sea-crews.com/",
-   "hours": "8:00-17:00 (last order 16:30); open daily; marine activities closed November to March"
+   "hours": "8:00-17:00 (last order 16:30); open daily; marine activities closed November to March",
+   "lat": 26.254539,
+   "lon": 127.93917100000002
   },
   {
    "id": "umi-cafe-urutama",
@@ -14304,11 +14322,17 @@
     {
      "label": "Visit Okinawa Japan: Chatan",
      "url": "https://visitokinawajapan.com/destinations/okinawa-main-island/central-okinawa-main-island/chatan/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official page",
+     "url": "https://chatantourism.com/spot/fiisherina/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜",
-   "web": "https://chatantourism.com/spot/fiisherina/"
+   "web": "https://chatantourism.com/spot/fiisherina/",
+   "lat": 26.32153968338581,
+   "lon": 127.75247791510326
   },
   {
    "id": "miyagi-coast",
@@ -14323,11 +14347,17 @@
     {
      "label": "Chatan Town Tourism Association (CHATANAVI)",
      "url": "https://chatantourism.com/spot/miyagi-coast/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official page",
+     "url": "https://chatantourism.com/spot/miyagi-coast/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0113 沖縄県北谷町字宮城",
-   "web": "https://chatantourism.com/spot/miyagi-coast/"
+   "web": "https://chatantourism.com/spot/miyagi-coast/",
+   "lat": 26.330198433381895,
+   "lon": 127.74130836510332
   },
   {
    "id": "steak-house-bb",
@@ -15847,13 +15877,19 @@
     {
      "label": "沖縄料理ちぬまん official page",
      "url": "https://www.chinuman.com/motobu.php"
+    },
+    {
+     "label": "Coordinates: Map embedded on official site",
+     "url": "https://www.chinuman.com/motobu.php"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県本部町字石川946-1",
    "phone": "0980-43-6061",
    "web": "https://www.chinuman.com/motobu.php",
-   "hours": "16:00-23:00. Open every day. Parking for 15-20 cars."
+   "hours": "16:00-23:00. Open every day. Parking for 15-20 cars.",
+   "lat": 26.694388,
+   "lon": 127.87980199999998
   },
   {
    "id": "motobu-steakman",
@@ -16631,13 +16667,19 @@
     {
      "label": "Miyakojima Tourism Association (miyako-guide.net, official)",
      "url": "https://miyako-guide.net/spots/spots-2959/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official site",
+     "url": "https://irabu-sta.jp/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県宮古島市伊良部字池間添1092番地1",
    "phone": "0980-78-3778",
    "web": "https://irabu-sta.jp/",
-   "hours": "9:00-18:00, open every day"
+   "hours": "9:00-18:00, open every day",
+   "lat": 24.8111392,
+   "lon": 125.2185239
   },
   {
    "id": "makiyama-observatory",
@@ -16831,11 +16873,17 @@
     {
      "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
      "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_009/index.html"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県糸満市米須1137番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%B3%B8%E6%BA%80%E5%B8%82%E5%AD%97%E7%B1%B3%E9%A0%881137%EF%BC%8D1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県糸満市字米須1137－1（米須（西）交差点付近）",
-   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_009/index.html"
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_009/index.html",
+   "lat": 26.093983,
+   "lon": 127.694191
   },
   {
    "id": "deigo-no-to",
@@ -16869,11 +16917,17 @@
     {
      "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
      "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_012/index.html"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県糸満市真栄里1837番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%B3%B8%E6%BA%80%E5%B8%82%E5%AD%97%E7%9C%9F%E6%A0%84%E9%87%8C1837%EF%BC%8D1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県糸満市字真栄里1837－1（南禅廣寺に隣接）",
-   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_012/index.html"
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_012/index.html",
+   "lat": 26.116564,
+   "lon": 127.686607
   },
   {
    "id": "shoyo-hi",
@@ -16888,12 +16942,18 @@
     {
      "label": "Ministry of Internal Affairs and Communications, war memorial record (FY2013 survey)",
      "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_013/index.html"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県糸満市西崎一丁目1番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%B3%B8%E6%BA%80%E5%B8%82%E8%A5%BF%E5%B4%8E1%EF%BC%8D1%EF%BC%8D1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県糸満市西崎1－1－1（沖縄県立沖縄水産高等学校）",
    "phone": "098-994-3483",
-   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_013/index.html"
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_013/index.html",
+   "lat": 26.136864,
+   "lon": 127.665459
   },
   {
    "id": "kobo-kamiya-pottery",
@@ -17161,13 +17221,19 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/256/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市つきしろ1678番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E3%81%A4%E3%81%8D%E3%81%97%E3%82%8D%EF%BC%91%EF%BC%96%EF%BC%97%EF%BC%98%E2%88%92%EF%BC%98%EF%BC%99"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-1407 沖縄県南城市つきしろ１６７８−８９",
    "phone": "098-917-5850",
    "web": "https://www.instagram.com/okinawasoba.maruchi/",
-   "hours": "11:00〜17:00 / 定休日: 火曜日"
+   "hours": "11:00〜17:00 / 定休日: 火曜日",
+   "lat": 26.161486,
+   "lon": 127.792236
   },
   {
    "id": "soba-shin",
@@ -17182,13 +17248,19 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/258/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市玉城仲村渠600番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E4%BB%B2%E6%9D%91%E6%B8%A0%EF%BC%96%EF%BC%90%EF%BC%90%E2%88%92%EF%BC%91"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0602 沖縄県南城市玉城仲村渠６００−１",
    "phone": "098-949-7547",
    "web": "https://www.facebook.com/okinawasoba.shin/",
-   "hours": "11時30分〜15時 / 定休日: 月.火 （月、火が祝日の場合は営業しております）"
+   "hours": "11時30分〜15時 / 定休日: 月.火 （月、火が祝日の場合は営業しております）",
+   "lat": 26.145351,
+   "lon": 127.795349
   },
   {
    "id": "cafe-waka-waka",
@@ -17203,12 +17275,18 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/259/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市玉城垣花249番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E5%9E%A3%E8%8A%B1249-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城垣花249-1",
    "phone": "090-3796-2389",
-   "hours": "11:00～19:00 / 定休日: 年中無休"
+   "hours": "11:00～19:00 / 定休日: 年中無休",
+   "lat": 26.150686,
+   "lon": 127.792854
   },
   {
    "id": "cafe-lush",
@@ -17244,13 +17322,19 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/261/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市つきしろ1756番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E3%81%A4%E3%81%8D%E3%81%97%E3%82%8D1756-4"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-1407 沖縄県南城市つきしろ1756-4",
    "phone": "070-8506-0238",
    "web": "https://kakinohanasoba.hp.peraichi.com/",
-   "hours": "11:00～15:30 / 定休日: 月曜日"
+   "hours": "11:00～15:30 / 定休日: 月曜日",
+   "lat": 26.161783,
+   "lon": 127.796295
   },
   {
    "id": "mahana-beach-cafe",
@@ -17306,13 +17390,19 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/280/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市玉城親慶原734番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E8%A6%AA%E6%85%B6%E5%8E%9F734-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "901-0608 沖縄県南城市玉城親慶原734-2",
    "phone": "098-975-7360",
    "web": "https://www.instagram.com/neighbors_texmex_okinawa/",
-   "hours": "10:00-19:00（L.O18:50） / 定休日: 火曜日"
+   "hours": "10:00-19:00（L.O18:50） / 定休日: 火曜日",
+   "lat": 26.15567,
+   "lon": 127.779602
   },
   {
    "id": "kaori-sundubu",
@@ -17327,13 +17417,19 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/281/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official site",
+     "url": "https://www.logoskaori.com/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市大里字仲間735",
    "phone": "050-1572-1495",
    "web": "https://www.logoskaori.com/",
-   "hours": "【平日】11:00〜15:00 【金曜日】11:00〜15:00・18:00〜21:30 【土曜日・日曜日】11:00〜21:30 / 定休日: 無し　※月曜日〜木曜日はランチのみ営業しております。"
+   "hours": "【平日】11:00〜15:00 【金曜日】11:00〜15:00・18:00〜21:30 【土曜日・日曜日】11:00〜21:30 / 定休日: 無し　※月曜日〜木曜日はランチのみ営業しております。",
+   "lat": 26.1794083,
+   "lon": 127.7409117
   },
   {
    "id": "agape-shokudo",
@@ -17348,13 +17444,19 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/282/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市佐敷佐敷202番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E4%BD%90%E6%95%B7%E4%BD%90%E6%95%B7202"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市佐敷佐敷202",
    "phone": "098-975-5195",
    "web": "https://www.instagram.com/agape_cafe_restaurant/",
-   "hours": "11:00~15:30（L.O 15:00) / 定休日: 日曜日"
+   "hours": "11:00~15:30（L.O 15:00) / 定休日: 日曜日",
+   "lat": 26.169216,
+   "lon": 127.784325
   },
   {
    "id": "siam-thai",
@@ -17369,12 +17471,18 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/185/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市玉城富里136番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E5%AD%97%E5%AF%8C%E9%87%8C136-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城字富里136-1",
    "phone": "098-948-2057",
-   "hours": "12:00～14:30/18:00～21:00 / 定休日: 月曜日・火曜日"
+   "hours": "12:00～14:30/18:00～21:00 / 定休日: 月曜日・火曜日",
+   "lat": 26.144827,
+   "lon": 127.768311
   },
   {
    "id": "green-hill",
@@ -17389,12 +17497,18 @@
     {
      "label": "Nanjo City official tourism portal (kankou-nanjo.okinawa)",
      "url": "https://www.kankou-nanjo.okinawa/eat/183/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県南城市玉城親慶原29番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%8D%97%E5%9F%8E%E5%B8%82%E7%8E%89%E5%9F%8E%E5%AD%97%E8%A6%AA%E6%85%B6%E5%8E%9F29"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城字親慶原29",
    "phone": "098-948-2103",
-   "hours": "10:30～16:00 / 定休日: 水曜日"
+   "hours": "10:30～16:00 / 定休日: 水曜日",
+   "lat": 26.155579,
+   "lon": 127.786324
   },
   {
    "id": "castle-highlander-uruma",
@@ -17409,13 +17523,19 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/banquet-hallrestaurant-castle-hairanda/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県うるま市天願156番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E5%A4%A9%E9%A1%98%EF%BC%91%EF%BC%95%EF%BC%96%E2%88%92%EF%BC%91"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市天願１５６−１",
    "phone": "098-972-4143",
    "web": "https://www.instagram.com/highlander4143/",
-   "hours": "Front desk 10:00-21:00; lunch 11:00-14:30 (daily lunch buffet); dinner 17:00-22:00 (order from menu). Closed Wednesday and Thursday."
+   "hours": "Front desk 10:00-21:00; lunch 11:00-14:30 (daily lunch buffet); dinner 17:00-22:00 (order from menu). Closed Wednesday and Thursday.",
+   "lat": 26.384199,
+   "lon": 127.85807
   },
   {
    "id": "restaurant-bbr-patisserie-r",
@@ -17430,13 +17550,19 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/restaurant-bbr/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official site",
+     "url": "https://r.gnavi.co.jp/f255900/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市字大田305",
    "phone": "098-973-1234",
    "web": "https://r.gnavi.co.jp/f255900/",
-   "hours": "Lunch 12:00-15:00; dinner 18:30-21:30. Closed Wednesday and Tuesday (irregular)."
+   "hours": "Lunch 12:00-15:00; dinner 18:30-21:30. Closed Wednesday and Tuesday (irregular).",
+   "lat": 26.3519018,
+   "lon": 127.8670219
   },
   {
    "id": "peri-peri-chicken-ishikawa",
@@ -17451,13 +17577,19 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/periperichiken_ishikawa/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県うるま市石川460番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E7%9F%B3%E5%B7%9D460-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "うるま市石川460-1　1F",
    "phone": "098-989-1002",
    "web": "https://lit.link/periperichicken",
-   "hours": "11:00-20:00. Closed the first Wednesday of each month."
+   "hours": "11:00-20:00. Closed the first Wednesday of each month.",
+   "lat": 26.423679,
+   "lon": 127.824326
   },
   {
    "id": "okinawa-subaya-sango-urumarche",
@@ -17476,12 +17608,18 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/okinawasubaya_sango_akamichiten/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県うるま市前原183番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E5%AD%97%E5%89%8D%E5%8E%9F183-2%20%E3%81%86%E3%82%8B%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%95%E3%83%BC%E3%83%89%E3%82%B3%E3%83%BC%E3%83%88%E5%86%85"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "うるま市字前原183-2 うるマルシェフードコート内",
    "web": "https://www.instagram.com/okisuba_sango_akamichi",
-   "hours": "11:00-17:00. Closed on Urumarche's closing days."
+   "hours": "11:00-17:00. Closed on Urumarche's closing days.",
+   "lat": 26.338776,
+   "lon": 127.847054
   },
   {
    "id": "okinawa-subaya-midorimachi",
@@ -17516,12 +17654,18 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/okinawaiidokoya/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県うるま市前原183番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E5%AD%97%E5%89%8D%E5%8E%9F183-2%20%E3%81%86%E3%82%8B%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%95%E3%83%BC%E3%83%89%E3%82%B3%E3%83%BC%E3%83%88%E5%86%85"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "うるま市字前原183-2 うるマルシェフードコート内",
    "web": "https://www.instagram.com/okinawaiidakoya/",
-   "hours": "11:00-17:30. Closed on Urumarche's closing days."
+   "hours": "11:00-17:30. Closed on Urumarche's closing days.",
+   "lat": 26.338776,
+   "lon": 127.847054
   },
   {
    "id": "moana-beach-house-hamahiga",
@@ -17536,13 +17680,19 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/moanabeachhouse/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県うるま市勝連浜14番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E5%8B%9D%E9%80%A3%E6%B5%9C14%E7%95%AA%E5%9C%B0"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市勝連浜14番地",
    "phone": "080-1551-0677",
    "email": "moana06770677@gmail.com",
-   "hours": "11:00-19:00. Irregular closing days."
+   "hours": "11:00-19:00. Irregular closing days.",
+   "lat": 26.324987,
+   "lon": 127.952484
   },
   {
    "id": "churamonsen-ramen-hamahiga",
@@ -17557,12 +17707,18 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/ramen-shop-tyuramonsenn/"
+    },
+    {
+     "label": "Coordinates: GSI address search, lot match: 沖縄県うるま市勝連比嘉90番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E5%8B%9D%E9%80%A3%E6%AF%94%E5%98%89%EF%BC%99%EF%BC%90"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "うるま市勝連比嘉９０",
    "phone": "090-6858-4190",
-   "hours": "11:30-15:00. Closed Monday and Tuesday."
+   "hours": "11:30-15:00. Closed Monday and Tuesday.",
+   "lat": 26.322601,
+   "lon": 127.965729
   },
   {
    "id": "teruma-east-coast-bbq",
@@ -17577,13 +17733,153 @@
     {
      "label": "Uruma City Tourism & Products Association member page (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/eastcoastbbqteruma/"
+    },
+    {
+     "label": "Coordinates: Map embedded on official site",
+     "url": "https://teruma-bbq.com/"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市与那城照間１８６０－１　１F",
    "phone": "098-989-5626",
    "web": "https://teruma-bbq.com/",
-   "hours": "Tue-Fri 10:00-20:00 (last order 18:00); may change or close with season/weather. Closed Monday and New Year holidays (open daily on holidays, Golden Week and July-August)."
+   "hours": "Tue-Fri 10:00-20:00 (last order 18:00); may change or close with season/weather. Closed Monday and New Year holidays (open daily on holidays, Golden Week and July-August).",
+   "lat": 26.33865299082522,
+   "lon": 127.88881705066493
+  },
+  {
+   "id": "histreet-okinawa-city-postwar-culture-museum",
+   "name": "Histreet (Okinawa City Postwar Culture Exhibition Hall)",
+   "name_ja": "沖縄市戦後文化資料展示館ヒストリート",
+   "category": "history",
+   "region": "okinawa",
+   "address": "Tasato Bldg 1F-2F, 2-2-1 Chuo, Okinawa City, Okinawa 904-0004",
+   "about": "Free city-run exhibition hall of photos and objects from postwar Koza, the base town, from 1945 through reversion to Japan in 1972. Run by the city's history editing office.",
+   "about_ja": "基地の街として独自の文化を育んできた戦後のコザを、当時の写真やモノ資料で紹介する市の展示館。戦後から本土復帰までを見つめ直すことを目的としています。入館無料。",
+   "sources": [
+    {
+     "label": "Okinawa City: Histreet facility page",
+     "url": "https://www.city.okinawa.okinawa.jp/k001-003/sportsbunka/hakubutsukan/histreet/233/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0004 沖縄県沖縄市中央2-2-1 タサトビル1F・2F",
+   "phone": "098-929-2922 (Histreet); 098-939-1212 ext. 2273/2274 (City History Editing Office)",
+   "web": "https://www.city.okinawa.okinawa.jp/k001-003/sportsbunka/hakubutsukan/histreet/233/index.html",
+   "hours": "Tue-Sun 10:00-18:00; closed Mondays, national holidays, Irei no Hi (June 23) and the New Year period. Free admission."
+  },
+  {
+   "id": "okinawa-municipal-museum",
+   "name": "Okinawa Municipal Museum (Okinawa City Folk Museum)",
+   "name_ja": "沖縄市立郷土博物館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "Culture Center 3F, 2-19-6 Uechi, Okinawa City, Okinawa 904-0031",
+   "about": "Free city museum of local history, folk culture and nature, run by the Board of Education's cultural properties section. Email kyodhk@city.okinawa.lg.jp. Facebook: facebook.com/okinawa.municipal.museum.",
+   "about_ja": "沖縄市の歴史・民俗・自然を紹介する市立博物館。教育委員会文化財課が運営し、入館は無料です。園田バス停から徒歩2分。",
+   "sources": [
+    {
+     "label": "Okinawa City: museum home",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/index.html"
+    },
+    {
+     "label": "Okinawa City: museum access and hours",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1347.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0031 沖縄県沖縄市上地2-19-6 文化センター3階",
+   "phone": "098-932-6882 (fax 098-933-6218)",
+   "web": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/index.html",
+   "hours": "9:00-17:00; closed Mondays, national holidays, Irei no Hi and Dec 29-Jan 3; closes when a storm warning is issued. Free admission. Parking for 30 cars (microbuses OK, no large buses). Bus: Sonoda stop, 2 min walk."
+  },
+  {
+   "id": "chibana-gusuku",
+   "name": "Chibana Gusuku (Chibana Castle site)",
+   "name_ja": "知花グスク",
+   "category": "history",
+   "region": "okinawa",
+   "address": "Hill northwest of Chibana Crossroads, Chibana, Okinawa City (no street address given by source)",
+   "about": "Small hilltop gusuku sung of in the Omoro Saushi and known as the last stand of the warrior Oni-Ufugushiku. Good for nature walks; the summit lookout views the city, Kadena Air Base and the Ishikawa hills.",
+   "about_ja": "『おもろさうし』にもうたわれ、鬼大城最期の地として知られるグスク。自然観察に適した丘陵で、頂上の展望台からは市内や嘉手納飛行場、石川の山々が一望できます。",
+   "sources": [
+    {
+     "label": "Okinawa Municipal Museum: archaeological sites in Okinawa City",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1139.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄市知花 知花十字路の北西の丘陵",
+   "phone": "098-932-6882 (Okinawa City Cultural Properties Section)",
+   "web": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1139.html#chibana_gusuku"
+  },
+  {
+   "id": "goeku-gusuku-amamikunumui",
+   "name": "Goeku Gusuku / Amamikunumui (national Place of Scenic Beauty)",
+   "name_ja": "越来グスク（アマミクヌムイ）",
+   "category": "history",
+   "region": "okinawa",
+   "address": "Jozen-cho, Okinawa City (site now a park; no street address given by source)",
+   "about": "Okinawa City's only nationally designated cultural property (Place of Scenic Beauty, Oct 16, 2019). The castle hill was lost to development, but the prayer site in the park keeps its memory alive.",
+   "about_ja": "市内唯一の国指定文化財（名勝、令和元年10月16日指定）。丘陵は開発で失われ住宅地や公園になりましたが、公園内の拝所がグスクの記憶を今に伝えています。",
+   "sources": [
+    {
+     "label": "Okinawa Municipal Museum: designated cultural properties",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1576.html"
+    },
+    {
+     "label": "Okinawa Municipal Museum: archaeological sites",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1139.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄市城前町",
+   "phone": "098-932-6882 (Okinawa City Cultural Properties Section)",
+   "web": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1576.html"
+  },
+  {
+   "id": "awase-bijuru",
+   "name": "Awase Bijuru shrine",
+   "name_ja": "泡瀬ビジュル",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "Southeast of Awase intersection, Awase, Okinawa City (no street address given by source)",
+   "about": "City-designated shrine whose sacred object is a stone found floating in the sea. People pray here for safe childbirth, child-raising and safe travel; festivals fall on the 5th day of the 5th lunar month and in the 9th lunar month.",
+   "about_ja": "「海に浮いていた石」を御神体とする市指定文化財の拝所。子安・子育て・旅の安全を祈る参拝者が各地から訪れます。旧暦5月5日と9月に祭りがあります。",
+   "sources": [
+    {
+     "label": "Okinawa Municipal Museum: Awase heritage sites",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1206.html"
+    },
+    {
+     "label": "Okinawa Municipal Museum: designated cultural properties",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1576.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄市泡瀬 泡瀬交差点の南東側",
+   "phone": "098-932-6882 (Okinawa City Cultural Properties Section)",
+   "web": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1206.html"
+  },
+  {
+   "id": "murokawa-gaa-spring",
+   "name": "Murokawa Spring (Murukaa-gaa)",
+   "name_ja": "室川井（ムルカーガー）",
+   "category": "history",
+   "region": "okinawa",
+   "address": "Northeast side of Okinawa City Hall, Goya, Okinawa City (no street address given by source)",
+   "about": "City-designated village spring said never to run dry even in great droughts; rebuilt in 1928 and still honored by the village on the 10th day of the 8th lunar month.",
+   "about_ja": "大干ばつでも枯れなかったと伝わる市指定文化財の井泉。昭和3年に改修され、今も旧暦8月10日に村で拝まれています。",
+   "sources": [
+    {
+     "label": "Okinawa Municipal Museum: Goya and Nakasone heritage sites",
+     "url": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1179.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄市胡屋 沖縄市役所の北東側",
+   "phone": "098-932-6882 (Okinawa City Cultural Properties Section)",
+   "web": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1179.html"
   }
  ]
 }
