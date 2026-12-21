@@ -2401,13 +2401,19 @@
     {
      "label": "WUIKA USA dojos",
      "url": "https://wuikausa.org/dojos"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: Marco's Pizza, 14751, State Road 52, Hudson, Pasco County, Florida, 34669, United States",
+     "url": "https://www.openstreetmap.org/node/5133857863"
     }
    ],
    "checked": "2026-12-21",
    "phone": "727-856-4150",
    "web": "https://ingramsokinawankarate.com",
    "instructor": "John and Cindy Ingram",
-   "state": "FL"
+   "state": "FL",
+   "lat": 28.3307169,
+   "lon": -82.5712509
   },
   {
    "id": "fl-ingram-s-pro-karate-new-port-richey",
