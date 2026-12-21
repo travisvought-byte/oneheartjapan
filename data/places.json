@@ -13884,6 +13884,459 @@
    "phone": "098-989-5740",
    "web": "https://teruma-bbq.com/urutama/",
    "hours": "11:00-17:00 (varies by season); closed Mondays (Tuesday if Monday is a holiday) and year-end holidays"
+  },
+  {
+   "id": "michi-no-eki-kadena",
+   "name": "Michi-no-Eki Kadena (Roadside Station Kadena)",
+   "name_ja": "道の駅かでな",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "1026-3 Yara, Kadena-cho, Nakagami-gun, Okinawa 904-0202",
+   "about": "The only roadside station in Japan next to a U.S. base. A 4th-floor lookout faces Kadena Air Base, a 3rd-floor exhibit room covers Kadena's history with the base, and shops sell local food, produce and souvenirs. Free Wi-Fi, nursing room, bus parking; peace-study guides run by the Kadena Tourism Association.",
+   "about_ja": "米軍基地に隣接する日本で唯一の道の駅。4階展望所から嘉手納基地を一望でき、3階の学習展示室では町の歴史と基地との関わりを学べます。特産品やお土産、グルメも充実。無料Wi-Fi・授乳室・大型バス駐車場あり。",
+   "sources": [
+    {
+     "label": "Michi-no-Eki Kadena official site",
+     "url": "https://michinoeki-kadena.jp"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0202 沖縄県中頭郡嘉手納町屋良1026番地3",
+   "phone": "098-957-5678",
+   "web": "https://michinoeki-kadena.jp"
+  },
+  {
+   "id": "chatan-town-museum",
+   "name": "Chatan Town Museum",
+   "name_ja": "北谷町立博物館",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1-11-1 Ihei, Chatan-cho, Nakagami-gun, Okinawa 904-0102",
+   "about": "Town museum on Chatan's Jomon-era life, history, culture and nature, next to the Irei-baru Site, a national historic site (2010). Curator tours, nature walks and special exhibits. Event parking at Chatan Town Hall, about 10 minutes' walk.",
+   "about_ja": "北谷に暮らした縄文人の生活や自然環境、町の歴史・文化・民俗・自然を展示する博物館。隣接する伊礼原遺跡は2010年に国の史跡に指定。学芸員による展示案内や観察会も開催。",
+   "sources": [
+    {
+     "label": "Chatan Town Museum official site",
+     "url": "https://museum.chatan.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0102 沖縄県中頭郡北谷町伊平一丁目11番1号",
+   "phone": "098-923-0300",
+   "web": "https://museum.chatan.jp/",
+   "hours": "9:00-17:00. Closed Mondays, 4th Thursday, and public holidays (if a Monday holiday, also the next day).",
+   "fax": "098-926-2871"
+  },
+  {
+   "id": "chatan-fisharina",
+   "name": "Chatan Fisharina",
+   "name_ja": "北谷町フィッシャリーナ",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "Mihama, Chatan-cho, Nakagami-gun, Okinawa 904-0115",
+   "about": "Waterfront harbor district on Chatan's west coast, known for sunset views and seaside dining. Source gives district only, no street number.",
+   "about_ja": "西海岸沿いのウォーターフロントエリア。サンセット鑑賞の名所として知られ、海辺のレストランが並びます。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/fiisherina/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Chatan",
+     "url": "https://visitokinawajapan.com/destinations/okinawa-main-island/central-okinawa-main-island/chatan/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜",
+   "web": "https://chatantourism.com/spot/fiisherina/"
+  },
+  {
+   "id": "miyagi-coast",
+   "name": "Miyagi Coast (Sunabe, Chatan)",
+   "name_ja": "宮城海岸（北谷町砂辺）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Miyagi, Chatan-cho, Okinawa 904-0113",
+   "about": "Local favorite shoreline next to Mihama: divers on weekends, surfers when waves are up, ocean-view cafes and sunset crowds. Natural sea, no lifeguards; beginners should join a tour from a nearby dive shop.",
+   "about_ja": "美浜に隣接する砂辺の海岸。週末はダイバー、波が立てばサーファーで賑わい、オーシャンビューのカフェが並ぶ夕陽スポット。自然の海のため、初心者は近隣ダイビングショップのツアー参加がおすすめ。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/miyagi-coast/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0113 沖縄県北谷町字宮城",
+   "web": "https://chatantourism.com/spot/miyagi-coast/"
+  },
+  {
+   "id": "steak-house-bb",
+   "name": "Steak House BB",
+   "name_ja": "ステーキハウスBB",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Depot Island Bldg A 2F, 9-1 Mihama, Chatan-cho, Okinawa 904-0115",
+   "about": "Grain-fed beef steakhouse in American Village's Depot Island; lemon, wasabi and shikuwasa steaks (prices as of Sept 2023 listing).",
+   "about_ja": "アメリカンビレッジ・デポアイランド内のステーキハウス。穀物牛を使用し、レモンステーキやシークヮーサーステーキが人気。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/steak-house-bb/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 北谷町字美浜9-1 デポアイランドA館2F",
+   "phone": "098-936-8234",
+   "web": "https://www.instagram.com/steakhousebb/",
+   "hours": "Lunch 11:30-16:00, dinner 16:00-21:00. Open daily."
+  },
+  {
+   "id": "kaisen-batten",
+   "name": "Kaisen Batten (seafood)",
+   "name_ja": "海鮮 ばってん",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-5-8 Mihama, Chatan-cho, Okinawa 904-0115",
+   "about": "Seafood restaurant in Mihama.",
+   "about_ja": "美浜の海鮮料理店。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/seafood-batten/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 北谷町字美浜2-5-8",
+   "phone": "098-921-7270",
+   "web": "https://kaisenbatten.gorp.jp/",
+   "hours": "Tue-Sun lunch 11:30-14:30 (LO 14:00), dinner 17:00-22:00 (LO 21:00). Closed Mondays."
+  },
+  {
+   "id": "ramen-gadou",
+   "name": "Ramen Gadou",
+   "name_ja": "らーめん我道",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1F, 2-2-11 Mihama, Chatan-cho, Okinawa 904-0115",
+   "about": "Modern black-toned ramen shop known for miso and tomato broth; open late.",
+   "about_ja": "黒を基調としたモダンな店内。味噌とトマトのスープが評判のラーメン店で、深夜まで営業。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/ramen-gadou/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 北谷町字美浜2-2-11 1F",
+   "phone": "098-936-2113",
+   "web": "https://www.facebook.com/RamenGadouMihama/",
+   "hours": "11:00-2:00 (26:00). Closed irregularly."
+  },
+  {
+   "id": "konas-coffee-american-village",
+   "name": "Kona's Coffee American Village",
+   "name_ja": "コナズ珈琲 アメリカンビレッジ店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "9-8 Mihama, Chatan-cho, Okinawa 904-0115",
+   "about": "Hawaiian-themed cafe and restaurant in American Village, with a malasada and acai bowl school bus out front.",
+   "about_ja": "「ハワイ」がコンセプトのカフェレストラン。階段下のスクールバスでマラサダやアサイーボウルも販売。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/konas/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 北谷町字美浜9-8",
+   "phone": "098-983-7500",
+   "web": "https://stores.konas-coffee.com/111213",
+   "hours": "Listing shows Mon-Fri 11:00-23:00, Sat-Sun 10:00-23:00, no fixed holiday (a store post on the same page gives 12:00-21:00 weekdays, 10:30-21:00 weekends; check before going)."
+  },
+  {
+   "id": "fukugiya-cafe",
+   "name": "FUKUGIYA CAFE",
+   "name_ja": "ふくぎやカフェ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "9-12 Mihama, Chatan-cho, Nakagami-gun, Okinawa 904-0115",
+   "about": "Restaurant cafe of Okinawa baumkuchen maker Fukugiya in American Village: slow-cooked meats, house-bread sandwiches, house-roasted coffee and sweets made with local brown sugar and purple sweet potato.",
+   "about_ja": "沖縄のバウムクーヘン専門店ふくぎやのレストランカフェ。低温調理の肉料理、自家製パンのサンドイッチ、自家焙煎コーヒーとスイーツを楽しめます。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/fukugiya-cafe-%e3%81%b5%e3%81%8f%e3%81%8e%e3%82%84%e3%82%ab%e3%83%95%e3%82%a7/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町字美浜9-12",
+   "phone": "098-936-8838",
+   "web": "https://fukugiya.com/shop/shop-300/",
+   "hours": "11:30-19:00 (food LO 18:00). Closed Jan 1-2. Cash, card, e-money, QR accepted."
+  },
+  {
+   "id": "beer-rize",
+   "name": "Craft Beer Pub Beer Rize",
+   "name_ja": "クラフトビアパブ ビアライゼ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1F, 1-464 Miyagi, Chatan-cho, Nakagami-gun, Okinawa 904-0113",
+   "about": "Craft beer pub with 11 Japanese drafts, official partner of Okinawa brewery Wolf Bräu; fish and chips, house sausage, prime rib.",
+   "about_ja": "全国の厳選クラフトビール11種をドラフトで提供。沖縄のブルワリー「WOLF BRAU」公式パートナー店。フィッシュ&チップスや自家製ソーセージも。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/craft-beer-pub-beer-rize/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0113 沖縄県中頭郡北谷町字宮城1-464 1F",
+   "phone": "098-911-2278",
+   "web": "http://beerrize.com/",
+   "hours": "18:00-24:00 (food LO 23:00, drinks LO 23:30). Closed Mondays and Jan 1-2."
+  },
+  {
+   "id": "zhyvago-coffee-roastery",
+   "name": "ZHYVAGO COFFEE ROASTERY",
+   "name_ja": "ジバゴ コーヒー ローステリー",
+   "category": "food",
+   "region": "okinawa",
+   "address": "LeQu Okinawa Chatan Spa & Resort Premier Bldg 1F, 34-1 Mihama, Chatan-cho, Okinawa 904-0115",
+   "about": "Coffee roastery cafe on the ground floor of a Mihama resort hotel.",
+   "about_ja": "美浜のリゾートホテル1階にあるコーヒーロースタリー。",
+   "sources": [
+    {
+     "label": "Chatan Town Tourism Association (CHATANAVI)",
+     "url": "https://chatantourism.com/spot/zhyvago-coffee-roastery/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 北谷町美浜34-1 LeQu 沖縄北谷スパ＆リゾート プレミア棟 1F",
+   "web": "https://shop.zhyvagocoffeeroastery.coffee/"
+  },
+  {
+   "id": "shuri-kinjo-cho-stone-path",
+   "name": "Shuri Kinjo-cho Stone Paved Path",
+   "name_ja": "首里金城町石畳道",
+   "category": "history",
+   "region": "okinawa",
+   "address": "Shurikinjocho, Naha City, Okinawa",
+   "about": "A 16th-century stone-paved lane from the Ryukyu Kingdom era, part of the road linking Shuri Castle with outlying districts, about 500 m from the castle.",
+   "about_ja": "琉球王国時代の16世紀に造られた石畳の道。首里城と各地を結ぶ道の一部で、首里城から約500メートルの静かな町並みにあります。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: Shuri Kinjo-cho Stone Paved Path",
+     "url": "https://www.gltjp.com/en/directory/item/14034/"
+    },
+    {
+     "label": "Naha City official page",
+     "url": "https://www.city.naha.okinawa.jp/kankou-bunka/kankou/1003485/1003489.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市首里金城町",
+   "phone": "098-917-3501 (Naha City Cultural Division)",
+   "web": "https://www.city.naha.okinawa.jp/kankou-bunka/kankou/1003485/1003489.html",
+   "hours": "Open street; access: 15 min walk from Yui Rail Shuri Station"
+  },
+  {
+   "id": "t-galleria-okinawa",
+   "name": "T Galleria Okinawa by DFS",
+   "name_ja": "Tギャラリア 沖縄 by DFS",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "4-1 Omoromachi, Naha City, Okinawa Prefecture",
+   "about": "Large duty-free store linked to Omoromachi Station, where both international and domestic travelers can shop luxury brands at duty-free prices.",
+   "about_ja": "ゆいレールおもろまち駅に直結する大型免税店。海外からの旅行者も国内旅行者も、世界の高級ブランドを免税価格で買えます。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: GALLERIA OKINAWA",
+     "url": "https://www.gltjp.com/en/directory/item/13423/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://okinawa.shopdutyfree.com/en/226/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市おもろまち4-1",
+   "phone": "0120-782-460",
+   "web": "https://okinawa.shopdutyfree.com/en/226/",
+   "hours": "10:00-20:00, open year-round; directly connected to Yui Rail Omoromachi Station; credit cards accepted"
+  },
+  {
+   "id": "naha-main-place",
+   "name": "Naha Main Place",
+   "name_ja": "那覇メインプレイス",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "4-4-9 Omoromachi, Naha City, Okinawa",
+   "about": "Naha's largest shopping mall, run by Okinawa supermarket chain SAN-A, with a fresh-food hall and about 120 specialty stores.",
+   "about_ja": "沖縄最大のスーパー「サンエー」が運営する那覇市最大のショッピングモール。生鮮食品のフードホールと約120の専門店があります。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: Naha Main Place",
+     "url": "https://www.gltjp.com/en/directory/item/13580/"
+    },
+    {
+     "label": "SAN-A official site",
+     "url": "https://www.san-a.co.jp/en/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市おもろまち4-4-9",
+   "phone": "098-951-3300",
+   "web": "https://www.san-a.co.jp/en/",
+   "hours": "9:00-22:00 daily (Food Hall until 23:00); about 5 min walk from Yui Rail Omoromachi Station; credit cards accepted"
+  },
+  {
+   "id": "naha-traditional-crafts-center",
+   "name": "Naha City Traditional Crafts Center (Tenbusu Naha)",
+   "name_ja": "那覇市伝統工芸館（てんぶす那覇）",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "2F Tenbusu Naha, 3-2-10 Makishi, Naha City, Okinawa",
+   "about": "Showcases Naha crafts handed down from the Ryukyu Kingdom: Tsuboya pottery, bingata dyeing, Shuri weaving, Ryukyu lacquerware and Ryukyu glass, with hands-on workshops.",
+   "about_ja": "琉球王国時代から伝わる那覇の伝統工芸（壺屋焼、琉球びんがた、首里織、琉球漆器、琉球ガラス）を紹介し、体験もできる施設です。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: Naha City Traditional Crafts Center",
+     "url": "https://www.gltjp.com/en/directory/item/13317/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://tenbusukan.jp/craftexperience.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市牧志3-2-10 てんぶす那覇2階",
+   "phone": "098-868-7866",
+   "web": "https://tenbusukan.jp/craftexperience.html",
+   "hours": "Exhibits 9:00-18:00, shop 10:00-20:00; closed Wednesdays and Dec 29-Jan 3; craft experience fees vary; about 5 min walk from Yui Rail Makishi Station"
+  },
+  {
+   "id": "jimmys-naha",
+   "name": "Jimmy's Naha Branch",
+   "name_ja": "ジミー 那覇店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "3-8-5 Mekaru, Naha City, Okinawa",
+   "about": "Okinawa grocery and bakery founded in 1956 to bring American food culture to the island, now stocking imported goods from the US, Australia and Europe.",
+   "about_ja": "1956年にアメリカの食文化を沖縄に届けようと始まった食料品店。今はアメリカ、オーストラリア、ヨーロッパの輸入品も扱います。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: Jimmy's Naha Branch",
+     "url": "https://www.gltjp.com/en/directory/item/13321/"
+    },
+    {
+     "label": "Official site",
+     "url": "http://jimmys.co.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市銘苅3-8-5",
+   "phone": "098-861-1110",
+   "web": "http://jimmys.co.jp/",
+   "hours": "9:00-21:00 daily; 12 min walk from Yui Rail Furujima Station; credit cards accepted"
+  },
+  {
+   "id": "nahart",
+   "name": "Naha Cultural Arts Theater NAHArt",
+   "name_ja": "那覇文化芸術劇場なはーと",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "3-26-27 Kumoji, Naha City, Okinawa Prefecture",
+   "about": "Performing arts theater opened in October 2021 for Naha's 100th year as a city, hosting artists from Okinawa, mainland Japan and overseas.",
+   "about_ja": "那覇市制100周年の2021年10月に開館した劇場。沖縄、県外、海外のアーティストの公演が行われます。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: NAHArt",
+     "url": "https://www.gltjp.com/en/directory/item/13363/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://www.nahart.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市久茂地3-26-27",
+   "phone": "098-861-7810",
+   "web": "https://www.nahart.jp/",
+   "hours": "9:00-22:00 (reception until 19:00); closed 1st and 3rd Mondays (see official site for holiday rules) and Dec 29-Jan 3; admission varies by event; about 6 min walk from Yui Rail Kencho-mae Station"
+  },
+  {
+   "id": "palette-kumoji",
+   "name": "Palette Kumoji (RYUBO Department Store)",
+   "name_ja": "パレットくもじ（デパートリウボウ）",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "1-1-1 Kumoji, Naha, Okinawa",
+   "about": "Complex built around the RYUBO department store, with a theater, cinema, museum and civic gallery, at the south end of Kokusai-dori.",
+   "about_ja": "デパートリウボウを中心に、劇場、映画館、美術館、市民ギャラリーが入る複合施設。国際通りの南の入口にあります。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: Palette Kumoji",
+     "url": "https://www.gltjp.com/en/directory/item/13424/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://www.palette-kumoji.co.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市久茂地1-1-1",
+   "web": "https://www.palette-kumoji.co.jp/",
+   "hours": "Varies by store; RYUBO Department Store 10:00-20:00, closed Jan 1; 1 min walk from Yui Rail Kencho-mae Station"
+  },
+  {
+   "id": "naha-bus-sightseeing-tour",
+   "name": "Naha Bus Regular Sightseeing Bus",
+   "name_ja": "那覇バス 定期観光バス",
+   "category": "visit",
+   "region": "okinawa",
+   "address": "1-20-1 Izumizaki, Naha City, Okinawa",
+   "about": "Day bus tours from Naha with lunch; Course A covers southern Okinawa including Shuri Castle Park and Peace Memorial Park.",
+   "about_ja": "那覇発の昼食付き日帰りバスツアー。Aコースは首里城公園や平和祈念公園など沖縄南部をめぐります。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: Regular Sightseeing Bus (Naha)",
+     "url": "https://www.gltjp.com/en/directory/item/13462/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://daiichibus.co.jp/sightseeing-bus/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市泉崎1-20-1",
+   "phone": "098-868-3750 (Naha Bus Regular Sightseeing Office)",
+   "web": "https://daiichibus.co.jp/sightseeing-bus/",
+   "hours": "Daily. Course A 9:00-16:00 (adult 6,500 yen, child 3,300 yen); Course B 8:30-18:00 (adult 7,800 yen, child 3,800 yen); lunch included; card online only; 5 min walk from Yui Rail Asahibashi Station"
+  },
+  {
+   "id": "kyan-shoten",
+   "name": "Kyan Shoten (awamori shop)",
+   "name_ja": "喜屋武商店",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "3-4-16 Maejima, Naha City, Okinawa",
+   "about": "Opened in 1955 under US administration as Okinawa's first awamori wholesaler; known for miniature bottles that let you sample many brands.",
+   "about_ja": "米国統治下の1955年に沖縄初の泡盛卸として開業。多くの銘柄を試せるミニボトルで知られています。",
+   "sources": [
+    {
+     "label": "GOOD LUCK TRIP: Kyan Shoten",
+     "url": "https://www.gltjp.com/en/directory/item/13521/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://www.e-awamori.co.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市前島3-4-16",
+   "phone": "098-868-5270",
+   "web": "https://www.e-awamori.co.jp/",
+   "hours": "10:00-18:00, irregular holidays; 8 min walk from Yui Rail Miebashi Station; credit cards accepted"
   }
  ]
 }
