@@ -4345,6 +4345,54 @@
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県中頭郡中城村"
+  },
+  {
+   "id": "his-ny",
+   "name": "H.I.S. International Tours (New York)",
+   "name_ja": "エイチ・アイ・エス ニューヨーク",
+   "category": "travel",
+   "region": "usa",
+   "address": "535 Fifth Avenue, 14th Floor, New York, NY 10017",
+   "phone": "866-447-1872",
+   "fax": "212-478-7023",
+   "email": "withyou@his-usa.com",
+   "web": "https://www.his-usa.com/",
+   "about": "New York office of H.I.S. International Tours.",
+   "about_ja": "H.I.S.ニューヨーク支店。",
+   "sources": [
+    {
+     "label": "Japan National Tourism Organization USA: tour companies",
+     "url": "https://www.japan.travel/en/us/tour-companies/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap: building 535 5th Avenue, Manhattan 10017",
+     "url": "https://www.openstreetmap.org/way/266010335"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 40.7548465,
+   "lon": -73.9793989
+  },
+  {
+   "id": "fl-ingram-s-pro-karate-tampa",
+   "name": "Ingram's Pro Karate (Tampa)",
+   "name_ja": "Ingram's Pro Karate (Tampa)",
+   "category": "isshinryu",
+   "region": "usa",
+   "address": "14457 Dale Mabry Rd, Tampa, FL 33618",
+   "about": "Isshin-ryū school listed by WUIKA USA.",
+   "about_ja": "Isshin-ryū school listed by WUIKA USA.",
+   "sources": [
+    {
+     "label": "WUIKA USA dojos",
+     "url": "https://wuikausa.org/dojos"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "813-969-4777",
+   "web": "https://ingramskarate.com",
+   "instructor": "Sheri Angwin",
+   "state": "FL"
   }
  ]
 }
