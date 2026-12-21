@@ -17880,6 +17880,112 @@
    "address_ja": "沖縄市胡屋 沖縄市役所の北東側",
    "phone": "098-932-6882 (Okinawa City Cultural Properties Section)",
    "web": "https://www.city.okinawa.okinawa.jp/k063/sportsbunka/hakubutsukan/kyoudohakubutsukan/134/1138/1179.html"
+  },
+  {
+   "id": "fishing-shore-ikei",
+   "name": "Fishing Shore (boat fishing with a local fisherman, Ikei Island)",
+   "name_ja": "フィッシングショア",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "229 Ikei, Yonashiro, Uruma, Okinawa (Ikei Island fishing port)",
+   "about": "Hands-free boat fishing with a local fisherman captain; all gear provided, beginners and children from age 4 welcome; full charters for jigging and reef casting.",
+   "about_ja": "海人（うみんちゅ）船長と行く手ぶらOKのボートフィッシング。道具はすべて用意、初心者や4歳のお子様から参加できます。ジギングなど本格チャーターも。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp) member page",
+     "url": "https://uruma-ru.jp/member/fishing-shore/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市与那城伊計229（伊計島漁港）",
+   "phone": "090-6857-6359",
+   "web": "https://airrsv.net/tukasa3599/calendar",
+   "hours": "7:00-17:00; open daily"
+  },
+  {
+   "id": "goeku-shipbuilding-akanemaru",
+   "name": "Goeku Shipbuilding / Fishing Boat Akanemaru",
+   "name_ja": "越來造船／釣船 あかね丸",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "Shipyard: 417-5 Henza, Yonashiro, Uruma, Okinawa. Akanemaru boat: 1519-2 Yakena, Yonashiro, Uruma, Okinawa (Yakena Port)",
+   "about": "Henza Island boatyard keeping alive the city-designated intangible folk craft of building traditional Malan sailing boats, sabani and other wooden craft; the third-generation master builder also captains the Akanemaru fishing boat.",
+   "about_ja": "うるま市指定無形民俗文化財「マーラン船の造船技術」を受け継ぐ平安座島の造船所。サバニなど木造船を手がける三代目は釣船あかね丸の船長でもあります。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp) member page",
+     "url": "https://uruma-ru.jp/member/goeku-shipbuilding-fishing-boat-akanemaru/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "越來造船：沖縄県うるま市与那城平安座417番地5／釣船あかね丸：沖縄県うるま市与那城屋慶名1519-2（屋慶名港）",
+   "phone": "090-3790-7503",
+   "web": "https://goekuzousen.ti-da.net/",
+   "hours": "Shipyard 8:00-17:00; Akanemaru fishing boat 8:00-15:00"
+  },
+  {
+   "id": "kajiba-house-valhalla",
+   "name": "Kajiba-ba House Valhalla (guesthouse)",
+   "name_ja": "風ば～ば～House Valhalla",
+   "category": "family",
+   "region": "okinawa",
+   "address": "75-4 Shioya, Uruma, Okinawa",
+   "about": "Hilltop private-home stay for one group per day, with Pacific and Kudaka Island views, full kitchen, BBQ terrace and rental bikes; SUP and sailing by advance booking. About 5 minutes' drive to Katsuren Castle.",
+   "about_ja": "1日1組限定、久高島と太平洋を望む丘の上の民泊。キッチン完備、テラスでBBQ、レンタサイクルあり。SUPやヨット体験は事前予約制。勝連城跡まで車で約5分。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp) member page",
+     "url": "https://uruma-ru.jp/member/kajiva-vahousevalhalla/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市塩屋75-4",
+   "phone": "098-988-5832",
+   "email": "kajival@kfa.biglobe.ne.jp",
+   "web": "https://www.kajival.com/%E8%A4%87%E8%A3%BD-%E3%81%8A%E9%83%A8%E5%B1%8B%E7%B4%B9%E4%BB%8B",
+   "hours": "Check-in 15:00, check-out 12:00"
+  },
+  {
+   "id": "m-marine-sports-plan",
+   "name": "M Marine Sports Plan (Kaichu Doro beach)",
+   "name_ja": "Mマリンスポーツ企画",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "4 Yahira, Yonashiro, Uruma, Okinawa",
+   "about": "Jet ski, towed tubes and other water sports plus budget BBQ on the Kaichu Doro (sea road) beach and the Ayahashi-kan event plaza.",
+   "about_ja": "海中道路の海岸と海の駅あやはし館イベント広場で、ジェットスキーなどのマリンレジャーと格安BBQが楽しめます。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp) member page",
+     "url": "https://uruma-ru.jp/member/m-marinesportsplan/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市与那城屋平4番地",
+   "phone": "080-4319-7021",
+   "web": "https://www.m-sports-okinawa.jp/",
+   "hours": "8:00-18:00"
+  },
+  {
+   "id": "uruma-scuba",
+   "name": "Uruma Scuba (Uruma Sensui)",
+   "name_ja": "うるま潜水",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Hotel Heian 1F, 2421-1 Henza, Yonashiro, Uruma, Okinawa",
+   "about": "Dive shop specializing in the east coast barrier reef off Uruma; snorkeling, fun dives, trial dives and certification courses.",
+   "about_ja": "うるま沖・東海岸のバリアリーフに特化したダイビングショップ。スノーケリング、体験ダイビング、ライセンス講習も行っています。",
+   "sources": [
+    {
+     "label": "Uruma City Tourism Association (uruma-ru.jp) member page",
+     "url": "https://uruma-ru.jp/member/urumascuba/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市与那城平安座2421-1 ホテル平安1階",
+   "phone": "098-923-0780",
+   "web": "https://urumascuba.com",
+   "hours": "12:00-18:00"
   }
  ]
 }
