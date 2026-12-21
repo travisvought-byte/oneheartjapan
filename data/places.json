@@ -6491,6 +6491,519 @@
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県宜野湾市"
+  },
+  {
+   "id": "chatan-sunset-beach",
+   "name": "Chatan Park Sunset Beach",
+   "name_ja": "北谷公園サンセットビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2 Mihama, Chatan Town, Nakagami District, Okinawa",
+   "about": "A man-made beach in Chatan's Mihama district, next to the American Village shopping and dining area, and named for its sunsets over the East China Sea. It is one of the easiest beaches to reach from Kadena and Camp Foster, with lifeguards, showers and rentals, and a long swimming season that runs into late November.",
+   "about_ja": "北谷町美浜のアメリカンビレッジに隣接する人工ビーチ。東シナ海に沈む夕日で知られ、監視員・シャワー・レンタルがそろい、遊泳期間は11月末まで。",
+   "sources": [
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (central/south)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    },
+    {
+     "label": "Rurubu spot page - Chatan Park Sunset Beach",
+     "url": "https://rurubu.jp/andmore/spot/80043296"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町美浜2",
+   "phone": "098-936-8273",
+   "lat": 26.313602272,
+   "lon": 127.755376072
+  },
+  {
+   "id": "araha-beach",
+   "name": "Araha Beach",
+   "name_ja": "アラハビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2-21 Chatan, Chatan Town, Nakagami District, Okinawa",
+   "about": "A beach beside Araha Park on the East China Sea, popular with families and with Americans from the nearby bases. It has a playground, beach volleyball and barbecue areas with tool rentals, and a lifeguarded swimming area in season.",
+   "about_ja": "北谷町のアラハ公園に面したビーチ。家族連れや基地関係のアメリカ人に人気で、遊具・ビーチバレー・バーベキューが楽しめる。",
+   "sources": [
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (central/south)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    },
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE) - Araha Beach",
+     "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-280/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡北谷町北谷2-21",
+   "web": "http://ccdc.jp/"
+  },
+  {
+   "id": "emerald-beach",
+   "name": "Emerald Beach (Ocean Expo Park)",
+   "name_ja": "エメラルドビーチ（海洋博公園）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "424 Ishikawa, Motobu Town, Kunigami District, Okinawa",
+   "about": "The beach inside Ocean Expo Park in Motobu, within walking distance of the Okinawa Churaumi Aquarium, so it pairs easily with an aquarium day. Entry and the park's large lots are free, and lifeguards cover the swimming area from April through October.",
+   "about_ja": "海洋博公園内のビーチで、沖縄美ら海水族館から徒歩圏内。駐車場は無料で約1,900台。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    },
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (north)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=2"
+    },
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町石川424"
+  },
+  {
+   "id": "sesoko-beach",
+   "name": "Sesoko Beach",
+   "name_ja": "瀬底ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "5583-1 Sesoko, Motobu Town, Kunigami District, Okinawa",
+   "about": "A long natural beach on Sesoko Island, reached by bridge from Motobu. It looks across to Minna Island and Ie Island and is known for very clear water; entry is free but parking costs money.",
+   "about_ja": "本部町から橋で渡れる瀬底島の天然ビーチ。透明度が高く、水納島や伊江島を望む。入場無料、駐車場は有料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    },
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (north)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡本部町瀬底5583-1",
+   "web": "https://sesokobeach.jp/"
+  },
+  {
+   "id": "kouri-beach",
+   "name": "Kouri Beach",
+   "name_ja": "古宇利ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Kouri, Nakijin Village, Kunigami District, Okinawa",
+   "about": "The beach at the island end of the Kouri Bridge, one of the most photographed drives in Okinawa. Entry and parking are free, which makes it an easy stop on a northern road trip.",
+   "about_ja": "古宇利大橋を渡った先のビーチ。入場・駐車場ともに無料で、北部ドライブの立ち寄りに便利。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    },
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (north)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=2"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡今帰仁村古宇利"
+  },
+  {
+   "id": "okuma-beach",
+   "name": "Okuma Beach (Okuma Private Beach & Resort)",
+   "name_ja": "オクマビーチ（オクマ プライベートビーチ & リゾート）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "913 Okuma, Kunigami Village, Kunigami District, Okinawa",
+   "about": "A white-sand beach about 1 km long in front of Okuma Private Beach & Resort in Kunigami Village, in the Yanbaru forest region of the far north. It is a quieter, more remote beach than the Onna and Chatan strips, with marine activities offered all year.",
+   "about_ja": "やんばるの国頭村にある約1kmの白砂ビーチ。オクマ プライベートビーチ & リゾートの目の前にあり、マリンアクティビティは通年。",
+   "sources": [
+    {
+     "label": "Jalan - Okuma Private Beach & Resort",
+     "url": "https://www.jalan.net/yad329205/"
+    },
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡国頭村字奥間913",
+   "phone": "0980-41-2222"
+  },
+  {
+   "id": "busena-beach",
+   "name": "Busena Beach",
+   "name_ja": "ブセナビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1808 Kise, Nago City, Okinawa",
+   "about": "The resort beach on the Busena Cape in Nago, run with The Busena Terrace hotel. Day visitors pay an entry fee; hotel guests do not.",
+   "about_ja": "名護市部瀬名岬のリゾートビーチ。日帰り利用は入場料が必要（宿泊者は無料）。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    },
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県名護市喜瀬1808"
+  },
+  {
+   "id": "manza-beach",
+   "name": "Manza Beach (ANA InterContinental Manza Beach Resort)",
+   "name_ja": "万座ビーチ（ANAインターコンチネンタル万座ビーチリゾート）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2260 Seragaki, Onna Village, Kunigami District, Okinawa",
+   "about": "The resort beach of the ANA InterContinental Manza Beach Resort on the Onna coast, close to the Cape Manzamo viewpoint. It is open to swimming year-round with lifeguards, and entry is free though parking is paid.",
+   "about_ja": "恩納村のANAインターコンチネンタル万座ビーチリゾートのビーチ。万座毛の近くで通年遊泳可、入場無料・駐車場有料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    },
+    {
+     "label": "Rurubu - Okinawa beaches 2026 opening info (Onna)",
+     "url": "https://rurubu.jp/andmore/article/3325"
+    },
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村瀬良垣2260"
+  },
+  {
+   "id": "nabee-beach",
+   "name": "Onna Seaside Park Nabee Beach",
+   "name_ja": "恩納海浜公園ナビービーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "419-4 Onna, Onna Village, Kunigami District, Okinawa",
+   "about": "A public seaside park beach in Onna Village with free entry and free parking, a lower-cost alternative to the resort beaches on the same coast. It has an English-language website.",
+   "about_ja": "恩納村の公営海浜公園ビーチ。入場・駐車場無料で、リゾートビーチより気軽に利用できる。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村恩納419-4",
+   "web": "https://nabee.info/english/"
+  },
+  {
+   "id": "sunmarina-beach",
+   "name": "Sunmarina Beach (Sheraton Okinawa Sunmarina Resort)",
+   "name_ja": "サンマリーナビーチ（シェラトン沖縄サンマリーナリゾート）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "66-1 Fuchaku, Onna Village, Kunigami District, Okinawa",
+   "about": "The beach in front of the Sheraton Okinawa Sunmarina Resort in Onna. It is open year-round with free entry and a range of paid water rentals.",
+   "about_ja": "恩納村のシェラトン沖縄サンマリーナリゾート前のビーチ。通年遊泳可、入場無料でマリンレンタルが充実。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan (Okinawa Convention & Visitors Bureau) - Northern Okinawa beaches",
+     "url": "https://visitokinawajapan.com/?p=1822"
+    },
+    {
+     "label": "Rurubu - Okinawa beaches 2026 opening info (Onna)",
+     "url": "https://rurubu.jp/andmore/article/3325"
+    },
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村冨着66-1"
+  },
+  {
+   "id": "nirai-beach",
+   "name": "Nirai Beach",
+   "name_ja": "ニライビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "600 Gima, Yomitan Village, Nakagami District, Okinawa",
+   "about": "A natural beach in Yomitan Village on the central west coast. Parking is free; showers and lockers cost extra.",
+   "about_ja": "読谷村儀間の天然ビーチ。駐車場無料。",
+   "sources": [
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡読谷村儀間600"
+  },
+  {
+   "id": "naminoue-beach",
+   "name": "Naminoue Beach",
+   "name_ja": "波の上ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Naha City, Okinawa (street address not given in cited source)",
+   "about": "Naha's city beach, open for swimming April to October with two lifeguard stations. It is the closest beach for anyone staying in Naha without a car.",
+   "about_ja": "那覇市街地唯一のビーチ。国際通りや空港からも近く、那覇滞在中に気軽に泳げる。",
+   "sources": [
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (central/south)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市"
+  },
+  {
+   "id": "toyosaki-churasun-beach",
+   "name": "Toyosaki Chura SUN Beach",
+   "name_ja": "豊崎美らSUNビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "5-1 Toyosaki, Tomigusuku City, Okinawa",
+   "about": "A large man-made beach in Tomigusuku, a short drive south of Naha Airport, with about 600 free parking spaces. A practical first or last beach of a trip.",
+   "about_ja": "那覇空港から車ですぐの豊見城市の人工ビーチ。無料駐車場約600台。",
+   "sources": [
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (central/south)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    },
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県豊見城市豊崎5-1"
+  },
+  {
+   "id": "azama-sansan-beach",
+   "name": "Azama Sansan Beach",
+   "name_ja": "あざまサンサンビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Azama, Chinen, Nanjo City, Okinawa",
+   "about": "A man-made beach on the southeast coast in Nanjo, next to Azama Port, where ferries leave for Kudaka Island. It has jellyfish nets and lifeguards, which makes it a good choice for families with small children.",
+   "about_ja": "南城市の安座真港に隣接する人工ビーチ。久高島行きフェリーの発着港のそば。クラゲネットと監視員があり家族連れに安心。",
+   "sources": [
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (central/south)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    },
+    {
+     "label": "Okinawa Labo - 12 popular beaches on Okinawa Island",
+     "url": "https://okinawa-labo.com/en/okinawa-beach-3005"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念安座真"
+  },
+  {
+   "id": "ikei-beach",
+   "name": "Ikei Beach",
+   "name_ja": "伊計ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Uruma City, Okinawa (street address not given in cited source)",
+   "about": "A beach on Ikei Island in Uruma, on the Pacific side of Okinawa. Rurubu lists it as open year-round, subject to weather, with two lifeguard stations and a full set of rentals.",
+   "about_ja": "うるま市伊計島のビーチ。天候次第で通年遊泳可、監視所2カ所。",
+   "sources": [
+    {
+     "label": "Rurubu - Okinawa beaches 2026 (central/south)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=3"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県うるま市"
+  },
+  {
+   "id": "nishibama-beach",
+   "name": "Nishibama Beach",
+   "name_ja": "ニシバマビーチ（北浜）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Aka, Zamami Village, Shimajiri District, Okinawa",
+   "about": "The main beach of Aka Island and one of the most popular snorkeling spots in the Keramas, often paired with Furuzamami as the islands' top two beaches.",
+   "about_ja": "阿嘉島のメインビーチ。慶良間屈指のシュノーケリングスポットで、古座間味ビーチと並ぶ人気。",
+   "sources": [
+    {
+     "label": "Ministry of the Environment - Keramashoto National Park spots",
+     "url": "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/spot/"
+    },
+    {
+     "label": "Rurubu - Kerama beaches (2026 info still being checked)",
+     "url": "https://rurubu.jp/andmore/article/3325?page=6"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡座間味村阿嘉"
+  },
+  {
+   "id": "oh-osu-institute-for-japanese-studies",
+   "name": "Institute for Japanese Studies, The Ohio State University",
+   "name_ja": "オハイオ州立大学 日本研究所",
+   "category": "school",
+   "region": "ohio",
+   "address": "140 Enarson Classroom Building, 2009 Millikin Road, Columbus, OH 43210",
+   "about": "Ohio State's Japan center, founded 1985, inside the East Asian Studies Center. Runs lectures, film series, K-12 teacher outreach, the Ohio-Japan Alumni Network and career help. Ohio State has the largest Japanese program in the state (279 students, 14 classes, major offered in Fall 2024). Email easc@osu.edu.",
+   "about_ja": "1985年設立のオハイオ州立大学の日本研究拠点。講演会、映画上映、教員支援、同窓会ネットワークなど。州内最大の日本語プログラム（専攻あり）。",
+   "sources": [
+    {
+     "label": "OSU Institute for Japanese Studies",
+     "url": "https://easc.osu.edu/ijs"
+    },
+    {
+     "label": "Consulate-General of Japan in Detroit, Ohio Japanese course survey, Fall 2024",
+     "url": "https://www.detroit.us.emb-japan.go.jp/files/100659857.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "614-247-6893",
+   "web": "https://easc.osu.edu/ijs"
+  },
+  {
+   "id": "oh-uc-japanese-certificate",
+   "name": "University of Cincinnati, Japanese Language & Culture certificate",
+   "name_ja": "シンシナティ大学 日本語・日本文化サーティフィケート",
+   "category": "school",
+   "region": "ohio",
+   "address": "Clifton Court Hall, Room 4212, Cincinnati, OH 45221-0372",
+   "about": "Certificate in Japanese Language & Culture, offered by the Department of Asian, East European, and German Studies, with study abroad in Asia through Asian Studies. 140 students in 12 Japanese classes in Fall 2024. Contact: Dr. Junko Markovich.",
+   "about_ja": "アジア・東欧・ドイツ研究学科の日本語・日本文化サーティフィケート。アジア留学あり。",
+   "sources": [
+    {
+     "label": "UC Japanese Language & Culture certificate",
+     "url": "https://www.artsci.uc.edu/programs-degrees/minor-and-certificates/japanese-language-culture.html"
+    },
+    {
+     "label": "Consulate-General of Japan in Detroit, Ohio Japanese course survey, Fall 2024",
+     "url": "https://www.detroit.us.emb-japan.go.jp/files/100659857.pdf"
+    }
+   ],
+   "checked": "2026-12-21",
+   "phone": "(513) 556-2735",
+   "web": "https://www.artsci.uc.edu/programs-degrees/minor-and-certificates/japanese-language-culture.html"
+  },
+  {
+   "id": "oh-jasco-japanese-learning",
+   "name": "Japan-America Society of Central Ohio (JASCO): Japanese Learning Program, Ohio Japan Bowl and Speech Contest",
+   "name_ja": "中央オハイオ日米協会（JASCO） 日本語習得プログラム・ジャパンボウル・スピーチコンテスト",
+   "category": "community",
+   "region": "ohio",
+   "address": "565 Metro Place S, Suite 300, Dublin, OH 43017",
+   "about": "Central Ohio's Japan-America Society. Runs a Japanese Learning Program, Language Meet-up conversation events, and two statewide contests every year: the Ohio Japan Bowl (high school Japan quiz; 2026 was held Feb. 14 at Marysville Early College High School) and the Ohio Japanese Language Speech Contest (2026 finals were at Ohio State, with awards for college, high school and best pronunciation). Watch the JASCO site for the next year's dates; applications have closed in February.",
+   "about_ja": "中央オハイオ日米協会。日本語プログラム、会話ミートアップ、高校生クイズ大会「オハイオ・ジャパンボウル」、日本語スピーチコンテストを毎年開催。",
+   "sources": [
+    {
+     "label": "JASCO home page",
+     "url": "https://www.jascentralohio.org"
+    },
+    {
+     "label": "OFLA list: 2026 Ohio Japan Bowl & Japanese Speech Contest",
+     "url": "https://groups.google.com/g/ofla/c/Zs5TBaFxKPc"
+    },
+    {
+     "label": "OSU EASC: 2026 Japanese Language Speech Contest",
+     "url": "https://easc.osu.edu/events/2026-japanese-language-speech-contest"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://www.jascentralohio.org"
+  },
+  {
+   "id": "oh-jasgc-japanese-classes",
+   "name": "Japan America Society of Greater Cincinnati (JASGC) Japanese classes",
+   "name_ja": "シンシナティ日米協会 日本語クラス",
+   "category": "community",
+   "region": "ohio",
+   "address": "Pleasant Ridge Presbyterian Church, 5950 Montgomery Road, Cincinnati, OH 45213",
+   "about": "Multi-week adult Japanese classes by level. The 2022 Level 2 course met at this church (free parking) and cost $350 members / $450 non-members, with student rates of $175 / $225. Check jasgc.org for current classes, place and prices.",
+   "about_ja": "大人向けレベル別日本語クラス。最新の日程・会場・料金は協会サイトで確認。",
+   "sources": [
+    {
+     "label": "World Affairs Council of Cincinnati: Japanese Language Level 2 (2022 listing)",
+     "url": "https://globalcincinnati.org/event/japanese-language-level-2/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "https://jasgc.org/en/events/"
+  },
+  {
+   "id": "ky-jls-greater-cincinnati",
+   "name": "Japanese Language School of Greater Cincinnati",
+   "name_ja": "シンシナティ日本語補習校",
+   "category": "school",
+   "region": "ohio",
+   "address": "Room MP-102, Northern Kentucky University, Nunn Drive, Highland Heights, KY 41099",
+   "about": "Japanese Saturday school (hoshuko) serving the Cincinnati area, founded October 1975 with 30 students. First met at Mount Auburn Church in Cincinnati, moved to the University of Cincinnati in 1984 and to Northern Kentucky University in 1993.",
+   "about_ja": "1975年創立のシンシナティ地域の補習授業校。現在は北ケンタッキー大学で授業。",
+   "sources": [
+    {
+     "label": "Wikipedia: Japanese Language School of Greater Cincinnati",
+     "url": "https://en.wikipedia.org/wiki/Japanese_Language_School_of_Greater_Cincinnati"
+    }
+   ],
+   "checked": "2026-12-21",
+   "web": "http://www.jls-cincinnati.edu/"
+  },
+  {
+   "id": "oh-jls-cleveland",
+   "name": "Japanese Language School of Cleveland (JLSC)",
+   "name_ja": "クリーブランド日本語補習校",
+   "category": "school",
+   "region": "ohio",
+   "address": "Laurel School, Lyman Campus, 1 Lyman Circle, Shaker Heights, OH 44122",
+   "about": "Japanese Saturday school for the Cleveland area. Classes are held at Laurel School in Shaker Heights (earlier at Regina High School in South Euclid and the Ratner School in Pepper Pike). Registered 501(c)(3), EIN 34-1253562, tax-exempt since May 1979, mailing city Beachwood, OH 44122; revenue $155,832 for the year ended March 2026. Laurel School's phone is 216-464-1441 (the host school, not the Japanese school).",
+   "about_ja": "クリーブランド地域の補習授業校。シェーカーハイツのローレル・スクールで授業。",
+   "sources": [
+    {
+     "label": "Wikipedia: List of hoshu jugyo ko",
+     "url": "https://en.wikipedia.org/wiki/List_of_hosh%C5%AB_jugy%C5%8D_k%C5%8D"
+    },
+    {
+     "label": "ProPublica Nonprofit Explorer, EIN 34-1253562",
+     "url": "https://projects.propublica.org/nonprofits/organizations/341253562"
+    },
+    {
+     "label": "Laurel School campuses and directions",
+     "url": "https://www.laurelschool.org/about/campuses-and-directions"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oh-japanese-school-of-toledo",
+   "name": "Japanese School of Toledo (Saturday school)",
+   "name_ja": "トレド日本語補習校",
+   "category": "school",
+   "region": "ohio",
+   "address": "Maumee Valley Country Day School, 1715 South Reynolds Road, Toledo, OH 43614",
+   "about": "Japanese Saturday school for the Toledo area, in rented space at Maumee Valley Country Day School; Findlay families also attend. Japanese name not confirmed by a source.",
+   "about_ja": "トレド地域の土曜補習校。モーミー・バレー・カントリー・デイ・スクール内。",
+   "sources": [
+    {
+     "label": "Findlay Living: Findlay students attend Japanese Saturday school",
+     "url": "https://findlayliving.com/?p=33078"
+    },
+    {
+     "label": "Wikipedia: Maumee Valley Country Day School",
+     "url": "https://en.wikipedia.org/wiki/Maumee_Valley_Country_Day_School"
+    },
+    {
+     "label": "Wikipedia: List of hoshu jugyo ko",
+     "url": "https://en.wikipedia.org/wiki/List_of_hosh%C5%AB_jugy%C5%8D_k%C5%8D"
+    }
+   ],
+   "checked": "2026-12-21"
   }
  ]
 }
