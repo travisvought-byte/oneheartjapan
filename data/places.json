@@ -4393,6 +4393,606 @@
    "web": "https://ingramskarate.com",
    "instructor": "Sheri Angwin",
    "state": "FL"
+  },
+  {
+   "id": "churaumi-aquarium",
+   "name": "Okinawa Churaumi Aquarium",
+   "name_ja": "沖縄美ら海水族館",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa 905-0206",
+   "about": "World-famous aquarium in Ocean Expo Park with whale sharks and manta rays in the giant Kuroshio Sea tank. Pairs well with a day of snorkeling at Sesoko or Minna Island nearby.",
+   "about_ja": "海洋博公園内の水族館。巨大水槽「黒潮の海」でジンベエザメやマンタを見られます。近くの瀬底島・水納島と組み合わせるのもおすすめ。",
+   "sources": [
+    {
+     "label": "Okinawa Churaumi Aquarium - Access",
+     "url": "https://churaumi.okinawa/en/guide/access/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒905-0206 沖縄県国頭郡本部町石川424",
+   "phone": "0980-48-3748",
+   "web": "https://churaumi.okinawa/en/"
+  },
+  {
+   "id": "kabira-bay",
+   "name": "Kabira Bay",
+   "name_ja": "川平湾",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Kabira, Ishigaki-shi, Okinawa",
+   "about": "White sand, blue water, small islets and coral. See it from a glass-bottom boat; swimming and snorkeling from the beach are not permitted. Also a good stargazing spot. Paid parking (78 spaces, cashless), about 40 min by car from New Ishigaki Airport.",
+   "about_ja": "白い砂浜と青い海、小島とサンゴが広がる景勝地。グラスボートで見学（ビーチからの遊泳・シュノーケルは禁止）。星空観察にも人気。有料駐車場あり（78台・現金不可）、新石垣空港から車で約40分。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan: Ishigaki Island",
+     "url": "https://visitokinawajapan.com/destinations/yaeyama-islands/ishigaki-island/"
+    },
+    {
+     "label": "Rurubu&more spot data: Kabira Bay (address, parking)",
+     "url": "https://rurubu.jp/andmore/spot/80042703"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県石垣市川平"
+  },
+  {
+   "id": "sukuji-beach",
+   "name": "Sukuji Beach",
+   "name_ja": "底地海水浴場",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "185-1 Kabira, Ishigaki-shi, Okinawa",
+   "about": "Swimming beach in the Kabira area. Swimming season April-September, 9:00-18:00 (varies). Free entry, free parking.",
+   "about_ja": "川平地区の海水浴場。遊泳期間4〜9月、9:00〜18:00（季節により変動）。入場無料・駐車場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Sukuji Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/sukuji-beach/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県石垣市川平185-1",
+   "lat": 24.46579,
+   "lon": 124.11364
+  },
+  {
+   "id": "ishigakijima-sunset-beach",
+   "name": "Ishigakijima Sunset Beach",
+   "name_ja": "石垣島サンセットビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "234-323 Hirakubo, Ishigaki-shi, Okinawa",
+   "about": "Far-north beach facing the sunset. Swimming season May 1-Oct 15, 9:30-18:00. Paid entry and paid parking.",
+   "about_ja": "島の最北部、夕日が美しいビーチ。遊泳期間5/1〜10/15、9:30〜18:00。入場・駐車場とも有料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Ishigakijima Sunset Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/ishigakijima-sunset-beach/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県石垣市平久保234-323",
+   "lat": 24.56417,
+   "lon": 124.27746
+  },
+  {
+   "id": "maesato-beach",
+   "name": "Maesato Beach",
+   "name_ja": "マエサトビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "354-1 Maezato, Ishigaki-shi, Okinawa",
+   "about": "Lifeguarded beach in the south with lots of facilities; one of the closest beaches to Ishigaki Port. Season Mar 15-Nov, 9:00-17:00. Free entry and parking.",
+   "about_ja": "監視員がいて設備の整った南部のビーチ。石垣港から近い。遊泳期間3/15〜11月、9:00〜17:00。入場・駐車場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Maesato Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/maesato-beach/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県石垣市真栄里354-1",
+   "lat": 24.33404,
+   "lon": 124.18657
+  },
+  {
+   "id": "yonaha-maehama-beach",
+   "name": "Yonaha Maehama Beach",
+   "name_ja": "与那覇前浜ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Yonaha, Shimoji, Miyakojima-shi, Okinawa",
+   "about": "About 7 km of white sand, often on lists of Japan's top beaches. Swimming April-October, open 24 hours, free parking (30 cars), about 20 min by car from Miyako Airport. Kurima Bridge is just south.",
+   "about_ja": "全長約7kmの白砂のビーチで、日本有数のビーチとして知られる。遊泳期間4〜10月、24時間開放、無料駐車場30台、宮古空港から車で約20分。南側に来間大橋。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan: Miyako Island",
+     "url": "https://visitokinawajapan.com/destinations/miyako-islands/miyako-island/"
+    },
+    {
+     "label": "Walkerplus spot data: Yonaha Maehama Beach",
+     "url": "https://www.walkerplus.com/spot/ar1047s52965/data.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市下地字与那覇"
+  },
+  {
+   "id": "higashi-hennazaki",
+   "name": "Cape Higashi-Hennazaki",
+   "name_ja": "東平安名崎",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Hennazaki, Bora, Gusukube, Miyakojima-shi, Okinawa",
+   "about": "A thin 2 km cape between the Pacific and the East China Sea, ending at a 24.5 m white lighthouse. Rugged coast and big rocks in the surf. Free.",
+   "about_ja": "太平洋と東シナ海に挟まれた全長約2kmの岬。先端に高さ24.5mの白い灯台。荒々しい海岸線が見どころ。入場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan: Miyako Island",
+     "url": "https://visitokinawajapan.com/destinations/miyako-islands/miyako-island/"
+    },
+    {
+     "label": "Walkerplus spot data: Higashi-Hennazaki",
+     "url": "https://summer.walkerplus.com/odekake/detail/ar1047s45138/data.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県宮古島市城辺町保良平安名"
+  },
+  {
+   "id": "kondoi-beach",
+   "name": "Kondoi Beach",
+   "name_ja": "コンドイビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Taketomi, Taketomi-cho, Yaeyama-gun, Okinawa",
+   "about": "Wide soft-sand beach on the west side with a shallow sandbar that is safe for kids. Toilets, changing rooms, picnic tables. Nishi Pier, 10 min walk away, is a sunset spot. Free.",
+   "about_ja": "島の西側の遠浅のビーチで子どもも安心。トイレ・更衣室あり。徒歩10分の西桟橋は夕日の名所。入場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan: Taketomi Island",
+     "url": "https://visitokinawajapan.com/destinations/yaeyama-islands/taketomi-island/"
+    },
+    {
+     "label": "Walkerplus spot data: Kondoi Beach",
+     "url": "https://summer.walkerplus.com/odekake/detail/ar1047s576306/data.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡竹富町竹富"
+  },
+  {
+   "id": "cape-irizaki",
+   "name": "Cape Irizaki (Japan's westernmost point)",
+   "name_ja": "西崎・日本最西端の碑",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Kubura, Yonaguni-cho, Yaeyama-gun, Okinawa",
+   "about": "A stone monument marks Japan's westernmost point; latest sunset in Japan, and on clear days Taiwan (111 km) is visible. Hammerhead shark diving offshore November-April. About 15 min by car from Yonaguni Airport.",
+   "about_ja": "日本最西端の碑が立つ岬。日本で最後に沈む夕日が見られ、晴れた日は台湾（111km）が見えることも。沖では11〜4月にハンマーヘッドシャークのダイビング。与那国空港から車で約15分。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan: Yonaguni Island",
+     "url": "https://visitokinawajapan.com/destinations/yaeyama-islands/yonaguni-island/"
+    },
+    {
+     "label": "Rurubu&more spot data: Cape Irizaki monument (address)",
+     "url": "https://rurubu.jp/andmore/spot/80043602"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県八重山郡与那国町久部良"
+  },
+  {
+   "id": "furuzamami-beach",
+   "name": "Furuzamami Beach",
+   "name_ja": "古座間味ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "1743 Zamami, Zamami-son, Shimajiri-gun, Okinawa",
+   "about": "Zamami's longest beach (800+ m) in 'Kerama Blue' water. Season Apr 18-Nov 30, 8:30-17:30. Lifeguard, showers, shop. Free. Humpback whale tours run January-April.",
+   "about_ja": "800m以上続く座間味島最長のビーチ。ケラマブルーの海。遊泳期間4/18〜11/30、8:30〜17:30。監視員・シャワー・売店あり。入場無料。1〜4月はホエールウォッチング。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Furuzamami Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/furuzamami-beach/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Zamami Island",
+     "url": "https://visitokinawajapan.com/destinations/kerama-islands/zamami-island/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡座間味村座間味1743",
+   "lat": 26.22299,
+   "lon": 127.29793
+  },
+  {
+   "id": "ama-beach",
+   "name": "Ama Beach",
+   "name_ja": "阿真ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Ama, Zamami-son, Shimajiri-gun, Okinawa",
+   "about": "Beach next to Zamami's campground (tents and rustic cottages). Sea turtles often seen. Season Apr 18-Nov 30. Free.",
+   "about_ja": "キャンプ場に隣接するビーチ（テント・コテージあり）。ウミガメに出会えることも。遊泳期間4/18〜11/30。入場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Ama Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/ama-beach/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡座間味村阿真",
+   "lat": 26.22653,
+   "lon": 127.28249
+  },
+  {
+   "id": "aharen-beach",
+   "name": "Aharen Beach",
+   "name_ja": "阿波連ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Aharen, Tokashiki-son, Okinawa",
+   "about": "Tokashiki's main arc of white sand, with cafes and bars nearby. Kayak tours go 800 m out to Hanari Island (clownfish). Season mid-April to November. Free entry.",
+   "about_ja": "渡嘉敷島を代表する白砂のビーチ。周辺にカフェやバー。800m沖の離島（ハナリ島）へのカヤックツアーが人気。遊泳期間4月中旬〜11月。入場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Aharen Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/aharen-beach/"
+    },
+    {
+     "label": "Visit Okinawa Japan: Tokashiki Island",
+     "url": "https://visitokinawajapan.com/destinations/kerama-islands/tokashiki-island/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡渡嘉敷村阿波連",
+   "lat": 26.17011,
+   "lon": 127.33561
+  },
+  {
+   "id": "tokashiku-beach",
+   "name": "Tokashiku Beach",
+   "name_ja": "渡嘉志久ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Tokashiki, Tokashiki-son, Okinawa",
+   "about": "West-coast beach with a reef where sea turtles feed; good sunsets. A snorkel tour is the safest way to explore. Season mid-April to November. Free.",
+   "about_ja": "ウミガメがエサを食べに来るサンゴ礁のある西海岸のビーチ。夕日も美しい。シュノーケルはツアー参加が安心。遊泳期間4月中旬〜11月。入場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Tokashiku Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/tokashiku-beach/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡渡嘉敷村渡嘉敷",
+   "lat": 26.18577,
+   "lon": 127.34532
+  },
+  {
+   "id": "hatenohama",
+   "name": "Hatenohama sandbar",
+   "name_ja": "ハテの浜",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Kumejima-cho, Shimajiri-gun, Okinawa (offshore; boat from Tomari Fisherina)",
+   "about": "A 7 km white-sand sandbar reached only by boat tour, about 20 min from Tomari Fisherina (30 min drive from Kume Airport). Snorkeling and manta dives on the reef.",
+   "about_ja": "船でしか行けない全長約7kmの白い砂州。久米島空港から車30分の泊フィッシャリーナから船で約20分。シュノーケルやマンタダイビングも。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan: Kume Island",
+     "url": "https://visitokinawajapan.com/destinations/kume-island/"
+    },
+    {
+     "label": "Rurubu&more spot data: Hatenohama (address, access)",
+     "url": "https://rurubu.jp/andmore/spot/80043435"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県島尻郡久米島町（泊フィッシャリーナから船で約20分）"
+  },
+  {
+   "id": "ie-gusukuyama",
+   "name": "Gusukuyama (Iejima Tatchu)",
+   "name_ja": "城山（伊江島タッチュー）",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Higashiemae, Ie-son, Kunigami-gun, Okinawa",
+   "about": "The 172 m peak in the middle of Ie Island and its symbol. Free to visit; parking for 20 cars. From Ie Port, 10 min by Ie bus to Chuo Kominkan stop, then 10 min walk.",
+   "about_ja": "伊江島の中央にそびえる標高172mの島のシンボル。見学自由、駐車場20台。伊江港から伊江バスで10分「中央公民館」下車、徒歩10分。",
+   "sources": [
+    {
+     "label": "Rurubu&more spot data: Gusukuyama (address, access)",
+     "url": "https://rurubu.jp/andmore/spot/80043255"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡伊江村東江上"
+  },
+  {
+   "id": "ie-beach",
+   "name": "Ie Beach",
+   "name_ja": "伊江ビーチ",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "2439 Higashiemae, Ie-son, Kunigami-gun, Okinawa",
+   "about": "Swimming beach with camping (extra fee) and BBQ (reserve ahead). Season May 1-Nov 30, 9:00-17:00. Paid entry, free parking.",
+   "about_ja": "キャンプ（別料金）やBBQ（要予約）もできる海水浴場。遊泳期間5/1〜11/30、9:00〜17:00。入場有料、駐車場無料。",
+   "sources": [
+    {
+     "label": "Visit Okinawa Japan beach info: Ie Beach",
+     "url": "https://visitokinawajapan.com/discover/beach-information/ie-beach/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡伊江村東江前2439",
+   "lat": 26.70985,
+   "lon": 127.81497
+  },
+  {
+   "id": "ryukyu-glass-village",
+   "name": "Ryukyu Glass Village",
+   "name_ja": "琉球ガラス村",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "169 Fukuji, Itoman City, Okinawa 901-0345",
+   "about": "Okinawa's largest-known Ryukyu glass workshop complex: watch glassblowing, free glass museum, shop and restaurant. Hands-on workshops include glass-blowing (reservation), engraving, painting, accessories and Ryukyu-glass kintsugi. About 25 minutes by car from Naha Airport.",
+   "about_ja": "琉球ガラスの工房・ショップ・美術館・レストランがある施設。吹きガラスなどの制作体験（一部予約制）ができる。入場無料、年中無休。",
+   "sources": [
+    {
+     "label": "Ryukyu Glass Village official site",
+     "url": "https://www.ryukyu-glass.co.jp/"
+    },
+    {
+     "label": "Okinawa Convention & Visitors Bureau (MICE): Ryukyu Glass Village",
+     "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-163"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-0345 沖縄県糸満市字福地169番地",
+   "phone": "098-997-4784",
+   "web": "https://www.ryukyu-glass.co.jp/",
+   "hours": "9:30-17:30, open year-round (official site; OCVB lists 9:00-18:00)"
+  },
+  {
+   "id": "tsuboya-pottery-museum",
+   "name": "Naha Municipal Tsuboya Pottery Museum",
+   "name_ja": "那覇市立壺屋焼物博物館",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1-9-32 Tsuboya, Naha City, Okinawa",
+   "about": "City museum at the west end of Tsuboya pottery street, showing Okinawan pottery from different eras plus a reproduction of a traditional Okinawan house. About 10 minutes' walk from Makishi or Asato monorail station.",
+   "about_ja": "壺屋やちむん通りの西端にある市立博物館。各時代の焼き物と沖縄の伝統家屋の再現を展示。",
+   "sources": [
+    {
+     "label": "OCVB (MICE): Tsuboya Pottery Museum",
+     "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-232/"
+    },
+    {
+     "label": "japan-guide.com: Tsuboya Pottery District",
+     "url": "https://www.japan-guide.com/e/e7115.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市壺屋1-9-32",
+   "phone": "098-862-3761",
+   "web": "http://www.edu.city.naha.okinawa.jp/tsuboya/",
+   "hours": "10:00-18:00 (last entry 17:30). Closed Mondays (open if a national holiday) and Dec 28-Jan 4."
+  },
+  {
+   "id": "tsuboya-yachimun-street",
+   "name": "Tsuboya Yachimun Street (Tsuboya pottery district)",
+   "name_ja": "壺屋やちむん通り",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "Tsuboya, Naha City, Okinawa (about 400 m south of Kokusai-dori, via Heiwa-dori arcade)",
+   "about": "A stone-paved street winding about 300 m through Naha's historic pottery quarter, lined with shops selling traditional and modern yachimun. Connects to Heiwa-dori arcade off Kokusai-dori; about 10 minutes' walk from Asato monorail station.",
+   "about_ja": "約300mの石畳の通りに、伝統からモダンまでのやちむんの店が並ぶ。国際通りから平和通り経由で歩ける。",
+   "sources": [
+    {
+     "label": "japan-guide.com: Tsuboya Pottery District",
+     "url": "https://www.japan-guide.com/e/e7115.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市壺屋",
+   "hours": "Varies by shop"
+  },
+  {
+   "id": "yachimun-no-sato-yomitan",
+   "name": "Yachimun no Sato (Yomitan Pottery Village)",
+   "name_ja": "やちむんの里",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "2653 Zakimi, Yomitan Village, Nakagami District, Okinawa",
+   "about": "Pottery village in green Yomitan, founded after Living National Treasure Kinjo Jiro moved his kiln here from Tsuboya in 1972. A big red-tiled climbing kiln sits at the center, with about 19 workshops scattered around, several selling their pottery.",
+   "about_ja": "1972年に人間国宝・金城次郎が窯を移したことから始まった焼き物の里。赤瓦の登り窯を中心に約19の工房が点在する。",
+   "sources": [
+    {
+     "label": "Rurubu: Yachimun no Sato",
+     "url": "https://rurubu.jp/andmore/spot/80043286"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡読谷村座喜味2653",
+   "phone": "098-982-9216 (Yomitan Village Commerce & Tourism Division)",
+   "hours": "Free to stroll; workshop hours and closed days vary"
+  },
+  {
+   "id": "bashofu-hall-kijoka",
+   "name": "Ogimi Village Bashofu Hall (Kijoka)",
+   "name_ja": "大宜味村立芭蕉布会館",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "454 Kijoka, Ogimi Village, Kunigami District, Okinawa",
+   "about": "Village hall for Kijoka bashofu, the banana-fiber cloth that is a national Important Intangible Cultural Property. Exhibits and sells bashofu goods; you can watch the production process (about 15 minutes).",
+   "about_ja": "国の重要無形文化財・喜如嘉の芭蕉布の展示・販売。製作工程を見学できる（約15分）。入館無料。",
+   "sources": [
+    {
+     "label": "Rurubu: Ogimi Village Bashofu Hall",
+     "url": "https://rurubu.jp/andmore/spot/80043102"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡大宜味村喜如嘉454",
+   "phone": "0980-44-3033",
+   "hours": "10:00-17:00; closed Sundays and occasional days"
+  },
+  {
+   "id": "national-theatre-okinawa",
+   "name": "National Theatre Okinawa",
+   "name_ja": "国立劇場おきなわ",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "4-14-1 Jitchaku, Urasoe City, Okinawa",
+   "about": "Japan's national stage for Okinawan traditional performing arts: kumiodori, Ryukyu dance, Okinawan theater and sanshin music. About 6 minutes by taxi from Kojima Station on the Yui Rail monorail; 209 free parking spaces. Check the official schedule for shows and workshops.",
+   "about_ja": "組踊、琉球舞踊、沖縄芝居、三線音楽などの伝統芸能の殿堂。ゆいレール古島駅からタクシーで約6分。",
+   "sources": [
+    {
+     "label": "National Theatre Okinawa official site",
+     "url": "https://www.nt-okinawa.or.jp/"
+    },
+    {
+     "label": "Mapple: National Theatre Okinawa",
+     "url": "https://www.mapple.net/spot/47010969/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県浦添市勢理客4丁目14-1",
+   "phone": "098-871-3350 (reception 10:00-17:30)",
+   "web": "https://www.nt-okinawa.or.jp/",
+   "hours": "Performance days vary; closed Dec 29-Jan 3 and maintenance periods"
+  },
+  {
+   "id": "shikinaen-royal-garden",
+   "name": "Shikinaen Royal Garden (UNESCO)",
+   "name_ja": "識名園",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "421-7 Maji, Naha City, Okinawa",
+   "about": "Late-18th-century second residence of the Ryukyu royal family, used for leisure and to receive foreign envoys. Stroll around the pond past a Chinese-style hexagonal pavilion and stone arched bridges. Part of the UNESCO Gusuku World Heritage listing. About 20 minutes by car from Naha Airport.",
+   "about_ja": "18世紀末に造られた琉球王家の別邸。池の周りに六角堂やアーチ橋がある回遊式庭園。世界遺産。",
+   "sources": [
+    {
+     "label": "OCVB (MICE): Shikina-en",
+     "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-293"
+    },
+    {
+     "label": "UNESCO World Heritage Centre: Gusuku Sites (972)",
+     "url": "https://whc.unesco.org/en/list/972/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市字真地421-7",
+   "phone": "098-855-5936",
+   "web": "http://www.city.naha.okinawa.jp/kakuka/kyouikubunkazai",
+   "hours": "9:00-17:30 (Apr-Sep), 9:00-17:00 (Oct-Mar); last entry 30 min before close. Closed Wednesdays (next day if Wednesday is a holiday)."
+  },
+  {
+   "id": "nakagusuku-castle-ruins",
+   "name": "Nakagusuku Castle Ruins (UNESCO)",
+   "name_ja": "中城城跡",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1258 Tomari, Nakagusuku Village, Nakagami District, Okinawa (management office: 503 Oshiro, Kitanakagusuku Village 901-2314)",
+   "about": "Castle ruins about 700 years old, largely in original condition, built of natural rock on a hilltop overlooking both the East China Sea and the Pacific. Known for its finely fitted limestone masonry. About 40 minutes by car from Naha Airport via the Okinawa Expressway.",
+   "about_ja": "約700年前の城跡で、ほぼ当時のまま残る。東シナ海と太平洋を見渡す高台にあり、精巧な石積みが見どころ。世界遺産。",
+   "sources": [
+    {
+     "label": "Nakagusuku Castle official site",
+     "url": "http://www.nakagusuku-jo.jp/"
+    },
+    {
+     "label": "OCVB (MICE): Nakagusuku Castle Ruins",
+     "url": "https://mice.okinawastory.jp/en/en-contents/after-mice/c-295"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県中頭郡中城村字泊1258番地（管理事務所：〒901-2314 沖縄県中頭郡北中城村字大城503番地）",
+   "phone": "098-935-5719",
+   "web": "http://www.nakagusuku-jo.jp/",
+   "hours": "8:30-17:00; until 18:00 May-Sep"
+  },
+  {
+   "id": "katsuren-castle-ruins",
+   "name": "Katsuren Castle Ruins and Amawari Park (UNESCO)",
+   "name_ja": "勝連城跡（あまわりパーク）",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "3807-2 Katsuren Haebaru, Uruma City, Okinawa 904-2311",
+   "about": "Hilltop castle on the Katsuren Peninsula, built on natural cliffs, known for its curving stone walls and 360-degree views. Its most famous lord, Amawari, made Katsuren rich through 15th-century overseas trade. Amawari Park at the foot opened in 2021 with artifact exhibits and weekend/holiday live shows retelling Amawari's story.",
+   "about_ja": "勝連半島の丘に建つ城跡で、曲線の城壁と360度の眺望が魅力。15世紀に海外交易で栄えた阿麻和利が有名。麓のあまわりパークで展示や週末の公演あり。",
+   "sources": [
+    {
+     "label": "Katsuren Castle official site",
+     "url": "https://www.katsuren-jo.jp/"
+    },
+    {
+     "label": "Guidoor/GLTJP: Katsuren Castle Ruins",
+     "url": "https://www.gltjp.com/ja/directory/item/15497/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-2311 沖縄県うるま市勝連南風原3807-2",
+   "phone": "098-978-2033",
+   "web": "https://www.katsuren-jo.jp/",
+   "hours": "9:00-18:00 (last entry 17:30), open year-round"
+  },
+  {
+   "id": "zakimi-castle-ruins",
+   "name": "Zakimi Castle Ruins and Yuntanza Museum (UNESCO)",
+   "name_ja": "座喜味城跡・ユンタンザミュージアム",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "Yuntanza Museum: 708-6 Zakimi, Yomitan Village, Nakagami District, Okinawa 904-0301 (beside the castle ruins)",
+   "about": "One of the nine UNESCO Gusuku sites, in Yomitan near Yachimun no Sato. The village-run Yuntanza Museum next to the ruins covers local history and sells the castle's goshuin-style stamp (gojoin).",
+   "about_ja": "世界遺産のグスクの一つ。隣接する村立ユンタンザミュージアムで読谷の歴史を紹介し、御城印も販売。",
+   "sources": [
+    {
+     "label": "UNESCO World Heritage Centre: Gusuku Sites (972)",
+     "url": "https://whc.unesco.org/en/list/972/"
+    },
+    {
+     "label": "Japan Museum Association: Yuntanza Museum",
+     "url": "https://www.museum.or.jp/museum/17787"
+    },
+    {
+     "label": "Yomitan Village official facility page",
+     "url": "http://www.vill.yomitan.okinawa.jp/facilities/post-13.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "ユンタンザミュージアム：〒904-0301 沖縄県中頭郡読谷村字座喜味708-6",
+   "phone": "098-958-3141 (museum)",
+   "web": "http://www.vill.yomitan.okinawa.jp/facilities/post-13.html",
+   "hours": "Museum 9:00-18:00 (entry until 17:30); closed Wednesdays, Dec 28-Jan 4, and some exhibit-change days"
+  },
+  {
+   "id": "kokusai-dori",
+   "name": "Kokusai-dori (International Street)",
+   "name_ja": "国際通り",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "Kokusai-dori, Naha City, Okinawa (Makishi area)",
+   "about": "Naha's main street, about 1.6 km long with palm trees and some 470 shops. Before the war it was wetland of graves and potato fields; a new road opened in 1934. After the 1945 Battle of Okinawa leveled the area, the Ernie Pyle International Theater opened in 1948, and a visiting American journalist's 1949 description of the fast rebuild as a 'miracle mile' stuck. The street was named Kokusai-dori (after the theater) in 1950 and turned to souvenir shops after the 1972 reversion. Gateway to Heiwa-dori arcade and Tsuboya.",
+   "about_ja": "那覇市の全長約1.6km、約470店舗が並ぶ通り。戦後の急速な復興は「奇跡の一マイル」と呼ばれた。1950年にアーニー・パイル国際劇場にちなみ命名。",
+   "sources": [
+    {
+     "label": "Cabinet Office, Okinawa reversion 50th anniversary: Kokusai-dori",
+     "url": "https://www8.cao.go.jp/okinawa/8/2023/okinawahukki50/content/sightseeing01.html"
+    },
+    {
+     "label": "Naha Kokusai-dori shopping association: roots",
+     "url": "https://naha-kokusaidori.okinawa/about/roots/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市 国際通り（牧志周辺）",
+   "web": "https://naha-kokusaidori.okinawa/",
+   "hours": "Varies by shop"
   }
  ]
 }
