@@ -17,3 +17,4 @@ main{max-width:860px;margin:0 auto;padding:1rem}
 .listing h3{font-size:1.1rem}.listing p{margin:.35rem 0}.tag{font-size:.85rem;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.03em}
 .cathead{margin-top:1.5rem}.count{color:var(--muted);font-weight:400;font-size:1rem}a.card{color:inherit;text-decoration:none}a.card:hover{border-color:var(--red)}
 .tbl{border-collapse:collapse;width:100%;background:#fff}.tbl th,.tbl td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left}.tbl th{background:#f5f1e8}caption{text-align:left;font-weight:700;padding:.3rem 0}
+.jump p{line-height:2}

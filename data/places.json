@@ -286,7 +286,7 @@
    "id": "shurijo",
    "name": "Shurijo Castle Park",
    "name_ja": "首里城公園",
-   "category": "visit",
+   "category": "culture",
    "region": "okinawa",
    "address": "1-2 Shurikinjo-cho, Naha, Okinawa 903-0815, Japan",
    "address_ja": "〒903-0815 沖縄県那覇市首里金城町1-2",
@@ -312,7 +312,7 @@
    "id": "okinawa-museum",
    "name": "Okinawa Prefectural Museum & Art Museum",
    "name_ja": "沖縄県立博物館・美術館",
-   "category": "visit",
+   "category": "culture",
    "region": "okinawa",
    "address": "3-1-1 Omoromachi, Naha, Okinawa, Japan",
    "address_ja": "沖縄県那覇市おもろまち3-1-1",
@@ -433,7 +433,7 @@
    "id": "churaumi",
    "name": "Okinawa Churaumi Aquarium",
    "name_ja": "沖縄美ら海水族館",
-   "category": "visit",
+   "category": "family",
    "region": "okinawa",
    "address": "424 Ishikawa, Motobu-cho, Kunigami-gun, Okinawa 905-0206, Japan",
    "address_ja": "〒905-0206 沖縄県国頭郡本部町石川424",
@@ -792,7 +792,7 @@
    "id": "tamaudun",
    "name": "Tamaudun (Royal Mausoleum)",
    "name_ja": "玉陵（たまうどぅん）",
-   "category": "visit",
+   "category": "culture",
    "region": "okinawa",
    "address": "1-3 Shurikinjo-cho, Naha, Okinawa, Japan",
    "address_ja": "沖縄県那覇市首里金城町1-3",
@@ -810,7 +810,7 @@
    "id": "sonohyan",
    "name": "Sonohyan-Utaki Stone Gate",
    "name_ja": "園比屋武御嶽石門",
-   "category": "visit",
+   "category": "culture",
    "region": "okinawa",
    "address": "1-2 Shurikinjo-cho, Naha, Okinawa, Japan",
    "address_ja": "沖縄県那覇市首里金城町1-2",
@@ -953,6 +953,415 @@
     }
    ],
    "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-hamby",
+   "name": "CoCo Ichibanya Curry House, Chatan Hamby",
+   "name_ja": "カレーハウスCoCo壱番屋 沖縄北谷ハンビー店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "10-3 Kitamae 1-chome, Chatan, Nakagami-gun, Okinawa 904-0117, Japan",
+   "about": "Japan's biggest curry chain, a Marine favorite, near Camp Foster and the Hamby area. Pick your spice level and toppings.",
+   "about_ja": "日本最大のカレーチェーン。辛さとトッピングを選べる。",
+   "sources": [
+    {
+     "label": "CoCo Ichibanya store page 1557 (via Apple Maps)",
+     "url": "https://maps.apple.com/place?place-id=I6292897924D76507"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0117 沖縄県中頭郡北谷町北前1-10-3",
+   "phone": "098-926-2371",
+   "web": "https://tenpo.ichibanya.co.jp/map/1557"
+  },
+  {
+   "id": "coco-kokutai",
+   "name": "CoCo Ichibanya Curry House, Chatan Kokutai Road",
+   "name_ja": "CoCo壱番屋 沖縄北谷国体道路店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "844-1 Kamisedo, Chatan, Nakagami-gun, Okinawa 904-0101, Japan",
+   "about": "CoCo Ichibanya on Kokutai Road in Chatan.",
+   "about_ja": "北谷・国体道路沿いのCoCo壱番屋。",
+   "sources": [
+    {
+     "label": "Tripadvisor",
+     "url": "https://www.tripadvisor.com/ShowUserReviews-g1025634-d6071334-r556833361-Coco_Ichibanya_Okinawa_Chatan_Kokutai_Road-Chatan_cho_Nakagami_gun_Okinawa_Pref.html"
+    },
+    {
+     "label": "TripTap",
+     "url": "https://triptap.com/places/jp/okinawa/chatan/coco-ichibanya-t000bfda"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0101 沖縄県中頭郡北谷町字上勢頭844-1"
+  },
+  {
+   "id": "coco-ameku",
+   "name": "CoCo Ichibanya Curry House, Naha Ameku",
+   "name_ja": "CoCo壱番屋 那覇天久",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1-28 Ameku, Naha, Okinawa 900-0005, Japan",
+   "about": "CoCo Ichibanya in Naha's Ameku area, open late.",
+   "about_ja": "那覇・天久のCoCo壱番屋。",
+   "sources": [
+    {
+     "label": "Wanderlog",
+     "url": "https://wanderlog.com/place/details/3698528/coco-ichibanya"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-haebaru",
+   "name": "CoCo Ichibanya Curry House, Haebaru",
+   "name_ja": "CoCo壱番屋 南風原",
+   "category": "food",
+   "region": "okinawa",
+   "address": "552 Kanegusuku, Haebaru, Shimajiri-gun, Okinawa 901-1111, Japan",
+   "about": "CoCo Ichibanya in Haebaru, south of Naha.",
+   "about_ja": "南風原のCoCo壱番屋。",
+   "sources": [
+    {
+     "label": "Wanderlog",
+     "url": "https://wanderlog.com/place/details/3204103/coco-ichibanya"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "coco-itoman",
+   "name": "CoCo Ichibanya Curry House, Itoman",
+   "name_ja": "CoCo壱番屋 糸満",
+   "category": "food",
+   "region": "okinawa",
+   "address": "770-1 Shiohira, Itoman, Okinawa 901-0302, Japan",
+   "about": "Newer CoCo Ichibanya in Itoman, handy on the way to the southern peace memorials.",
+   "about_ja": "糸満のCoCo壱番屋。南部戦跡めぐりの途中に。",
+   "sources": [
+    {
+     "label": "Wanderlog",
+     "url": "https://wanderlog.com/place/details/2988140/coco-ichibanya"
+    }
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "american-village",
+   "name": "Mihama American Village",
+   "name_ja": "美浜アメリカンビレッジ",
+   "category": "shopping",
+   "region": "okinawa",
+   "address": "15-69 Mihama, Chatan, Nakagami-gun, Okinawa 904-0115, Japan",
+   "about": "Shops, restaurants, a Ferris wheel and Sunset Beach on the Chatan waterfront, about 10:00–22:00. Bus 120 from Naha Bus Terminal to Kuwae stop, then a 3-minute walk.",
+   "about_ja": "北谷の海沿いのショッピング・グルメエリア。サンセットビーチ。",
+   "sources": [
+    {
+     "label": "Trip.com",
+     "url": "https://www.trip.com/moments/poi-american-village-10559291/"
+    },
+    {
+     "label": "WAmazing: best things to do in Okinawa",
+     "url": "https://www.wamazing.com/media/article/a-243/"
+    },
+    {
+     "label": "Japan Travel Planning: things to do in Okinawa",
+     "url": "https://japantravelplanning.com/things-to-do-in-okinawa/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0115 沖縄県中頭郡北谷町美浜",
+   "web": "https://www.okinawa-americanvillage.com/en/"
+  },
+  {
+   "id": "makishi",
+   "name": "First Makishi Public Market",
+   "name_ja": "第一牧志公設市場",
+   "category": "food",
+   "region": "okinawa",
+   "address": "2-10-1 Matsuo, Naha, Okinawa, Japan",
+   "about": "Naha's market off Kokusai-dōri: buy fresh seafood downstairs and have it cooked upstairs. Another guide lists 2-7-10 Matsuo; the market was rebuilt, so confirm before going.",
+   "about_ja": "国際通り近くの市場。1階で魚を買い2階で調理してもらえる。",
+   "sources": [
+    {
+     "label": "GLT Japan: 30 places to visit in Okinawa",
+     "url": "https://www.gltjp.com/en/article/item/20222/"
+    },
+    {
+     "label": "MATCHA",
+     "url": "https://matcha-jp.com/en/11504"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県那覇市松尾2-10-1"
+  },
+  {
+   "id": "naminoue",
+   "name": "Naminoue Shrine",
+   "name_ja": "波上宮",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1-25-11 Wakasa, Naha, Okinawa 900-0031, Japan",
+   "about": "Clifftop shrine above Naminoue Beach, head of the Eight Shrines of Ryukyu; locals call it Nanmin-san.",
+   "about_ja": "琉球八社の筆頭。崖の上に立つ神社。",
+   "sources": [
+    {
+     "label": "GLT Japan: 30 places to visit in Okinawa",
+     "url": "https://www.gltjp.com/en/article/item/20222/"
+    },
+    {
+     "label": "MATCHA",
+     "url": "https://matcha-jp.com/en/11504"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒900-0031 沖縄県那覇市若狭1-25-11",
+   "phone": "098-868-3697"
+  },
+  {
+   "id": "okinawa-world",
+   "name": "Okinawa World and Gyokusendo Cave",
+   "name_ja": "おきなわワールド・玉泉洞",
+   "category": "family",
+   "region": "okinawa",
+   "address": "1336 Maekawa, Tamagusuku, Nanjo, Okinawa 901-0616, Japan",
+   "about": "Culture theme park with the Gyokusendo limestone cave, crafts and eisa dance.",
+   "about_ja": "鍾乳洞・玉泉洞のあるテーマパーク。",
+   "sources": [
+    {
+     "label": "Japan Travel Planning: things to do in Okinawa",
+     "url": "https://japantravelplanning.com/things-to-do-in-okinawa/"
+    },
+    {
+     "label": "MATCHA",
+     "url": "https://matcha-jp.com/en/11504"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒901-0616 沖縄県南城市玉城前川1336"
+  },
+  {
+   "id": "ryukyu-mura",
+   "name": "Ryukyu Mura",
+   "name_ja": "琉球村",
+   "category": "culture",
+   "region": "okinawa",
+   "address": "1130 Yamada, Onna, Kunigami-gun, Okinawa, Japan",
+   "about": "Living-history village of restored Ryukyu houses with sanshin, eisa and hands-on crafts.",
+   "about_ja": "古民家を移築した体験型施設。三線、エイサー、工芸体験。",
+   "sources": [
+    {
+     "label": "Japan Travel Planning: things to do in Okinawa",
+     "url": "https://japantravelplanning.com/things-to-do-in-okinawa/"
+    },
+    {
+     "label": "Trip.com guide",
+     "url": "https://us.trip.com/travel-guide/destination/okinawa-prefecture-292/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡恩納村山田1130"
+  },
+  {
+   "id": "manzamo",
+   "name": "Cape Manzamo",
+   "name_ja": "万座毛",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Onna, Onna-son, Kunigami-gun, Okinawa 904-0411, Japan",
+   "about": "Clifftop meadow over the sea with the elephant-trunk rock; a sunset spot.",
+   "about_ja": "象の鼻の形の岩で知られる景勝地。",
+   "sources": [
+    {
+     "label": "GLT Japan: 30 places to visit in Okinawa",
+     "url": "https://www.gltjp.com/en/article/item/20222/"
+    },
+    {
+     "label": "Japan Travel Planning: things to do in Okinawa",
+     "url": "https://japantravelplanning.com/things-to-do-in-okinawa/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒904-0411 沖縄県国頭郡恩納村恩納"
+  },
+  {
+   "id": "kouri",
+   "name": "Kouri Bridge and Kouri Island",
+   "name_ja": "古宇利大橋・古宇利島",
+   "category": "nature",
+   "region": "okinawa",
+   "address": "Kouri, Nakijin, Kunigami-gun, Okinawa, Japan",
+   "about": "The 1,960-meter bridge from Yagaji Island to Kouri Island, with beaches and Heart Rock, near Churaumi Aquarium. One guide lists the address as 2525 Kouri.",
+   "about_ja": "全長1,960mの橋で結ばれた島。ハートロック。",
+   "sources": [
+    {
+     "label": "WAmazing: best things to do in Okinawa",
+     "url": "https://www.wamazing.com/media/article/a-243/"
+    },
+    {
+     "label": "GLT Japan: 30 places to visit in Okinawa",
+     "url": "https://www.gltjp.com/en/article/item/20222/"
+    },
+    {
+     "label": "iTravelZhi",
+     "url": "https://en.itravelblog.net/must-visit-places-in-okinawa/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県国頭郡今帰仁村古宇利"
+  },
+  {
+   "id": "camp-foster",
+   "name": "MCB Camp Foster",
+   "name_ja": "キャンプ・フォスター",
+   "category": "military",
+   "region": "okinawa",
+   "address": "MCB Camp Foster, Okinawa, Japan (GPS 26.295551, 127.760769)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.295551,
+   "lon": 127.760769
+  },
+  {
+   "id": "mcas-futenma",
+   "name": "MCAS Futenma",
+   "name_ja": "普天間飛行場",
+   "category": "military",
+   "region": "okinawa",
+   "address": "MCAS Futenma, Okinawa, Japan (GPS 26.276927, 127.748098)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.276927,
+   "lon": 127.748098
+  },
+  {
+   "id": "camp-hansen",
+   "name": "MCB Camp Hansen",
+   "name_ja": "キャンプ・ハンセン",
+   "category": "military",
+   "region": "okinawa",
+   "address": "MCB Camp Hansen, Okinawa, Japan (GPS 26.454895, 127.916902)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.454895,
+   "lon": 127.916902
+  },
+  {
+   "id": "camp-schwab",
+   "name": "MCB Camp Schwab",
+   "name_ja": "キャンプ・シュワブ",
+   "category": "military",
+   "region": "okinawa",
+   "address": "MCB Camp Schwab, Okinawa, Japan (GPS 26.608174, 128.149338)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.608174,
+   "lon": 128.149338
+  },
+  {
+   "id": "camp-kinser",
+   "name": "Camp Kinser",
+   "name_ja": "キャンプ・キンザー",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Camp Kinser, Okinawa, Japan (GPS 26.246332, 127.695861)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.246332,
+   "lon": 127.695861
+  },
+  {
+   "id": "camp-gonsalves",
+   "name": "MCB Camp Gonsalves",
+   "name_ja": "キャンプ・ゴンサルベス",
+   "category": "military",
+   "region": "okinawa",
+   "address": "MCB Camp Gonsalves, Okinawa, Japan (GPS 26.768398, 128.285292)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.768398,
+   "lon": 128.285292
+  },
+  {
+   "id": "kadena",
+   "name": "Kadena Air Base",
+   "name_ja": "嘉手納基地",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Kadena Air Base, Okinawa, Japan (GPS 26.33182, 127.751887)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.33182,
+   "lon": 127.751887
+  },
+  {
+   "id": "torii",
+   "name": "Torii Station",
+   "name_ja": "トリイ・ステーション",
+   "category": "military",
+   "region": "okinawa",
+   "address": "Torii Station, Okinawa, Japan (GPS 26.385201, 127.739248)",
+   "about": "U.S. installation on Okinawa; access requires DoD authorization. Pin from the official GPS coordinates.",
+   "about_ja": "在沖米軍施設。立ち入りには許可が必要。",
+   "sources": [
+    {
+     "label": "Marine Corps Base Camp Butler: arrival directions (GPS)",
+     "url": "https://www.mcbbutler.marines.mil/Welcome-Aboard/Arrival-Directions/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "lat": 26.385201,
+   "lon": 127.739248
   }
  ]
 }

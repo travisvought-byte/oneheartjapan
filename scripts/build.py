@@ -5,10 +5,13 @@ DATA = json.loads((ROOT / 'data/places.json').read_text(encoding='utf-8'))
 GC = '<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
 NAV = [('ohio.html', 'Ohio &amp; Japan', 'オハイオと日本'), ('okinawa.html', 'Okinawa', '沖縄'), ('military.html', 'Military families', '米軍関係者'),
        ('isshinryu.html', 'Isshin-ryū', '一心流'), ('directory.html', 'Directory', 'ディレクトリ'),
-       ('getting-there.html', 'Getting there', '渡航'), ('know.html', 'Know before you go', '渡航前に')]
+       ('history.html', 'History', '歴史'), ('map.html', 'Map', '地図'), ('getting-there.html', 'Getting there', '渡航'), ('know.html', 'Know before you go', '渡航前に')]
 CAT = {'community': ('🤝', 'Community groups', '交流団体'), 'school': ('🏫', 'Schools and language', '学校・日本語'),
        'visit': ('📍', 'Places to visit', '見どころ'), 'government': ('🏛️', 'Government offices', '公的機関'),
        'garden': ('🌸', 'Japanese gardens', '日本庭園'), 'history': ('🕊️', 'History and peace memorials', '歴史・平和祈念'),
+       'culture': ('🏯', 'Culture and sights', '文化・名所'), 'nature': ('🌊', 'Nature and views', '自然・絶景'),
+       'family': ('🐠', 'Family fun', '家族で楽しむ'), 'food': ('🍛', 'Food (yes, CoCo Ichibanya)', 'グルメ（CoCo壱番屋も）'),
+       'shopping': ('🛍️', 'Shopping and nightlife', 'ショッピング'), 'military': ('🎖️', 'U.S. bases', '米軍基地'),
        'travel': ('✈️', 'Getting there', '渡航・旅行会社'),
        'isshinryu': ('🥋', 'Isshin-ryū and karate', '一心流・空手')}
 REGION = {'ohio': ('Ohio, the Heart of America', 'オハイオ州（アメリカのハート）'), 'usa': ('Across the United States', '全米'), 'okinawa': ('Okinawa', '沖縄')}
@@ -76,6 +79,27 @@ def generated():
     return out
 
 
+
+def map_page():
+    pts = [{'id': p['id'], 'n': p['name'], 'nj': p['name_ja'], 'a': p['address'], 'c': CAT[p['category']][0] + ' ' + CAT[p['category']][1], 'lat': p['lat'], 'lon': p['lon']} for p in DATA['places'] if 'lat' in p]
+    total = len(DATA['places'])
+    body = f"""<h1><span class="en">Map</span><span class="ja">地図</span></h1>
+<p class="en">{len(pts)} of {total} places are pinned so far. A pin goes on only when we have coordinates for the real street address, never a city center; every other place has a Map link on its card in the <a href="directory.html">directory</a>.</p>
+<p class="ja">{total}件中{len(pts)}件を表示。正確な住所の座標が確認できたものだけをピン留めしています。</p>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<div id="map" role="region" aria-label="Map of places" style="height:70vh;border-radius:10px;border:1px solid #e5e1d8"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+var P={json.dumps(pts, ensure_ascii=False)};
+var m=L.map('map').setView([26.33,127.8],9);
+L.tileLayer('https://{{s}}.tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png',{{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}}).addTo(m);
+var g=[];P.forEach(function(p){{var ja=document.body.getAttribute('data-l')==='ja';var mk=L.marker([p.lat,p.lon],{{title:p.n}}).addTo(m).bindPopup('<strong>'+(ja?p.nj:p.n)+'</strong><br>'+p.c+'<br>'+p.a+'<br><a href="directory.html#'+p.id+'">Details</a>');g.push([p.lat,p.lon]);}});
+</script>
+<h2><span class="en">Pinned places</span><span class="ja">ピン留めした場所</span></h2>
+<ul>""" + ''.join(f'<li><a href="directory.html#{p["id"]}">{e(p["n"])}</a> ({e(p["c"])})</li>' for p in pts) + '</ul>'
+    return body
+
+
 def main():
     pages = {}
     for f in sorted((ROOT / 'src').glob('*.html')):
@@ -86,6 +110,7 @@ def main():
         body = re.sub(r'\{\{list:(\w+):(\w+)\}\}', lambda m: listing([p for p in DATA['places'] if p['region'] == m.group(1) and (m.group(2) == 'all' or p['category'] == m.group(2))]), body)
         pages[f.name] = (title, body)
     pages.update(generated())
+    pages['map.html'] = ('Map', map_page())
     for fn, (title, body) in pages.items():
         (ROOT / fn).write_text(shell(fn, title, body), encoding='utf-8')
     sm = ''.join(f'<url><loc>https://oneheartjapan.com/{fn}</loc></url>' for fn in sorted(pages))
