@@ -12648,11 +12648,17 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 7426 BROADVIEW RD, PARMA, OH, 44134",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7426%20Broadview%20Road%2C%20Parma%2C%20OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "216-232-1161",
-   "web": "https://watamioh.com"
+   "web": "https://watamioh.com",
+   "lat": 41.364549,
+   "lon": -81.684671
   },
   {
    "id": "oh-omizu",
@@ -12667,11 +12673,17 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 6843 RIDGE RD, PARMA, OH, 44129",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6843%20Ridge%20Road%2C%20Parma%2C%20OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "440-340-0888",
-   "web": "https://omizuparma.com"
+   "web": "https://omizuparma.com",
+   "lat": 41.378961,
+   "lon": -81.73464
   },
   {
    "id": "oh-issho-ni-ramen",
@@ -12686,10 +12698,16 @@
     {
      "label": "Cleveland Magazine, Issho Ni Ramen (Apr 25, 2024)",
      "url": "https://clevelandmagazine.com/food-drink/issho-ni-ramen-offers-one-of-the-best-ramen-and-sushi-experience-in-cleveland-best-restaurants"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 34302 EUCLID AVE, WILLOUGHBY, OH, 44094",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=34302%20Euclid%20Ave.%2C%20Unit%201-2%2C%20Willoughby%2C%20OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://isshoniramen.com"
+   "web": "https://isshoniramen.com",
+   "lat": 41.623801,
+   "lon": -81.444643
   },
   {
    "id": "oh-hokkaido-revolving-sushi",
@@ -12704,9 +12722,15 @@
     {
      "label": "Columbus Monthly / Columbus Dispatch (via AOL), Linda Lee Baird",
      "url": "https://www.aol.com/articles/hokkaido-revolving-sushi-bar-now-110456140.html"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 1466 BETHEL RD, COLUMBUS, OH, 43220",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1466%20Bethel%20Rd%2C%20Columbus%2C%20OH&benchmark=Public_AR_Current&format=json"
     }
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-21",
+   "lat": 40.063816,
+   "lon": -83.058181
   },
   {
    "id": "oh-mi-ramen-bellbrook",
@@ -12721,11 +12745,17 @@
     {
      "label": "Dayton Daily News, June 2, 2025",
      "url": "https://www.daytondailynews.com/local/mi-ramen-with-authentic-japanese-cuisine-opening-in-bellbrook/HTDPVYRCJRFWDLNZLJS5SXQ5HM"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 4457 W FRANKLIN ST, BELLBROOK, OH, 45305",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4457%20W.%20Franklin%20St.%2C%20Bellbrook%2C%20OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "937-709-9005",
-   "web": "https://www.facebook.com/profile.php?id=61575014554705"
+   "web": "https://www.facebook.com/profile.php?id=61575014554705",
+   "lat": 39.637956,
+   "lon": -84.108521
   },
   {
    "id": "oh-dozo-dayton",
@@ -12744,10 +12774,16 @@
     {
      "label": "DŌZO official site (bookings via Tock)",
      "url": "https://dozo-sushi.com"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 607 E 3RD ST, DAYTON, OH, 45402",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=607%20E.%20Third%20St.%2C%20Dayton%2C%20OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://dozo-sushi.com"
+   "web": "https://dozo-sushi.com",
+   "lat": 39.760996,
+   "lon": -84.182989
   },
   {
    "id": "senagajima-umikaji-terrace",
@@ -12762,13 +12798,19 @@
     {
      "label": "Senagajima Umikaji Terrace (official)",
      "url": "https://www.umikajiterrace.com/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 瀬長島ウミカジテラス (way 1016587971)",
+     "url": "https://www.openstreetmap.org/way/1016587971"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-0233 沖縄県豊見城市瀬長174番地6",
    "phone": "098-851-7446",
    "web": "https://www.umikajiterrace.com/",
-   "hours": "10:00-21:00, open every day; shops/services/experiences 10:00-20:00; food from 11:00 (per official site; hours vary by shop)"
+   "hours": "10:00-21:00, open every day; shops/services/experiences 10:00-20:00; food from 11:00 (per official site; hours vary by shop)",
+   "lat": 26.1763883,
+   "lon": 127.6404055
   },
   {
    "id": "oh-momohana-canton",
@@ -12787,12 +12829,18 @@
     {
      "label": "City Lifestyle, Sept 2023",
      "url": "https://citylifestyle.com/articles/new-cuisine-comes-to-canton"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 4370 BELDEN VILLAGE ST NW, CANTON, OH, 44718",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4370%20Belden%20Village%20Street%20NW%2C%20Canton%2C%20OH%2044718&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "234-999-1500",
    "web": "https://momohanaoh.com",
-   "hours": "Mon-Thu 11:00-21:30; Fri-Sat 11:00-22:00; Sun 11:00-21:00"
+   "hours": "Mon-Thu 11:00-21:30; Fri-Sat 11:00-22:00; Sun 11:00-21:00",
+   "lat": 40.855842,
+   "lon": -81.430158
   },
   {
    "id": "oh-edamame-ramen-niles",
@@ -12811,10 +12859,16 @@
     {
      "label": "Business Journal Daily, Jan 24, 2023 (ribbon cutting)",
      "url": "https://businessjournaldaily.com/?p=181927"
+    },
+    {
+     "label": "Coordinates: US Census Geocoder: 760 YOUNGSTOWN WARREN RD, NILES, OH, 44446",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=760%20Youngstown-Warren%20Road%2C%20Niles%2C%20OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
-   "hours": "Daily 11:00-21:30 (as reported Jan 2023)"
+   "hours": "Daily 11:00-21:30 (as reported Jan 2023)",
+   "lat": 41.196427,
+   "lon": -80.728272
   },
   {
    "id": "ginowan-tourism-association",
@@ -12829,12 +12883,18 @@
     {
      "label": "Ginowan City tourism guidebook (PDF)",
      "url": "https://www.city.ginowan.lg.jp/material/files/group/17/guidebok.pdf"
+    },
+    {
+     "label": "Coordinates: GSI AddressSearch: 沖縄県宜野湾市大山七丁目１０番２７号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%AE%9C%E9%87%8E%E6%B9%BE%E5%B8%82%E5%A4%A7%E5%B1%B17-10-27"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2223 沖縄県宜野湾市大山7-10-27 宜野湾マリン支援センター1階",
    "phone": "098-897-2764",
-   "web": "https://ginowan.info"
+   "web": "https://ginowan.info",
+   "lat": 26.283768,
+   "lon": 127.743111
   },
   {
    "id": "tedako-hall",
@@ -12869,12 +12929,18 @@
     {
      "label": "Urasoe City English living guide 2019 (PDF)",
      "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    },
+    {
+     "label": "Coordinates: GSI AddressSearch: 沖縄県浦添市勢理客四丁目１３番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%8B%A2%E7%90%86%E5%AE%A24-13-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2122 沖縄県浦添市勢理客4-13-1",
    "web": "http://yuinomachi.jp/",
-   "hours": "9:00-22:00 (per 2019 city guide)"
+   "hours": "9:00-22:00 (per 2019 city guide)",
+   "lat": 26.244745,
+   "lon": 127.689537
   },
   {
    "id": "jica-okinawa-center",
@@ -12889,11 +12955,17 @@
     {
      "label": "Urasoe City English living guide 2019 (PDF)",
      "url": "https://www.city.urasoe.lg.jp/doc/609e7c443d59ae2434bfeb00/file_contents/10_v2019.pdf"
+    },
+    {
+     "label": "Coordinates: GSI AddressSearch: 沖縄県浦添市前田１１４３番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%89%8D%E7%94%B01143-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒901-2552 沖縄県浦添市前田1143-1",
-   "phone": "098-876-6000"
+   "phone": "098-876-6000",
+   "lat": 26.238405,
+   "lon": 127.729118
   },
   {
    "id": "ana-sports-park-urasoe",
@@ -13244,12 +13316,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e6%9c%89%e9%99%90%e4%bc%9a%e7%a4%be%e5%85%ab%e9%87%8d%e6%b3%89%e9%85%92%e9%80%a0/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県石垣市石垣１８３４番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E7%9F%B3%E5%9E%A31834"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0023 沖縄県石垣市石垣1834",
    "phone": "0980-83-8000",
-   "hours": "9:00-16:00"
+   "hours": "9:00-16:00",
+   "lat": 24.365736,
+   "lon": 124.145569
   },
   {
    "id": "seifuku-shuzo",
@@ -13264,12 +13342,18 @@
     {
      "label": "Ishigaki City Tourism Exchange Association (yaeyama.or.jp)",
      "url": "https://yaeyama.or.jp/%e8%ab%8b%e7%a6%8f%e9%85%92%e9%80%a0%e6%9c%89%e9%99%90%e4%bc%9a%e7%a4%be/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県石垣市宮良９５９番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%AD%97%E5%AE%AE%E8%89%AF959"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒907-0243 沖縄県石垣市字宮良959番地",
    "phone": "0980-84-4118",
-   "hours": "10:00-17:00"
+   "hours": "10:00-17:00",
+   "lat": 24.356497,
+   "lon": 124.217751
   },
   {
    "id": "ogimi-shokudo",
@@ -13324,12 +13408,18 @@
     {
      "label": "Yomitan Village Tourism Association (official)",
      "url": "https://www.yomitan-kankou.jp/eng/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県読谷村喜名２３４６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E8%AA%AD%E8%B0%B7%E6%9D%91%E5%96%9C%E5%90%8D2346-11"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0302 沖縄県中頭郡読谷村喜名2346-11（読谷村地域振興センター1階）",
    "phone": "098-958-6494",
-   "web": "https://www.yomitan-kankou.jp/eng/"
+   "web": "https://www.yomitan-kankou.jp/eng/",
+   "lat": 26.386316,
+   "lon": 127.745987
   },
   {
    "id": "yume-plaza-okinawa-tourism-center",
@@ -13344,6 +13434,10 @@
     {
      "label": "Okinawa City Tourism and Products Promotion Association (official)",
      "url": "https://www.koza.ne.jp/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県沖縄市上地一丁目１番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B2%96%E7%B8%84%E5%B8%82%E4%B8%8A%E5%9C%B01-1-1"
     }
    ],
    "checked": "2026-12-21",
@@ -13351,7 +13445,9 @@
    "phone": "098-989-5566",
    "web": "https://www.koza.ne.jp/",
    "hours": "Mon-Fri 8:30-19:00; Sat, Sun and holidays 10:00-18:00",
-   "fax": "098-989-5567"
+   "fax": "098-989-5567",
+   "lat": 26.335577,
+   "lon": 127.799416
   },
   {
    "id": "miyakojima-kaihoukan",
@@ -13370,13 +13466,19 @@
     {
      "label": "Visit Okinawa Japan: Three Days on Miyako Island",
      "url": "https://visitokinawajapan.com/?p=17367"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県宮古島市城辺保良５９１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82%E5%9F%8E%E8%BE%BA%E5%AD%97%E4%BF%9D%E8%89%AF591-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒906-0101 沖縄県宮古島市城辺字保良591-1",
    "phone": "0980-77-2323",
    "web": "https://kaihoukan.co.jp/",
-   "hours": "9:00-17:00, open year-round"
+   "hours": "9:00-17:00, open year-round",
+   "lat": 24.727999,
+   "lon": 125.428337
   },
   {
    "id": "miyakojima-taiken-craft-village",
@@ -13395,13 +13497,19 @@
     {
      "label": "Visit Okinawa Japan: Three Days on Miyako Island",
      "url": "https://visitokinawajapan.com/?p=17367"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県宮古島市平良東仲宗根添１１６６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82%E5%B9%B3%E8%89%AF%E6%9D%B1%E4%BB%B2%E5%AE%97%E6%A0%B9%E6%B7%BB1166-286"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒906-0011 宮古島市平良東仲宗根添1166-286 宮古島市熱帯植物園内",
    "phone": "0980-73-4111",
    "web": "https://miyakotaiken.com/",
-   "hours": "10:00-18:00, Monday-Sunday"
+   "hours": "10:00-18:00, Monday-Sunday",
+   "lat": 24.80353,
+   "lon": 125.31636
   },
   {
    "id": "miyakojima-botanical-garden",
@@ -13420,13 +13528,19 @@
     {
      "label": "Crafts Village official site (address of garden grounds)",
      "url": "https://miyakotaiken.com/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県宮古島市平良東仲宗根添１１６６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82%E5%B9%B3%E8%89%AF%E6%9D%B1%E4%BB%B2%E5%AE%97%E6%A0%B9%E6%B7%BB1166-286"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県宮古島市平良東仲宗根添（体験工芸村と同じ敷地、1166-286）",
    "phone": "0980-76-3184",
    "web": "http://www3.miyakojima.ed.jp/shokubutsuen/english/index.htm",
-   "hours": "Open every day; free admission"
+   "hours": "Open every day; free admission",
+   "lat": 24.80353,
+   "lon": 125.31636
   },
   {
    "id": "yukishio-museum",
@@ -13445,13 +13559,19 @@
     {
      "label": "Miyakojima no Yukishio company site",
      "url": "https://www.yukishio.com/"
+    },
+    {
+     "label": "Coordinates: OSM Nominatim: 雪塩ミュージアム (way 713109026), 池間大浦線, 宮古島市",
+     "url": "https://www.openstreetmap.org/way/713109026"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒906-0015 沖縄県宮古島市平良字久貝870-1（運営会社 株式会社宮古島の雪塩の所在地。ミュージアムは池間大橋の手前）",
    "phone": "0980-72-5667",
    "web": "https://museum.yukishio.com/",
-   "hours": "Apr-Aug 9:00-18:00; Sep-Mar 9:00-17:00; Jan 1 10:00-17:00"
+   "hours": "Apr-Aug 9:00-18:00; Sep-Mar 9:00-17:00; Jan 1 10:00-17:00",
+   "lat": 24.9022135,
+   "lon": 125.2682065
   },
   {
    "id": "alternative-farm-miyako",
@@ -13470,12 +13590,18 @@
     {
      "label": "Visit Okinawa Japan: Three Days on Miyako Island",
      "url": "https://visitokinawajapan.com/?p=17367"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県宮古島市下地与那覇５３番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82%E4%B8%8B%E5%9C%B0%E4%B8%8E%E9%82%A3%E8%A6%8753"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒906-0305 沖縄県宮古島市下地与那覇53",
    "phone": "090-7205-5199",
-   "web": "https://alternative-farm.com/taiken-overseas-visitors/"
+   "web": "https://alternative-farm.com/taiken-overseas-visitors/",
+   "lat": 24.750874,
+   "lon": 125.269035
   },
   {
    "id": "cafe-nuis",
@@ -13494,13 +13620,19 @@
     {
      "label": "Visit Okinawa Japan: Three Days on Miyako Island",
      "url": "https://visitokinawajapan.com/?p=17367"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県宮古島市城辺福里６５２番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%AE%AE%E5%8F%A4%E5%B3%B6%E5%B8%82%E5%9F%8E%E8%BE%BA%E5%AD%97%E7%A6%8F%E9%87%8C652-2"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒906-0103 沖縄県宮古島市城辺字福里652番地2",
    "phone": "0980-77-2154",
    "web": "https://nuku-mori.jp/",
-   "hours": "7:30-16:00; closed Thursday and Friday"
+   "hours": "7:30-16:00; closed Thursday and Friday",
+   "lat": 24.753483,
+   "lon": 125.390091
   },
   {
    "id": "nago-museum",
@@ -13515,13 +13647,19 @@
     {
      "label": "Nago Museum, Nago City official site",
      "url": "https://www.city.nago.okinawa.jp/museum/"
+    },
+    {
+     "label": "Coordinates: GSI: 沖縄県名護市大中四丁目２０番",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E5%90%8D%E8%AD%B7%E5%B8%82%E5%A4%A7%E4%B8%AD%E5%9B%9B%E4%B8%81%E7%9B%AE20%E7%95%AA50%E5%8F%B7"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒905-0017 沖縄県名護市大中四丁目20番50号",
    "phone": "0980-54-8875",
    "web": "https://www.city.nago.okinawa.jp/museum/",
-   "fax": "0980-54-8876"
+   "fax": "0980-54-8876",
+   "lat": 26.597319,
+   "lon": 127.986717
   },
   {
    "id": "yaedake-sakura-no-mori-park",
@@ -13877,13 +14015,19 @@
     {
      "label": "Nanjo City official tourism portal (Rashiine Nanjo)",
      "url": "https://www.kankou-nanjo.okinawa/buy/116/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県南城市大里仲間１１５５番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%8D%97%E5%9F%8E%E5%B8%82%E5%A4%A7%E9%87%8C%E5%AD%97%E4%BB%B2%E9%96%931155"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "南城市大里字仲間1155",
    "phone": "090-2051-5188",
    "web": "https://thecheeseguyinokinawa.com/ja",
-   "hours": "13:00-18:00"
+   "hours": "13:00-18:00",
+   "lat": 26.173967,
+   "lon": 127.746712
   },
   {
    "id": "takaesu-salt-hamahiga",
@@ -13898,13 +14042,19 @@
     {
      "label": "Uruma City Tourism Association (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/hamahigasalt/"
+    },
+    {
+     "label": "Coordinates: OpenStreetMap Nominatim: 高江洲製塩所 (node 11936491403, man_made=works)",
+     "url": "https://www.openstreetmap.org/node/11936491403"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市勝連比嘉1597",
    "phone": "098-977-8667",
    "web": "http://hamahigasalt.com/",
-   "hours": "10:00-16:00 (salt-making experience until 15:00); closed Sat, Sun and holidays"
+   "hours": "10:00-16:00 (salt-making experience until 15:00); closed Sat, Sun and holidays",
+   "lat": 26.3113125,
+   "lon": 127.9573038
   },
   {
    "id": "hanzaki-bingata",
@@ -13919,13 +14069,19 @@
     {
      "label": "Uruma City Tourism Association (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/hanzakibingata/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県うるま市石川赤崎二丁目１５番１４号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E7%9F%B3%E5%B7%9D%E8%B5%A4%E5%B4%8E2-15-14"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市石川赤崎2-15-14",
    "phone": "080-6495-0902",
    "web": "https://hanzakizome.shopinfo.jp/",
-   "hours": "Irregular; reserve at least two days ahead; irregular closing days (call to confirm)"
+   "hours": "Irregular; reserve at least two days ahead; irregular closing days (call to confirm)",
+   "lat": 26.432739,
+   "lon": 127.837044
   },
   {
    "id": "kaichu-chaya",
@@ -13961,13 +14117,19 @@
     {
      "label": "Uruma City Tourism Association (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/ryukyu-glasskobothreestars/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県うるま市与那城照間２９１番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E4%B8%8E%E9%82%A3%E5%9F%8E%E7%85%A7%E9%96%93291"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市与那城照間291",
    "phone": "098-989-6354",
    "web": "https://r.goope.jp/mitubosi",
-   "hours": "Reception 10:00-15:00; closed Sat and Sun (occasional extra closures)"
+   "hours": "Reception 10:00-15:00; closed Sat and Sun (occasional extra closures)",
+   "lat": 26.339815,
+   "lon": 127.888199
   },
   {
    "id": "tsuken-island-sea-crews",
@@ -14003,13 +14165,19 @@
     {
      "label": "Uruma City Tourism Association (uruma-ru.jp)",
      "url": "https://uruma-ru.jp/member/urutama/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県うるま市与那城照間１８６０番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E3%81%86%E3%82%8B%E3%81%BE%E5%B8%82%E4%B8%8E%E9%82%A3%E5%9F%8E%E7%85%A7%E9%96%931860-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県うるま市与那城照間1860-1 TERUMA eastcost 2F",
    "phone": "098-989-5740",
    "web": "https://teruma-bbq.com/urutama/",
-   "hours": "11:00-17:00 (varies by season); closed Mondays (Tuesday if Monday is a holiday) and year-end holidays"
+   "hours": "11:00-17:00 (varies by season); closed Mondays (Tuesday if Monday is a holiday) and year-end holidays",
+   "lat": 26.338373,
+   "lon": 127.891083
   },
   {
    "id": "michi-no-eki-kadena",
@@ -14024,12 +14192,18 @@
     {
      "label": "Michi-no-Eki Kadena official site",
      "url": "https://michinoeki-kadena.jp"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県嘉手納町屋良１０２６番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%98%89%E6%89%8B%E7%B4%8D%E7%94%BA%E5%B1%8B%E8%89%AF1026%E7%95%AA%E5%9C%B03"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0202 沖縄県中頭郡嘉手納町屋良1026番地3",
    "phone": "098-957-5678",
-   "web": "https://michinoeki-kadena.jp"
+   "web": "https://michinoeki-kadena.jp",
+   "lat": 26.369703,
+   "lon": 127.772682
   },
   {
    "id": "chatan-town-museum",
@@ -14044,6 +14218,10 @@
     {
      "label": "Chatan Town Museum official site",
      "url": "https://museum.chatan.jp/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県北谷町伊平一丁目１１番１号",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B2%96%E7%B8%84%E7%9C%8C%E4%B8%AD%E9%A0%AD%E9%83%A1%E5%8C%97%E8%B0%B7%E7%94%BA%E4%BC%8A%E5%B9%B3%E4%B8%80%E4%B8%81%E7%9B%AE11%E7%95%AA1%E5%8F%B7"
     }
    ],
    "checked": "2026-12-21",
@@ -14051,7 +14229,9 @@
    "phone": "098-923-0300",
    "web": "https://museum.chatan.jp/",
    "hours": "9:00-17:00. Closed Mondays, 4th Thursday, and public holidays (if a Monday holiday, also the next day).",
-   "fax": "098-926-2871"
+   "fax": "098-926-2871",
+   "lat": 26.323193,
+   "lon": 127.75898
   },
   {
    "id": "chatan-fisharina",
@@ -14108,13 +14288,19 @@
     {
      "label": "Chatan Town Tourism Association (CHATANAVI)",
      "url": "https://chatantourism.com/spot/steak-house-bb/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県北谷町美浜９番地",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%8C%97%E8%B0%B7%E7%94%BA%E5%AD%97%E7%BE%8E%E6%B5%9C9-1"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 北谷町字美浜9-1 デポアイランドA館2F",
    "phone": "098-936-8234",
    "web": "https://www.instagram.com/steakhousebb/",
-   "hours": "Lunch 11:30-16:00, dinner 16:00-21:00. Open daily."
+   "hours": "Lunch 11:30-16:00, dinner 16:00-21:00. Open daily.",
+   "lat": 26.315735,
+   "lon": 127.754196
   },
   {
    "id": "kaisen-batten",
@@ -14129,13 +14315,19 @@
     {
      "label": "Chatan Town Tourism Association (CHATANAVI)",
      "url": "https://chatantourism.com/spot/seafood-batten/"
+    },
+    {
+     "label": "Coordinates: GSI address search: 沖縄県北谷町美浜二丁目５番地 (block match; house no. 8 not resolved)",
+     "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%8C%97%E8%B0%B7%E7%94%BA%E5%AD%97%E7%BE%8E%E6%B5%9C2-5-8"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 北谷町字美浜2-5-8",
    "phone": "098-921-7270",
    "web": "https://kaisenbatten.gorp.jp/",
-   "hours": "Tue-Sun lunch 11:30-14:30 (LO 14:00), dinner 17:00-22:00 (LO 21:00). Closed Mondays."
+   "hours": "Tue-Sun lunch 11:30-14:30 (LO 14:00), dinner 17:00-22:00 (LO 21:00). Closed Mondays.",
+   "lat": 26.31834,
+   "lon": 127.759369
   },
   {
    "id": "ramen-gadou",
