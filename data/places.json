@@ -11551,6 +11551,312 @@
    "address_ja": "沖縄県島尻郡南風原町（受付：南風原文化センター）※番地要確認",
    "phone": "098-889-7399",
    "hours": "Guided visits by reservation (source information dated 2007; confirm current schedule)"
+  },
+  {
+   "id": "senso-ji",
+   "name": "Senso-ji Temple",
+   "name_ja": "浅草寺",
+   "category": "visit",
+   "region": "japan",
+   "address": "2-3-1 Asakusa, Taito-ku, Tokyo 111-0032",
+   "about": "Tokyo's oldest temple, entered through the Kaminarimon gate and the Nakamise shopping street in Asakusa.",
+   "about_ja": "浅草にある東京最古の寺。雷門から仲見世通りを抜けて本堂へ向かいます。",
+   "sources": [
+    {
+     "label": "Senso-ji official (about/access)",
+     "url": "https://www.senso-ji.jp/about/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒111-0032 東京都台東区浅草2-3-1",
+   "phone": "03-3842-0181",
+   "web": "https://www.senso-ji.jp/"
+  },
+  {
+   "id": "meiji-jingu",
+   "name": "Meiji Jingu",
+   "name_ja": "明治神宮",
+   "category": "visit",
+   "region": "japan",
+   "address": "1-1 Yoyogi Kamizono-cho, Shibuya-ku, Tokyo 151-8557",
+   "about": "Shinto shrine to Emperor Meiji and Empress Shoken, set in a large forest beside Harajuku.",
+   "about_ja": "明治天皇と昭憲皇太后をお祀りする神社。原宿駅すぐそばの広大な杜に囲まれています。",
+   "sources": [
+    {
+     "label": "Meiji Jingu official (EN)",
+     "url": "https://www.meijijingu.or.jp/en/"
+    },
+    {
+     "label": "Meiji Jingu official (JA)",
+     "url": "https://www.meijijingu.or.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒151-8557 東京都渋谷区代々木神園町1-1",
+   "phone": "03-3379-5511",
+   "web": "https://www.meijijingu.or.jp/en/"
+  },
+  {
+   "id": "tokyo-skytree",
+   "name": "Tokyo Skytree",
+   "name_ja": "東京スカイツリー",
+   "category": "visit",
+   "region": "japan",
+   "address": "1-1-2 Oshiage, Sumida-ku, Tokyo 131-0045",
+   "about": "634 m broadcasting tower with observation decks; on clear days you can see Mount Fuji.",
+   "about_ja": "高さ634mの電波塔。展望台からは晴れた日に富士山も望めます。",
+   "sources": [
+    {
+     "label": "Tokyo Skytree official",
+     "url": "https://www.tokyo-skytree.jp/en/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒131-0045 東京都墨田区押上1丁目1-2",
+   "web": "https://www.tokyo-skytree.jp/en/"
+  },
+  {
+   "id": "fushimi-inari",
+   "name": "Fushimi Inari Taisha",
+   "name_ja": "伏見稲荷大社",
+   "category": "visit",
+   "region": "japan",
+   "address": "68 Fukakusa Yabunouchi-cho, Fushimi-ku, Kyoto 612-0882",
+   "about": "Head shrine of Inari, famous for thousands of vermilion torii gates climbing Mount Inari.",
+   "about_ja": "全国の稲荷神社の総本宮。稲荷山へ続く千本鳥居で知られます。",
+   "sources": [
+    {
+     "label": "Fushimi Inari official (EN)",
+     "url": "https://inari.jp/en/"
+    },
+    {
+     "label": "Fushimi Inari official (JA)",
+     "url": "https://inari.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒612-0882 京都市伏見区深草薮之内町68番地",
+   "phone": "075-641-7331",
+   "web": "https://inari.jp/en/"
+  },
+  {
+   "id": "kiyomizu-dera",
+   "name": "Kiyomizu-dera Temple",
+   "name_ja": "清水寺",
+   "category": "visit",
+   "region": "japan",
+   "address": "1-294 Kiyomizu, Higashiyama-ku, Kyoto 605-0862",
+   "about": "Temple founded over 1,250 years ago on Mt. Otowa, known for its wooden stage over the hillside.",
+   "about_ja": "音羽山の中腹に建つ、1250年以上の歴史をもつ寺。「清水の舞台」で有名です。",
+   "sources": [
+    {
+     "label": "Kiyomizu-dera official (JA)",
+     "url": "https://www.kiyomizudera.or.jp/"
+    },
+    {
+     "label": "Kiyomizu-dera official (EN)",
+     "url": "https://www.kiyomizudera.or.jp/en/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒605-0862 京都市東山区清水一丁目294",
+   "phone": "075-551-1234",
+   "web": "https://www.kiyomizudera.or.jp/en/"
+  },
+  {
+   "id": "kinkaku-ji",
+   "name": "Kinkaku-ji (Golden Pavilion)",
+   "name_ja": "金閣寺（鹿苑寺）",
+   "category": "visit",
+   "region": "japan",
+   "address": "1 Kinkakuji-cho, Kita-ku, Kyoto 603-8361",
+   "about": "Zen temple whose gold-leaf pavilion reflects in a pond; part of the Shokoku-ji group.",
+   "about_ja": "金箔の舎利殿が鏡湖池に映る禅寺。相国寺の山外塔頭です。",
+   "sources": [
+    {
+     "label": "Shokoku-ji official, Kinkakuji (EN)",
+     "url": "https://www.shokoku-ji.jp/en/kinkakuji/"
+    },
+    {
+     "label": "Shokoku-ji official, Kinkakuji (JA)",
+     "url": "https://www.shokoku-ji.jp/kinkakuji/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒603-8361 京都市北区金閣寺町1",
+   "web": "https://www.shokoku-ji.jp/en/kinkakuji/"
+  },
+  {
+   "id": "osaka-castle",
+   "name": "Osaka Castle",
+   "name_ja": "大阪城",
+   "category": "visit",
+   "region": "japan",
+   "address": "1-1 Osakajo, Chuo-ku, Osaka 540-0002",
+   "about": "Castle tower and museum on the site of Toyotomi Hideyoshi's castle, surrounded by a large park.",
+   "about_ja": "豊臣秀吉ゆかりの城跡に建つ天守閣と博物館。広い大阪城公園に囲まれています。",
+   "sources": [
+    {
+     "label": "Osaka Castle Main Tower official",
+     "url": "https://www.osakacastle.net/english/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒540-0002 大阪市中央区大阪城1-1",
+   "phone": "06-6941-3044",
+   "web": "https://www.osakacastle.net/english/"
+  },
+  {
+   "id": "todai-ji",
+   "name": "Todai-ji Temple",
+   "name_ja": "東大寺",
+   "category": "visit",
+   "region": "japan",
+   "address": "406-1 Zoshi-cho, Nara 630-8587",
+   "about": "Home of Nara's Great Buddha in one of the world's largest wooden halls, beside Nara Park's deer.",
+   "about_ja": "奈良の大仏を安置する大仏殿で知られる寺。鹿のいる奈良公園のすぐそばです。",
+   "sources": [
+    {
+     "label": "Todai-ji official (EN)",
+     "url": "https://www.todaiji.or.jp/en/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒630-8587 奈良県奈良市雑司町406-1",
+   "phone": "0742-22-5511",
+   "web": "https://www.todaiji.or.jp/en/"
+  },
+  {
+   "id": "hiroshima-peace-memorial-museum",
+   "name": "Hiroshima Peace Memorial Museum",
+   "name_ja": "広島平和記念資料館",
+   "category": "visit",
+   "region": "japan",
+   "address": "1-2 Nakajima-cho, Naka-ku, Hiroshima 730-0811",
+   "about": "Museum in Peace Memorial Park telling the story of the August 6, 1945 atomic bombing and its victims.",
+   "about_ja": "平和記念公園内の資料館。1945年8月6日の原爆被害と被爆者の姿を伝えています。",
+   "sources": [
+    {
+     "label": "Hiroshima Peace Memorial Museum official (EN)",
+     "url": "https://hpmmuseum.jp/?lang=eng"
+    },
+    {
+     "label": "Official (JA)",
+     "url": "https://hpmmuseum.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒730-0811 広島県広島市中区中島町1-2",
+   "phone": "082-241-4004",
+   "web": "https://hpmmuseum.jp/?lang=eng"
+  },
+  {
+   "id": "itsukushima-shrine",
+   "name": "Itsukushima Shrine (Miyajima)",
+   "name_ja": "嚴島神社",
+   "category": "visit",
+   "region": "japan",
+   "address": "1-1 Miyajima-cho, Hatsukaichi, Hiroshima 739-0588",
+   "about": "Shrine built over the tidal flats of Miyajima, with its great torii gate standing in the sea.",
+   "about_ja": "宮島の海上に建つ神社。海に立つ大鳥居で知られる世界遺産です。",
+   "sources": [
+    {
+     "label": "Itsukushima Shrine official (EN)",
+     "url": "https://www.itsukushimajinja.jp/en/"
+    },
+    {
+     "label": "Official (JA)",
+     "url": "https://www.itsukushimajinja.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒739-0588 広島県廿日市市宮島町1-1",
+   "phone": "0829-44-2020",
+   "web": "https://www.itsukushimajinja.jp/en/"
+  },
+  {
+   "id": "himeji-castle",
+   "name": "Himeji Castle",
+   "name_ja": "姫路城",
+   "category": "visit",
+   "region": "japan",
+   "address": "68 Honmachi, Himeji, Hyogo 670-0012",
+   "about": "Japan's best-preserved original castle, the white 'White Heron Castle' and a World Heritage site.",
+   "about_ja": "白鷺城とも呼ばれる、現存天守を誇る世界遺産の城。",
+   "sources": [
+    {
+     "label": "Himeji City, Himeji Castle official",
+     "url": "https://www.city.himeji.lg.jp/castle/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒670-0012 兵庫県姫路市本町68番地",
+   "phone": "079-285-1146",
+   "web": "https://www.city.himeji.lg.jp/castle/"
+  },
+  {
+   "id": "nikko-toshogu",
+   "name": "Nikko Toshogu",
+   "name_ja": "日光東照宮",
+   "category": "visit",
+   "region": "japan",
+   "address": "2301 Sannai, Nikko, Tochigi 321-1431",
+   "about": "Richly carved shrine to shogun Tokugawa Ieyasu in the Nikko mountains, a World Heritage site.",
+   "about_ja": "徳川家康公を祀る神社。豪華な彫刻で知られ、世界遺産に登録されています。",
+   "sources": [
+    {
+     "label": "Nikko Toshogu official",
+     "url": "https://www.toshogu.jp/english/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒321-1431 栃木県日光市山内2301",
+   "phone": "0288-54-0560",
+   "web": "https://www.toshogu.jp/english/"
+  },
+  {
+   "id": "kotoku-in-great-buddha",
+   "name": "Kotoku-in (Great Buddha of Kamakura)",
+   "name_ja": "高徳院（鎌倉大仏）",
+   "category": "visit",
+   "region": "japan",
+   "address": "4-2-28 Hase, Kamakura, Kanagawa 248-0016",
+   "about": "Temple home to the bronze Great Buddha of Kamakura, sitting in the open air near Hase station.",
+   "about_ja": "露座の鎌倉大仏で知られる寺。江ノ電長谷駅から歩いて行けます。",
+   "sources": [
+    {
+     "label": "Kotoku-in official (EN)",
+     "url": "https://www.kotoku-in.jp/en/"
+    },
+    {
+     "label": "Official (JA)",
+     "url": "https://www.kotoku-in.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒248-0016 神奈川県鎌倉市長谷4丁目2番28号",
+   "phone": "0467-22-0703",
+   "web": "https://www.kotoku-in.jp/en/"
+  },
+  {
+   "id": "koedo-kawagoe-tourism",
+   "name": "Koedo Kawagoe Tourism Association (visitor info)",
+   "name_ja": "小江戸川越観光協会",
+   "category": "visit",
+   "region": "japan",
+   "address": "Resona Koedo Terrace Mezzanine 2F, 4-1 Saiwai-cho, Kawagoe, Saitama 350-0063",
+   "about": "Official visitor information for Kawagoe's kurazukuri warehouse streets, Toki no Kane bell tower and festivals.",
+   "about_ja": "川越の蔵造りの町並みや時の鐘、祭りなどの観光案内を行う公式観光協会。",
+   "sources": [
+    {
+     "label": "Koedo Kawagoe Tourism Association official",
+     "url": "https://www.koedo.or.jp/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "〒350-0063 埼玉県川越市幸町4-1 りそなコエドテラス中２階",
+   "phone": "049-227-9496",
+   "web": "https://www.koedo.or.jp/"
   }
  ]
 }
