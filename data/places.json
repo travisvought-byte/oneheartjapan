@@ -10198,12 +10198,18 @@
     {
      "label": "Visit Okinawa Japan (OCVB)",
      "url": "https://visitokinawajapan.com/?p=11774"
+    },
+    {
+     "label": "Coordinates: OSM Nominatim: ハレクラニ沖縄 (tourism=hotel), 名嘉真, 恩納村 904-0401",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E3%83%8F%E3%83%AC%E3%82%AF%E3%83%A9%E3%83%8B%E6%B2%96%E7%B8%84&format=json&limit=3&countrycodes=jp"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0401 沖縄県国頭郡恩納村名嘉真1967-1",
    "phone": "+81-98-953-8600",
-   "web": "https://www.okinawa.halekulani.com/en/"
+   "web": "https://www.okinawa.halekulani.com/en/",
+   "lat": 26.5266077,
+   "lon": 127.923088
   },
   {
    "id": "busena-terrace",
@@ -11660,11 +11666,17 @@
     {
      "label": "NAVITIME Nanjo historic sites",
      "url": "https://www.navitime.co.jp/category/0705/47215/"
+    },
+    {
+     "label": "Coordinates: OSM Nominatim: 糸数グスク (historic=castle), 南城市",
+     "url": "https://nominatim.openstreetmap.org/search?q=%E7%B3%B8%E6%95%B0%E3%82%B0%E3%82%B9%E3%82%AF&format=json&limit=3&countrycodes=jp"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "沖縄県南城市玉城糸数193",
-   "phone": "098-946-8817 (Nanjo City Tourism and Culture Division)"
+   "phone": "098-946-8817 (Nanjo City Tourism and Culture Division)",
+   "lat": 26.1518172,
+   "lon": 127.7626308
   },
   {
    "id": "tamagusuku-gusuku",
@@ -12541,11 +12553,17 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 1541 E 38TH ST, CLEVELAND, OH, 44114",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1541+E.+38th+St.%2C+Cleveland%2C+OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "216-327-9671",
-   "web": "https://oishicafecleveland.com"
+   "web": "https://oishicafecleveland.com",
+   "lat": 41.512101601695,
+   "lon": -81.663941132031
   },
   {
    "id": "oh-sushi-by-bou",
@@ -12560,11 +12578,17 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 1515 W 3RD ST, CLEVELAND, OH, 44113",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1515+W.+3rd+St.%2C+Cleveland%2C+OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "216-902-5255",
-   "web": "https://sushibybou.com"
+   "web": "https://sushibybou.com",
+   "lat": 41.497642079217,
+   "lon": -81.694723782415
   },
   {
    "id": "oh-sushi-en-downtown",
@@ -12579,11 +12603,17 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 1507 EUCLID AVE, CLEVELAND, OH, 44115",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1507+Euclid+Ave.%2C+Cleveland%2C+OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "216-716-8654",
-   "web": "https://sushiendowntown.com"
+   "web": "https://sushiendowntown.com",
+   "lat": 41.501080986121,
+   "lon": -81.681122087455
   },
   {
    "id": "oh-sushi-kuwahata",
@@ -12598,10 +12628,16 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 2054 FULTON RD, CLEVELAND, OH, 44113",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2054+Fulton+Road%2C+Cleveland%2C+OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
-   "web": "https://www.instagram.com/sushi.kuwahata"
+   "web": "https://www.instagram.com/sushi.kuwahata",
+   "lat": 41.480609741419,
+   "lon": -81.710750696344
   },
   {
    "id": "oh-sushi-hako",
@@ -12616,11 +12652,17 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 13603 MADISON AVE, LAKEWOOD, OH, 44107",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13603+Madison+Ave.%2C+Lakewood%2C+OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "216-339-9163",
-   "web": "https://sushihako.com"
+   "web": "https://sushihako.com",
+   "lat": 41.476994628887,
+   "lon": -81.787303539644
   },
   {
    "id": "oh-shuhei",
@@ -12635,11 +12677,17 @@
     {
      "label": "Cleveland Magazine, Best Sushi Spots in Cleveland (Oct 4, 2025)",
      "url": "https://clevelandmagazine.com/articles/best-sushi-spots-in-cleveland/"
+    },
+    {
+     "label": "Coordinates: US Census geocoder: 23360 CHAGRIN BLVD, BEACHWOOD, OH, 44122",
+     "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=23360+Chagrin+Blvd.%2C+Beachwood%2C+OH&benchmark=Public_AR_Current&format=json"
     }
    ],
    "checked": "2026-12-21",
    "phone": "216-464-1720",
-   "web": "https://shuheirestaurant.com"
+   "web": "https://shuheirestaurant.com",
+   "lat": 41.464419709974,
+   "lon": -81.514850247724
   },
   {
    "id": "oh-watami",
@@ -14348,13 +14396,19 @@
     {
      "label": "Chatan Town Tourism Association (CHATANAVI)",
      "url": "https://chatantourism.com/spot/ramen-gadou/"
+    },
+    {
+     "label": "Coordinates: OSM Nominatim: ラーメン我道 (node 5678641672), 美浜二丁目, 北谷町",
+     "url": "https://www.openstreetmap.org/node/5678641672"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 北谷町字美浜2-2-11 1F",
    "phone": "098-936-2113",
    "web": "https://www.facebook.com/RamenGadouMihama/",
-   "hours": "11:00-2:00 (26:00). Closed irregularly."
+   "hours": "11:00-2:00 (26:00). Closed irregularly.",
+   "lat": 26.3149026,
+   "lon": 127.7596556
   },
   {
    "id": "konas-coffee-american-village",
@@ -14369,13 +14423,19 @@
     {
      "label": "Chatan Town Tourism Association (CHATANAVI)",
      "url": "https://chatantourism.com/spot/konas/"
+    },
+    {
+     "label": "Coordinates: OSM Nominatim: Kona's Coffee (way 827432893), 美浜, 北谷町",
+     "url": "https://www.openstreetmap.org/way/827432893"
     }
    ],
    "checked": "2026-12-21",
    "address_ja": "〒904-0115 北谷町字美浜9-8",
    "phone": "098-983-7500",
    "web": "https://stores.konas-coffee.com/111213",
-   "hours": "Listing shows Mon-Fri 11:00-23:00, Sat-Sun 10:00-23:00, no fixed holiday (a store post on the same page gives 12:00-21:00 weekdays, 10:30-21:00 weekends; check before going)."
+   "hours": "Listing shows Mon-Fri 11:00-23:00, Sat-Sun 10:00-23:00, no fixed holiday (a store post on the same page gives 12:00-21:00 weekdays, 10:30-21:00 weekends; check before going).",
+   "lat": 26.3160813,
+   "lon": 127.7561256
   },
   {
    "id": "fukugiya-cafe",
@@ -14963,6 +15023,328 @@
    "phone": "098-956-3937",
    "web": "https://www.instagram.com/sakanabouzu1208/",
    "hours": "18:00-23:30 (L.O. 22:30); closed Sun and Mon"
+  },
+  {
+   "id": "konpaku-no-to",
+   "name": "Konpaku no To (Konpaku Memorial)",
+   "name_ja": "魂魄の塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "1441-3 Komesu, Itoman, Okinawa (in Heiwa Sozo no Mori Park)",
+   "about": "Built in February 1946 by local people from remains gathered on one of the fiercest battlefields of the Battle of Okinawa; restored 1989. Bus: Ryukyu Bus from Itoman Bus Terminal to Komesu-iriguchi, then 17 min walk.",
+   "about_ja": "1946年2月、沖縄戦で最も激しい戦場の一つに残された遺骨を集めて建てられた慰霊碑。1989年に補修。糸満バスターミナルから琉球バス「米須入口」下車、徒歩17分。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications (MIC), war memorial record: Konpaku no To",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_007/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字米須1441−3（平和創造の森公園）",
+   "phone": "098-834-2811 (Okinawa Prefecture Bereaved Families Association)",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_007/index.html"
+  },
+  {
+   "id": "himeyuri-no-to",
+   "name": "Himeyuri no To (Himeyuri Memorial)",
+   "name_ja": "ひめゆりの塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "672-1 Ihara, Itoman, Okinawa (next to the Himeyuri Peace Museum)",
+   "about": "Memorial raised in April 1946 for the teachers and students of the Okinawa Normal School women's division and the First Prefectural Girls' High School who died in the battle. Bus stop Himeyuri-no-to-mae is right outside.",
+   "about_ja": "1946年4月建立。沖縄戦で亡くなった沖縄師範学校女子部と県立第一高等女学校の教師・学徒を祀る塔。バス停「ひめゆりの塔前」から徒歩すぐ。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications (MIC), war memorial record: Himeyuri no To",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_011/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字伊原672−1（ひめゆり平和祈念資料館隣接）",
+   "phone": "098-997-2100 (Himeyuri Peace Museum)",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_011/index.html"
+  },
+  {
+   "id": "cornerstone-of-peace",
+   "name": "Cornerstone of Peace (Heiwa no Ishiji)",
+   "name_ja": "平和の礎",
+   "category": "history",
+   "region": "okinawa",
+   "address": "444 Mabuni, Itoman, Okinawa (Peace Memorial Park office)",
+   "about": "Unveiled June 23, 1995 by Okinawa Prefecture: walls carved with the names of everyone who died in the Battle of Okinawa, of every nationality, including Americans. Signage in English, Korean and Chinese. Bus stop Heiwa Kinendo-iriguchi, 5 min walk.",
+   "about_ja": "1995年6月23日に沖縄県が建立。国籍を問わず沖縄戦で亡くなったすべての人々の名前を刻んだ記念碑。英語・韓国語・中国語の表記あり。バス停「平和祈念堂入口」から徒歩5分。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications (MIC), war memorial record: Heiwa no Ishiji",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_002/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字摩文仁444（平和祈念公園管理事務所）",
+   "phone": "098-997-2765 (Okinawa Peace Memorial Foundation)",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_002/index.html"
+  },
+  {
+   "id": "okinawa-shihan-kenji-no-to",
+   "name": "Okinawa Shihan Kenji no To (Normal School Student Corps Memorial)",
+   "name_ja": "沖縄師範健児之塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "548 Mabuni, Itoman, Okinawa (next to Peace Memorial Park)",
+   "about": "Built in March 1946 for the staff and students of the Okinawa Normal School, mobilized in 1945 as the Tekketsu Kinno student corps attached to the 32nd Army. Bus stop Kenji-no-to-iriguchi, 3 min walk.",
+   "about_ja": "1946年3月建立。1945年に第三十二軍直属の「鐵血勤皇師範隊」として動員された沖縄師範学校の職員・生徒を祀る塔。バス停「健児の塔入口」から徒歩3分。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications (MIC), war memorial record: Okinawa Shihan Kenji no To",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_005/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字摩文仁548（平和祈念公園隣接）",
+   "phone": "098-997-2765 (Okinawa Peace Memorial Foundation)",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_005/index.html"
+  },
+  {
+   "id": "okinawa-kogyo-kenji-no-to",
+   "name": "Okinawa Kogyo Kenji no To (Technical School Students Memorial)",
+   "name_ja": "沖縄工業健児之塔",
+   "category": "history",
+   "region": "okinawa",
+   "address": "628 Mabuni, Itoman, Okinawa (inside Peace Memorial Park)",
+   "about": "Erected in June 1969 by alumni for second-year students of the Okinawa Prefectural Technical School, signal-corps code clerks killed by naval shelling on June 4, 1945.",
+   "about_ja": "1969年6月、同窓会が建立。1945年6月4日の艦砲射撃で亡くなった県立工業学校二年生（通信隊暗号班）を祀る塔。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications (MIC), war memorial record: Okinawa Kogyo Kenji no To",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_004/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字摩文仁628（平和祈念公園内）",
+   "phone": "098-997-2765 (Okinawa Peace Memorial Foundation)",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_004/index.html"
+  },
+  {
+   "id": "shizutama-no-hi",
+   "name": "Shizutama no Hi (Shizutama Memorial)",
+   "name_ja": "しづたまの碑",
+   "category": "history",
+   "region": "okinawa",
+   "address": "444 Mabuni, Itoman, Okinawa (Peace Memorial Park)",
+   "about": "Raised in June 1969 by the Okinawa Prefecture Bereaved Families Association for the more than 1,500 people whose entire families were lost in the war.",
+   "about_ja": "1969年6月、沖縄県遺族連合会が建立。戦火で一家全員が亡くなった千五百余柱の戦没者を祀る碑。",
+   "sources": [
+    {
+     "label": "Ministry of Internal Affairs and Communications (MIC), war memorial record: Shizutama no Hi",
+     "url": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_003/index.html"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県糸満市字摩文仁444（平和祈念公園）",
+   "phone": "098-997-2765 (Okinawa Peace Memorial Foundation)",
+   "web": "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/okinawa_itoman_003/index.html"
+  },
+  {
+   "id": "uchinoyamachi-tacos",
+   "name": "Paripari Tacos Uchinoyamachi",
+   "name_ja": "パリパリ タコスの店 うちのやまち",
+   "category": "food",
+   "region": "okinawa",
+   "address": "754 Teddokon, Sashiki, Nanjo City, Okinawa",
+   "about": "Crisp homemade tacos perfected over ten years, plus taco rice including a \"Nanjo taco rice\" with local herbs. Call ahead for takeout.",
+   "about_ja": "時間がたってもパリパリのタコスが自慢の店。地元のハーブを使った「南城タコライス」など、タコライスも種類豊富です。テイクアウトは電話で予約を。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/101/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市佐敷字手登根７５４",
+   "phone": "080-6480-5467",
+   "web": "https://www.instagram.com/uchinoyamachi_okinawa/",
+   "hours": "11:00〜15:00 / 定休日: 火曜日・水曜日 (closed: Tue, Wed)"
+  },
+  {
+   "id": "mitsuya-honpo",
+   "name": "Mitsuya Honpo (sata andagi)",
+   "name_ja": "三矢本舗",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Nanjo City Local Products Center 1F, 539 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "Sata andagi (Okinawan doughnut) specialist with about seven seasonal flavors such as brown sugar, pineapple and purple sweet potato. At the Sefa Utaki ticket building.",
+   "about_ja": "サーターアンダギー専門店。黒糖、パイン、紅芋など季節に合わせて約7種類。斎場御嶽のチケット売り場がある南城市地域物産館の中にあります。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/108/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字久手堅539南城市地域物産館1階",
+   "phone": "098-917-4114",
+   "hours": "9:00〜17:00 / 定休日: 不定休 (closed: irregular)"
+  },
+  {
+   "id": "regale-nanjo",
+   "name": "REGALE",
+   "name_ja": "REGALE（リガール）",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Nanjo City Local Products Center 1F, 539 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "Tropical fruit juices, gelato, snow ice and Cremia soft serve, with an ocean-view terrace. Next to the Sefa Utaki ticket counter.",
+   "about_ja": "マンゴーやシークヮーサーなどのジュースやジェラート、スノーアイス、ソフトクリーム「クレミア」の店。海が見えるテラス席があり、斎場御嶽の帰りに立ち寄れます。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/109/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念字久手堅539南城市地域物産館1階",
+   "hours": "10:30～16:30 / 定休日: 木曜日・不定休 (closed: Thu, irregular)"
+  },
+  {
+   "id": "chufaara",
+   "name": "Chinese Cuisine & Drinks Chufaara",
+   "name_ja": "中華料理とお酒　ちゅふぁーら",
+   "category": "food",
+   "region": "okinawa",
+   "address": "37 Teddokon, Sashiki, Nanjo City, Okinawa",
+   "about": "Hideaway spot for authentic Chinese food by a chef formerly at Loisir Hotel Naha. Evenings only; bar on Friday and Saturday nights.",
+   "about_ja": "元ロワジールホテル那覇の中華料理担当シェフによる、隠れ家のような本格中華とお酒の店。夜のみ営業で、金・土の夜はバー営業も。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/111/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市佐敷字手登根37番地",
+   "phone": "098-947-6158",
+   "hours": "18:30〜23:00 （22:00L.Ｏ） / 定休日: 水曜・日曜 (closed: Wed, Sun)"
+  },
+  {
+   "id": "kitchen-naaka",
+   "name": "Kitchen Naaka",
+   "name_ja": "キッチン なーか",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1264-1 Nakandakari, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Hearty bento lunches made with local vegetables, near Ryukyu Golf Club and the Oyakebaru rotary. Weekday mornings to early afternoon.",
+   "about_ja": "地元の野菜や食材を使った、ボリュームたっぷりのお弁当の店。琉球ゴルフ倶楽部や親慶原ロータリーの近く。平日の午前から昼過ぎまでの営業です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/112/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字仲村渠1264-1",
+   "phone": "098-948-7201",
+   "hours": "10:00〜13:00 / 定休日: 土曜・日曜 (closed: Sat, Sun)"
+  },
+  {
+   "id": "menta-nanjo",
+   "name": "Ramen Kobo Menta, Nanjo",
+   "name_ja": "らーめん工房 麺太（めんた）南城店",
+   "category": "food",
+   "region": "okinawa",
+   "address": "1140-1 Nakama, Ozato, Nanjo City, Okinawa (Ozato Atoll grounds)",
+   "about": "Regional Japanese ramen in one shop: Hakata tonkotsu, Onomichi, Sapporo miso, plus Nagasaki champon. Tatami seating suits families.",
+   "about_ja": "博多とんこつ、尾道、札幌味噌など、各地のご当地ラーメンが味わえる店。長崎ちゃんぽんもあり、座敷席があるので子ども連れにも便利です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/135/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里字仲間1140-1（大里アトール敷地内）",
+   "phone": "098-946-3654",
+   "hours": "11:00～21:30（LO 21:00） / 定休日: 無休 (closed: open daily)"
+  },
+  {
+   "id": "yama-no-chaya-rakusui",
+   "name": "Yama no Chaya Rakusui",
+   "name_ja": "山の茶屋 楽水",
+   "category": "food",
+   "region": "okinawa",
+   "address": "19-1 Tamagusuku, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Forest cafe built into natural limestone, serving a meat-free enzyme brown rice set; the upstairs seats look out over the reef. Non-smoking.",
+   "about_ja": "自然の石灰岩をそのまま壁にした森のカフェ。肉を使わない「酵素玄米御膳」が名物で、2階席からは環礁の海が見渡せます。禁煙。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/136/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城字玉城19-1",
+   "phone": "098-948-1227",
+   "web": "https://sachibaru.jp/yamacha/",
+   "hours": "11：00～15：00（L.O. 14：00） / 定休日: 水曜・木曜 (closed: Wed, Thu)"
+  },
+  {
+   "id": "tamagusuku-parlor",
+   "name": "Tamagusuku Parlor",
+   "name_ja": "タマグスクパーラー",
+   "category": "food",
+   "region": "okinawa",
+   "address": "Daisuke Mansion 107, 190 Yakabu, Tamagusuku, Nanjo City, Okinawa",
+   "about": "Western-style cafe on a hill facing the Pacific: burgers with homemade bacon, scratch-made pizza and a daily potage. Tatami seats for families; dinner by reservation.",
+   "about_ja": "太平洋を望む高台の洋食店。自家製ベーコンのハンバーガーや手作り生地のピザ、「本日のポタージュ」が人気。座敷席があり家族連れに好評。ディナーは予約制。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/139/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市玉城屋嘉部190 大祐マンション107",
+   "phone": "098-894-8809",
+   "web": "https://www.instagram.com/tamagusuku_parlor/",
+   "hours": "11:00～15:00　ディナー18:00～23:00（予約制) / 定休日: 木曜日 (closed: Thu)"
+  },
+  {
+   "id": "east-kitchen-agarism",
+   "name": "East Kitchen Agarism",
+   "name_ja": "イーストキッチン　あがりすむ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "330-1 Kudeken, Chinen, Nanjo City, Okinawa",
+   "about": "Restaurant in Chinen near Sefa Utaki; meals until 15:30, hours may change with the weather.",
+   "about_ja": "斎場御嶽に近い知念のレストラン。食事のラストオーダーは15:30で、天候により営業時間が変わることがあります。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/146/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市知念久手堅330-1",
+   "phone": "098-988-0198",
+   "hours": "11:00〜18:00（お食事ラストオーダー15:30）（天候により変わります） / 定休日: 水曜・不定休 (closed: Wed, irregular)"
+  },
+  {
+   "id": "shii-king",
+   "name": "Kaisen Sakaba Shii-king",
+   "name_ja": "海鮮酒場 しーきんぐ",
+   "category": "food",
+   "region": "okinawa",
+   "address": "932 Nakama, Ozato, Nanjo City, Okinawa, 2F",
+   "about": "Seafood izakaya (pub) in Ozato, open evenings.",
+   "about_ja": "大里にある海鮮居酒屋。夜の営業です。",
+   "sources": [
+    {
+     "label": "Nanjo City official tourism portal",
+     "url": "https://www.kankou-nanjo.okinawa/eat/151/"
+    }
+   ],
+   "checked": "2026-12-21",
+   "address_ja": "沖縄県南城市大里仲間932　2階",
+   "phone": "098-987-6212",
+   "hours": "17:00〜23:00 / 定休日: 日曜・祝日 (closed: Sun, holidays)"
   }
  ]
 }
